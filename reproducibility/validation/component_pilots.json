@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "conditions": [
+    {
+      "condition": "full",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "full_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "rcnn_only",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "rcnn_only_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "dino_only",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "dino_only_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "no_sam",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "no_sam_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "no_fusion",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "no_region_semantics",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "no_region_semantics_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "legacy_crop",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "legacy_crop_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "cfm_policy",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    },
+    {
+      "condition": "cfm_policy_refit",
+      "images": 4,
+      "exact_prediction_string_parity": true
+    }
+  ],
+  "GPU_used": false,
+  "scope": "First recorded image per D1-D4. Main HOS and four matched comparisons separately validated on all images."
+}

@@ -1,0 +1,2005 @@
+{
+  "dataset": 1,
+  "images": [
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit163.jpg",
+      "file_sha256": "93a602b689333b06ecfd1b0602e9dab9ebdcf23b3ae867084721addc875ec5f3",
+      "pixel_sha256": "de3eb8242052a8b32b36d59dfcdf804f43c0211cad9bf40a8ed93f6173fff3be",
+      "dataset": 1,
+      "image_id": "fruit163",
+      "reviewer_image_id": "a69c73827d37024fb5505556",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit108.jpg",
+      "file_sha256": "021ef0491655e9b9f6cb89418591e5dd8bb337eb6a396023a38f34a39f0acdcf",
+      "pixel_sha256": "064fc1b9a401c8babdca06d34adb1814f4ed62c00acf9fefffd6b21993e24c2b",
+      "dataset": 1,
+      "image_id": "fruit108",
+      "reviewer_image_id": "b21750034c2757faa005c1a2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit120.jpg",
+      "file_sha256": "875127c739af4d3dbc8d36689e5fd901dd93c765df738c53371523317e404696",
+      "pixel_sha256": "0679182d27fc28389ac2326489457521d7386377bee4fab5d2a0ee6ba2e6eac6",
+      "dataset": 1,
+      "image_id": "fruit120",
+      "reviewer_image_id": "339a6ef3a4f960ece1028526",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit33.jpg",
+      "file_sha256": "48430f7f7417b4db80e54206af4bfbc13bdddcdcb6750eddd6d581b52e647937",
+      "pixel_sha256": "06c78a2081f8dde867aa6058edc3f663ff4a4855c918feee86530b4f7667f6a3",
+      "dataset": 1,
+      "image_id": "fruit33",
+      "reviewer_image_id": "fabbfe5afb234682acad1e41",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit140.jpg",
+      "file_sha256": "1f32f4eb01ee4c50dabba40ecfe25f8e08fa0b98e374c4dd43b97875a390e5e3",
+      "pixel_sha256": "07c88f6e07ee7bdc88cbc8aaa2fe3259f35e6ddd79485956c32cb7ba5dc5c4dc",
+      "dataset": 1,
+      "image_id": "fruit140",
+      "reviewer_image_id": "17cab66d37aebb3c45807e32",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit117.jpg",
+      "file_sha256": "17576a3ae030a16086db88d35ac653afc2612bbb1546a2be29bdaf279996058e",
+      "pixel_sha256": "0812defa07d9d8c9cd4487bb84ed66910881d546d97c4b3d3704692c069936aa",
+      "dataset": 1,
+      "image_id": "fruit117",
+      "reviewer_image_id": "dcac92ff856befd0148c1507",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit72.jpg",
+      "file_sha256": "9d38efc625364541182e07fd0a8118c74207ea2962a3f3d967fe08670b7ddda8",
+      "pixel_sha256": "090c14d97d6e7699cf7fe664a47ddb466ef3cf9407db59c0f4ac07c2acb83e0f",
+      "dataset": 1,
+      "image_id": "fruit72",
+      "reviewer_image_id": "faa8a8345e2a94cc2f78bfb7",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit87.jpg",
+      "file_sha256": "715b74ae3e931fcb0a32c4542d8e96e24f0887f62c023b629bd55da8d2f83094",
+      "pixel_sha256": "0933da64dad048ce836c9fbd3556a036fac6fced0ee414ec13f13eabf6391044",
+      "dataset": 1,
+      "image_id": "fruit87",
+      "reviewer_image_id": "3aa13c945b4d6514006a55c2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit36.jpg",
+      "file_sha256": "fc8842957044baf51b6b1e0439fcc3bbbbf442b0229e520a40b978e19b4db638",
+      "pixel_sha256": "096b7e96352d2f3ff38f0ceecf20a9b30a9becbf0c11de8be8e7a501dae8abc0",
+      "dataset": 1,
+      "image_id": "fruit36",
+      "reviewer_image_id": "06f577561d0c8d5eb85cd86c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit57.jpg",
+      "file_sha256": "f2e07e149e32df97ba3b4a56af0949844ecfe573c143d2d8003a0080dc60c4af",
+      "pixel_sha256": "0c1aa4148b161502d6ef129aa99e65f58dfb4be18b62f8687889c50b18ceef1f",
+      "dataset": 1,
+      "image_id": "fruit57",
+      "reviewer_image_id": "5eec4f5040e90470763e380e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit179.jpg",
+      "file_sha256": "895348365c45e11d3cfb82a2ab6d537d8871e67944fbefc03975523f6f82276e",
+      "pixel_sha256": "0ce4f154018e108f1263baebf24941c126d2bbd6245e58afeaf93c3f5d35d3a6",
+      "dataset": 1,
+      "image_id": "fruit179",
+      "reviewer_image_id": "5f46b9669603755b9b12603b",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit174.jpg",
+      "file_sha256": "f823ac6c55f832f26a8449505590bf63606d3f71c907a3eeb8fc4646c0931108",
+      "pixel_sha256": "0d0a458608724714f55c0ebfa0c6bf6274cd2d427bb2ef98f64c80245a317a13",
+      "dataset": 1,
+      "image_id": "fruit174",
+      "reviewer_image_id": "7c6abdba2a1d8e34d6698d79",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit21.jpg",
+      "file_sha256": "9c205534f0b422e521dca8f7258f53bb7e3bb8539381eaa70e60c2548c5610b6",
+      "pixel_sha256": "0d1b152a80d903fbb7561641cfbf1f581a88590dc711aba9944bd258cf187054",
+      "dataset": 1,
+      "image_id": "fruit21",
+      "reviewer_image_id": "215263d185e57a32f471b7c4",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit69.jpg",
+      "file_sha256": "127800149050dc9d06a43be11e4d2103fd72d4e745df141c7b752b8eef7e9861",
+      "pixel_sha256": "0e2747e9fa3e3f967f2f1b9eb8bdbffb8334af48b110c9b74f7661e050ec518e",
+      "dataset": 1,
+      "image_id": "fruit69",
+      "reviewer_image_id": "9a9b0bd97a944ba4275eb081",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit135.jpg",
+      "file_sha256": "39950a744ebeeadc0a614e0d07c499d1ab657a3e8e623c678c6b90e717a3b0ca",
+      "pixel_sha256": "10183443ba95065df7f924ad652ce2405b3b9f9abd738776fbe1fce4b07584c6",
+      "dataset": 1,
+      "image_id": "fruit135",
+      "reviewer_image_id": "63bed4db0316817a042a9d3e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit61.jpg",
+      "file_sha256": "16767f321338b976424a9b81dc7abe28391d4c3a7c62b56d40b9654d0ccb2caf",
+      "pixel_sha256": "128f44de79691e16a0011b7fe27f4738e56c51c523ba41121fa1cea2d3054b1b",
+      "dataset": 1,
+      "image_id": "fruit61",
+      "reviewer_image_id": "ed10320e6ebf7dcdaa57c5bd",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit147.jpg",
+      "file_sha256": "64bbe36c3a18b134c742332fca6169cdbecd3151460de0d6b1cebce7bb736ad1",
+      "pixel_sha256": "12b003b7cc627c6361dadfc12bceebf9b0a12f9c4ebbe152fd3109162e0db611",
+      "dataset": 1,
+      "image_id": "fruit147",
+      "reviewer_image_id": "e43309f938997486335df537",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit0.jpg",
+      "file_sha256": "5fa6e4a2d7addfa278fcd4cc700ab4d6f4622a96b1109b3d621473d78b72c3ff",
+      "pixel_sha256": "6c51084904468899a1c1a3a865fbac95687cb0c0988c70c2b6e35176051ca632",
+      "dataset": 1,
+      "image_id": "fruit0",
+      "reviewer_image_id": "7dcbff1feb1940d2d740c6a8",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit1.jpg",
+      "file_sha256": "d5352fe5c35aeb2dc6a5350594a377f7c0520c2fb542721a3b7604a23a454d4d",
+      "pixel_sha256": "e641d8eadaabc1e3dda1b4f33526ddc553e3c6fad91edb7b88a9b75349b6893a",
+      "dataset": 1,
+      "image_id": "fruit1",
+      "reviewer_image_id": "05c0b59eb4324ae240ba57ef",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit10.jpg",
+      "file_sha256": "acb27ade0d0a320c85d4537d620ac6610d3ab737e3b2e11f29a6b71233b2244c",
+      "pixel_sha256": "a918c68e9ad4582a8c5f1e016c1e0495c72a0f0409b08db41bf201e1b2c6b712",
+      "dataset": 1,
+      "image_id": "fruit10",
+      "reviewer_image_id": "da939643161c7bdb350b4905",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit100.jpg",
+      "file_sha256": "ef06ae8e885cae989b5264af61006b1032e3a62f4ba634c3a8d57dd7113dff17",
+      "pixel_sha256": "49c219b90ef5cf57604295ad7464b7e4d021f85fe8533698e808a61c6b4e779c",
+      "dataset": 1,
+      "image_id": "fruit100",
+      "reviewer_image_id": "2723628a329c111309435a0e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit101.jpg",
+      "file_sha256": "743340b7f148bc9335f84e37855223ae300b222b84f63b17bc45d527b2e43ca9",
+      "pixel_sha256": "c3b416601773c494883f1b7fdd0a8914b4612ce3f4942dd5dd97948ed2980548",
+      "dataset": 1,
+      "image_id": "fruit101",
+      "reviewer_image_id": "8c3b81a81391175e13a83026",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit102.jpg",
+      "file_sha256": "3b28554d575f85cce598e343b56f91d54a59150fe429fdcc20c94619e4c9401f",
+      "pixel_sha256": "5c150809224687494593a7bbc9cfb5856ae209cd512cdd249aef85cd7bfcae8b",
+      "dataset": 1,
+      "image_id": "fruit102",
+      "reviewer_image_id": "fa9f26926e10849cdc6495a5",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit103.jpg",
+      "file_sha256": "87110d567307e922be54a1c4fd6714d252a9aceb4a27ac2ef647fb3b72c2dba0",
+      "pixel_sha256": "27430379be9aeb550821d4bb7ca13cb339ac505ef231fa396dd4714a6ae36e48",
+      "dataset": 1,
+      "image_id": "fruit103",
+      "reviewer_image_id": "923e3b642c8d64e7842fcf40",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit104.jpg",
+      "file_sha256": "39e64eeb9668a542b87a49059cf9554114d3aa151b329626537b3adae9568ae1",
+      "pixel_sha256": "ad763eabf985c490d1257a09c371e6eb3a5d0d605b6af09d334d2a3ea729a7c4",
+      "dataset": 1,
+      "image_id": "fruit104",
+      "reviewer_image_id": "bd6b087cd65222138560e746",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit105.jpg",
+      "file_sha256": "ad338310d9507e2c77907fba2dabb2d78beacc157cc17bee61bd21ec771771c6",
+      "pixel_sha256": "3ce6b981ab2020fd557d76cb3f3e2e4df8e6ed3f003e241e2d2da0e06494fa9c",
+      "dataset": 1,
+      "image_id": "fruit105",
+      "reviewer_image_id": "db7d7ef12195afadafa66610",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit106.jpg",
+      "file_sha256": "5859ec86eee7c62b5180ea21e7b2afcf0f6f14e141466a29dd2b6a0a7b6bac17",
+      "pixel_sha256": "c3e0f8160c891075a9cb91ce2179f5183ce6777d766d87de4c2af6cbab4cb8f0",
+      "dataset": 1,
+      "image_id": "fruit106",
+      "reviewer_image_id": "1ee8845aa1277f57448a8f11",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit107.jpg",
+      "file_sha256": "18cdfd4dd8ad1eaef18d3e01e57d6c251a75492df188dbb53c58df3eb32bdec8",
+      "pixel_sha256": "b10fc5e5afa46fbff8407bf30c7c1626c2921a527d2aeebb6f4b01462e148ea8",
+      "dataset": 1,
+      "image_id": "fruit107",
+      "reviewer_image_id": "2d5d0a7d3c29143cfb79914c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit109.jpg",
+      "file_sha256": "b97ba511b0e407c964da73d21397913cb647ed9a5313b25ec304a7b44736d541",
+      "pixel_sha256": "b73156917f29b0f1213d1dc5e5421a0f847fc5c6d28da4e94c98e0bafdcafba3",
+      "dataset": 1,
+      "image_id": "fruit109",
+      "reviewer_image_id": "e9656d8a1fc17e15015577a0",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit11.jpg",
+      "file_sha256": "67353f21c16fc212e51124b21b8e756dec2557ba28e301e178929208f766f1c3",
+      "pixel_sha256": "59c5907c27e950734d9c40878526441b83b598240af57eaf06b196980f2d064a",
+      "dataset": 1,
+      "image_id": "fruit11",
+      "reviewer_image_id": "6735fecbed64ec29012cfa94",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit110.jpg",
+      "file_sha256": "26637b2ad4061c6660ce0cf081e82f19c5ab1f2ffc892b89a0ea3c1c0773251e",
+      "pixel_sha256": "a95057b01df41fac3e19c0c3114bb7edfaea4cf9fe6fe831a14419a5a6e80070",
+      "dataset": 1,
+      "image_id": "fruit110",
+      "reviewer_image_id": "833e33f4cfafb810e0f4292a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit111.jpg",
+      "file_sha256": "27993fdc3b96e69503ae197638333328ffbb7a18892f9bf1f0150d30efbead56",
+      "pixel_sha256": "84a3d224cbd95c4e9de12eb65ae0939ac5d88005339407277501dd1517194afa",
+      "dataset": 1,
+      "image_id": "fruit111",
+      "reviewer_image_id": "a69fd130ed4a1b000b80e7b4",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit112.jpg",
+      "file_sha256": "eabf2ef68ff7ec00b114d6a5b5d374f064411e61ff2e08fe6ae8d65f37a556d1",
+      "pixel_sha256": "59da4dd2a915171cb37c6d1ea45d4b9867fd5915d20847779fc772c7b4149b3e",
+      "dataset": 1,
+      "image_id": "fruit112",
+      "reviewer_image_id": "9b1a3aa62c35d8dc6a41007e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit113.jpg",
+      "file_sha256": "720a6996babee07d5b0e531963eea192e13d74c738fccac07b1e9cd9ae54401a",
+      "pixel_sha256": "cfec9be0244567b0c922771f5eb0a32bbe7a732ff530aea142e3312d8e90a1c1",
+      "dataset": 1,
+      "image_id": "fruit113",
+      "reviewer_image_id": "63ec669f9167eb0388e508fa",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit114.jpg",
+      "file_sha256": "c01d34c05c76c4aa890683b7f15db8d12aaad7bc50f6362223261cd3f8b64875",
+      "pixel_sha256": "6dee95a0730324c29820fd011276b765b41de2b7c23255c28f702e429bbe2063",
+      "dataset": 1,
+      "image_id": "fruit114",
+      "reviewer_image_id": "87daf2126df2ba264d6088b3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit115.jpg",
+      "file_sha256": "c9604ca7b80023c0987ed2e28b4108995dcb28ef4c4df0d43765e9876d1a0a3e",
+      "pixel_sha256": "cd26e47859ab6f4d18d1b16a16456a3834d28b477cd8a1b4b2aac630802fea22",
+      "dataset": 1,
+      "image_id": "fruit115",
+      "reviewer_image_id": "fb598636756a882d4df89606",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit116.jpg",
+      "file_sha256": "0be8e7934ec04aa747c7b589d14ec554fa7bc928eed53c643ad22449b4117f7d",
+      "pixel_sha256": "9d79128f493f003e69c0257b87e1bf6511958cb78c0f96d935614fbc1991b044",
+      "dataset": 1,
+      "image_id": "fruit116",
+      "reviewer_image_id": "85a293453bfa6f9330a854f5",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit118.jpg",
+      "file_sha256": "cb4d6e0f04a0c388cb84e1cbe007810e7517bcf6b7e455c79f9705d50e276cfe",
+      "pixel_sha256": "e537852f3e1150ad6e936cc99e40aba88548afc894a37b3f1475836442253a03",
+      "dataset": 1,
+      "image_id": "fruit118",
+      "reviewer_image_id": "ad6e891970a82385994dee5f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit119.jpg",
+      "file_sha256": "7e3b96c6bc1b71be40f0f97edc7fa15794769b9b267dff7b22a5b7e03f401b8a",
+      "pixel_sha256": "4168c3d643766f3b37f59d7742ef10a0a6c213600d00c155352652ccb7705b68",
+      "dataset": 1,
+      "image_id": "fruit119",
+      "reviewer_image_id": "d30d1675a766350e94a90fd8",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit12.jpg",
+      "file_sha256": "6fb9e8ba61411f1acbc4c2878d2b46870f2911aeb0e091dc1a9bdb543026de5e",
+      "pixel_sha256": "68297187213445c321515748ef26b0dd12aca040815d6e28710b4e4092c83b77",
+      "dataset": 1,
+      "image_id": "fruit12",
+      "reviewer_image_id": "096812ec6d869d2ff6beef90",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit121.jpg",
+      "file_sha256": "b1d20c9bbd1dd2a0248cb529b68026f0d370adf7979e44f3172141957bda5a8b",
+      "pixel_sha256": "5f140edbbb06fa8acc3be1a26b49de648b6a464ecec97c75b377fc425a283683",
+      "dataset": 1,
+      "image_id": "fruit121",
+      "reviewer_image_id": "c84f9a57f6197c9fb5a47f9d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit122.jpg",
+      "file_sha256": "0484c12fbe9d56edb24f31043ba1c9d534cdfe36fdc1bdff18a139f47c31c541",
+      "pixel_sha256": "7987bd5057266ec9353b24fea68cb469dad32dc9d86e1fc39f38fde908c5f514",
+      "dataset": 1,
+      "image_id": "fruit122",
+      "reviewer_image_id": "7e92a2f0307822074d3acd77",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit123.jpg",
+      "file_sha256": "60a15df888a23e8e1270cb6c42b5a322160d3e0ae7e1d13e73b9f6683c2f37e8",
+      "pixel_sha256": "2ee777c5a4f769ea35229bf35c80ffd0e68a81c720e778fbfd12c0b2ce200b92",
+      "dataset": 1,
+      "image_id": "fruit123",
+      "reviewer_image_id": "03d0a9d25edbb76deeb21958",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit124.jpg",
+      "file_sha256": "1905834d92f69b68cc494fa4902c55f0e612d471738888f5fc9df35e83bcafa0",
+      "pixel_sha256": "baa668a2b08b74688c275f33753f0d8c54bc77d312fa8e62fd3d38e844e99a18",
+      "dataset": 1,
+      "image_id": "fruit124",
+      "reviewer_image_id": "06c072fbeedcd4e0d9cc8769",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit125.jpg",
+      "file_sha256": "96a05387d716c7f9c796f1607e133c875f1d26681d0630f9ade05204e2858bfd",
+      "pixel_sha256": "da1e6e9f564f4f951abf176efb2ff296d71e4dc67803276bbbb5588c58ad7a23",
+      "dataset": 1,
+      "image_id": "fruit125",
+      "reviewer_image_id": "19dcbab95059094651fe2bd2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit126.jpg",
+      "file_sha256": "e542df30c2c31673f09694410ab89274e9fcb68ff4ddcbb99d1d9c8324efd194",
+      "pixel_sha256": "efa90a3d27fc63777f62f41026b9b185161a9dd4cc79aa91dc9e66cc90d6acd7",
+      "dataset": 1,
+      "image_id": "fruit126",
+      "reviewer_image_id": "c1eb5e0b662a2f8517cdc903",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit127.jpg",
+      "file_sha256": "cf4e0d605c03017d94691c3f2738b2f330392e6d7de0a9cc41af0c90a5e731bb",
+      "pixel_sha256": "16514b09c62d0282a9dd0f1c21ba437116ea98dd6487447425752456b4fa6894",
+      "dataset": 1,
+      "image_id": "fruit127",
+      "reviewer_image_id": "6f33eda516d586f9d20f4940",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit128.jpg",
+      "file_sha256": "dc14643f6c3b362ac0424568d13b666761c401edefba963f3432664345c7e098",
+      "pixel_sha256": "f1bca547968ec75bc024161d38a412eedba250eff45032edc68cd88c0a9f0d1c",
+      "dataset": 1,
+      "image_id": "fruit128",
+      "reviewer_image_id": "dcf9015287cedb9d548b8b83",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit129.jpg",
+      "file_sha256": "cbafc2ab3ec756afd28a64d231956483ab38d71c3ea58767bee4ef7834ef4995",
+      "pixel_sha256": "25748436773cc0074c16c602e8a445f05b32cb54bdfdbc874714d895b9cb222b",
+      "dataset": 1,
+      "image_id": "fruit129",
+      "reviewer_image_id": "3dd956131ddd9e23da68b189",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit13.jpg",
+      "file_sha256": "7eee46907c03bebde8787dee1b7be2df7c0415e8856618e7451d9379d6a88b4d",
+      "pixel_sha256": "6a2c284bfbd1e54b8b4753f88a6e5ae712631fb1ad35757c58176cb4d066d3c9",
+      "dataset": 1,
+      "image_id": "fruit13",
+      "reviewer_image_id": "64cbee3831681537b463026d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit130.jpg",
+      "file_sha256": "5679f46462d1e64e5dfd54b59311501d6cddacbcc8f953a0b934f3c4e768bd24",
+      "pixel_sha256": "756bee1fa01c3abc68b027b60a045b56c71e9d90e188381454ba3d34f8d84fc4",
+      "dataset": 1,
+      "image_id": "fruit130",
+      "reviewer_image_id": "cc13519817742def3c6ea14c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit131.jpg",
+      "file_sha256": "f63e5c52daf540c30a0d7456c986e4640ee36ced57b7804cf7fe82f8ec723136",
+      "pixel_sha256": "80facd59b7641d313c53177041ba73d3573220c2aae2d25d8f8b04c1ee3f453c",
+      "dataset": 1,
+      "image_id": "fruit131",
+      "reviewer_image_id": "172a4b5349e3904e5a5916ec",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit132.jpg",
+      "file_sha256": "dbd8e146e30be60b203c9aaba7714eb30d6558513f66c943b3a1dd245bc7673c",
+      "pixel_sha256": "e92e0fb315845d7be09cae28e3daed31f259016e07ff01a940dd1025061b0853",
+      "dataset": 1,
+      "image_id": "fruit132",
+      "reviewer_image_id": "e6c236d7b2599469bd027b1d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit133.jpg",
+      "file_sha256": "f83a1db4e66d1ca0b01aaa2b8036e68ef565109bba081007713bde1e453d8c29",
+      "pixel_sha256": "f3cc2b00d02e03198a0f7972b5ac57b9c6c4c9e2c6a2e94f285d36328f889ba4",
+      "dataset": 1,
+      "image_id": "fruit133",
+      "reviewer_image_id": "dca3c47d36745edd77a91f3c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit134.jpg",
+      "file_sha256": "9d9990a80fa0e94b76d499f914be2509facacafd32c08e22e49128dd41e8976a",
+      "pixel_sha256": "6bcc4ca39018f0b03482c8d3059b1827e346df0483ae0db9cdba8bbb12ff57e2",
+      "dataset": 1,
+      "image_id": "fruit134",
+      "reviewer_image_id": "3a948cbad5791cdd94e93167",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit136.jpg",
+      "file_sha256": "8f4a9452ee1ec295dc22e5d603efe8255cf08397c96302ebd83d88cd4aed1d94",
+      "pixel_sha256": "9ea4fbf392a37caaa58f99be85eb01671a7b365b864fafd65bd6cfe9dd30dc15",
+      "dataset": 1,
+      "image_id": "fruit136",
+      "reviewer_image_id": "18dfa247b3635090a4a073d1",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit137.jpg",
+      "file_sha256": "df7eb815c7a612a4bfb1a4d54268c1d67b5cb7bf499aed8e36a3fb2aa8d46f78",
+      "pixel_sha256": "a7c5cd388927c3c93f4a6ec4ebe0b976146337573c53d0be77fc099f992002bd",
+      "dataset": 1,
+      "image_id": "fruit137",
+      "reviewer_image_id": "ef41fc0de966eb46f8e05bd8",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit138.jpg",
+      "file_sha256": "2b3fc977088aca39c1936bafbc19e30bbb0348e1b4212bb2eb6769f8f3b3174b",
+      "pixel_sha256": "c37b3c36f39395a9021697a562c0ea7e527261bba14629af379249873c269061",
+      "dataset": 1,
+      "image_id": "fruit138",
+      "reviewer_image_id": "03a63b7908e91fa5408079f6",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit139.jpg",
+      "file_sha256": "75ecaeb990f1881bd85a119557fc971d855ea74f091d20468ed3cb76a227c07f",
+      "pixel_sha256": "4a7ebbc4a6f9a5e83911f5597ba4e5e0f95d7aff37c4876dbdc99ab36d607a0b",
+      "dataset": 1,
+      "image_id": "fruit139",
+      "reviewer_image_id": "7ec06a96ea64033d13a0a386",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit14.jpg",
+      "file_sha256": "9686a3b55c9b44cb4db328c2d7ef9f91710c664acf03df4474b67312c4225575",
+      "pixel_sha256": "5c27af62b367ba555ca175309529dfe01575fac8ef19de925babb7f7c0e7f27d",
+      "dataset": 1,
+      "image_id": "fruit14",
+      "reviewer_image_id": "404d9e45c81f1f7043ccf7fe",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit141.jpg",
+      "file_sha256": "2b652af5c14ceb307a03af3ff1195a8ecf5eeb1597df814574d1a62188e6df33",
+      "pixel_sha256": "13230980c605114f0746713d3af9ab9181d4b81d227353c09e237bce05ee3b2a",
+      "dataset": 1,
+      "image_id": "fruit141",
+      "reviewer_image_id": "7c3434adee6ae3b0924f384f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit142.jpg",
+      "file_sha256": "59cc03fbfdc6c7d9395eb633f5b7decae3fbb72c74c27b1b299f9e828e21bb5e",
+      "pixel_sha256": "42dc7418b7ad4971994afddcc796b5cd1c741126743bf7cdf3356586156f4783",
+      "dataset": 1,
+      "image_id": "fruit142",
+      "reviewer_image_id": "59c505296c03477133eb8a0a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit143.jpg",
+      "file_sha256": "47e630576eb4a402ed124bbc73c86b2802634a0f02b8cc74baad93db9a3ac3a8",
+      "pixel_sha256": "4567bbdfd5fc8af2c8f80cdc62caca48a0e66afe239c8c0ffca246f7aedabfd4",
+      "dataset": 1,
+      "image_id": "fruit143",
+      "reviewer_image_id": "fbd593c71146bb71204300af",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit144.jpg",
+      "file_sha256": "bb8ee9229463fe8079a4b6ce5d77bf141b7f5ff250be17da3ed27dfed9b1dbca",
+      "pixel_sha256": "42c8baf06f125a5ec52bf7042c0b07ac6fb9478f159eb0caea59ad67e26c180d",
+      "dataset": 1,
+      "image_id": "fruit144",
+      "reviewer_image_id": "9bd8dc6dc91b73fd8f44f769",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit145.jpg",
+      "file_sha256": "c61f0116f46f812b4e4b982b8e630088cf967cd32f6637f83ed428b73fbd21ff",
+      "pixel_sha256": "d12be383e2493fe7c57c00edd8cbcc6ef1ec18f63565db663e4f189385b96c5b",
+      "dataset": 1,
+      "image_id": "fruit145",
+      "reviewer_image_id": "9339879fdaac29346702505d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit146.jpg",
+      "file_sha256": "0c58b884703fc31d0a4281e92ce5986620bc495d78a0269c2fe9af9706fef2ba",
+      "pixel_sha256": "5182a479de93ef931fab82027cd6283f556ee4e38bf76d272926fa200d14e11f",
+      "dataset": 1,
+      "image_id": "fruit146",
+      "reviewer_image_id": "7d585148133d4dac078e4036",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit148.jpg",
+      "file_sha256": "8a73ca12b582b859ae13645666f79e6e5564183b7af995d9d21fa2b4f7b1c867",
+      "pixel_sha256": "e468ee6d4b230a9f10beb1d9558b37d091962d29cc554e23b6a70e75894d75e3",
+      "dataset": 1,
+      "image_id": "fruit148",
+      "reviewer_image_id": "373649434714ab872d66ecfc",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit149.jpg",
+      "file_sha256": "b05ca0ab539e11794182ebad4e13f81289eaaf54e957ce2daa09c8aef3a67692",
+      "pixel_sha256": "18e3ac68f1a00dcdb61c5cdccf9f8f606376ea00b7d77ed8e80cff6542d8092b",
+      "dataset": 1,
+      "image_id": "fruit149",
+      "reviewer_image_id": "41cf970f84b2c24a43fc37de",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit15.jpg",
+      "file_sha256": "352edd27ce76412ee066b928caaa5771f9f178780a026487504ac0ff55caa62b",
+      "pixel_sha256": "7e4de44041ad763228efca963c65dd36678eb5ff3ce663b805ccb88cce772406",
+      "dataset": 1,
+      "image_id": "fruit15",
+      "reviewer_image_id": "550d60e1fe74882ff4b506e7",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit150.jpg",
+      "file_sha256": "eb87cbe518c0bbe0c4ecba7c76038285ef3e351bcec7cd492ab54b52bc5b9370",
+      "pixel_sha256": "7a599345c6fd68e9a567e749b58e5fcfa27d273babf0276361a7f359e707cfaa",
+      "dataset": 1,
+      "image_id": "fruit150",
+      "reviewer_image_id": "e69f19c045776eceda22e659",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit151.jpg",
+      "file_sha256": "442e4cf2b8f388b2ab411206049bf8bf59afd3a7d482d23385221f8327888db4",
+      "pixel_sha256": "43597178370abffc473d3fedb97f93aa39e256313eb4c9dd27b5bf473a4549b9",
+      "dataset": 1,
+      "image_id": "fruit151",
+      "reviewer_image_id": "bd0602f46240bd29de92de39",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit152.jpg",
+      "file_sha256": "e41191d87db4c19e84a49fd56df346d468256fd03646ff6a64ac4e18bb540840",
+      "pixel_sha256": "16749f02bebe9cf2eca1d7681211fe73cac8c5eeb55fcbe0412626e281887439",
+      "dataset": 1,
+      "image_id": "fruit152",
+      "reviewer_image_id": "81fe43a4893c536cd5f8436a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit153.jpg",
+      "file_sha256": "b3a8ab963c571bed69be0a65fc7daddf26dc74eddff590e729e1f0cab0c42661",
+      "pixel_sha256": "590098fc217861e10900e8d1f0d38797b381c9cee6519ea6ec58ec2eb006ae78",
+      "dataset": 1,
+      "image_id": "fruit153",
+      "reviewer_image_id": "41a0d604447186384c03ac63",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit154.jpg",
+      "file_sha256": "2722d1d4c9641ff081a472bed909fa41d9b17c885b8895343f05d1dd15141950",
+      "pixel_sha256": "5febf12ab91391feb6c89db2cc88ac6151a5ab9664074bc7d8254e3331644a1d",
+      "dataset": 1,
+      "image_id": "fruit154",
+      "reviewer_image_id": "002b36839204924d686d7664",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit155.jpg",
+      "file_sha256": "cfcb2718d33ef0588b922ff203a34795c5be5c4f81ffc126af9a392f644f1e96",
+      "pixel_sha256": "71c9cc42d33ff689b2acaefba1ba07ffa9fb79fc122a099b415102a4400aaace",
+      "dataset": 1,
+      "image_id": "fruit155",
+      "reviewer_image_id": "e5c6b8c3b8dfd63980dd31d2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit156.jpg",
+      "file_sha256": "0400769a804c70469f51c6fe046a496496d9e57fb2c27bb883b2a89d893ea313",
+      "pixel_sha256": "51118b71665c9c4a571ffd705f71af855eb51166a484b6b0ac43615dd5f7342f",
+      "dataset": 1,
+      "image_id": "fruit156",
+      "reviewer_image_id": "6272f7f3462fc561b0f7fa98",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit157.jpg",
+      "file_sha256": "5be329bd108c2bf55119716214f670acc2205d2b16965548361339a92591f550",
+      "pixel_sha256": "c5049cc5f885881aaac33fa31b5847cb9c6da3836593a208cc40aefb61894329",
+      "dataset": 1,
+      "image_id": "fruit157",
+      "reviewer_image_id": "e05487d720e18441f688ab76",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit158.jpg",
+      "file_sha256": "f71e704c11acedccb3572d77059bc900983288b0e37ec098af30894ec4621fed",
+      "pixel_sha256": "19ad19a2220f1f108eb00a0562a0a323e581f15667e870ed75a6754985dc44d5",
+      "dataset": 1,
+      "image_id": "fruit158",
+      "reviewer_image_id": "f36694f22697b6c25790a65d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit159.jpg",
+      "file_sha256": "a83fb16084761e8d5a436b1a5a2dc00d8f4213524d5970d87f3e7d8477eb327d",
+      "pixel_sha256": "c1bbc951ff7c4046f9ac7f720aeccda4aebb6f149ef9525b08187b5fc7b1d698",
+      "dataset": 1,
+      "image_id": "fruit159",
+      "reviewer_image_id": "17fddcb6d703d71c782a188a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit16.jpg",
+      "file_sha256": "87f56d2b7ab069bf28b0fb219348473d9d0f6bafc547db5f08ee00512e3a461b",
+      "pixel_sha256": "999ac9e484273fca4d8c25b6708e4ca5cfab5685349faef3c42a8a36e25b86ae",
+      "dataset": 1,
+      "image_id": "fruit16",
+      "reviewer_image_id": "bd3bbcf890f2711a3d32a0b3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit160.jpg",
+      "file_sha256": "a2a7523a7d0ade9794d55c1cb9abe5c9ce203a00072e3f7b7babd25e73b5d990",
+      "pixel_sha256": "5abdf76d3f79bf4095b131259fe9a4edc7c6d12291e75978af4a5ed6f2554d28",
+      "dataset": 1,
+      "image_id": "fruit160",
+      "reviewer_image_id": "348fccb57f570afef7260a79",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit161.jpg",
+      "file_sha256": "38368b12c5062634764291163dd847ec99a8353377c7fa54d70c369c8ebadeea",
+      "pixel_sha256": "35a3c2e4437de4f8d3c9af802870b0cfd75b85d9f3932bc57d1a3c7291d896b6",
+      "dataset": 1,
+      "image_id": "fruit161",
+      "reviewer_image_id": "fe3a857cb621c87e120cb0a6",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit162.jpg",
+      "file_sha256": "d072e697f6dd39f301109f23835542c407a2b8dc616abcd40fb4a54d981fe5cc",
+      "pixel_sha256": "3edcc2adcb27cf8c0eaf6b7da5a72fc3ba0c7a7908fd5d1d22f10c36a80c5b17",
+      "dataset": 1,
+      "image_id": "fruit162",
+      "reviewer_image_id": "7123cc5d9ec41ece37de88ac",
+      "width": 300,
+      "height": 400
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit164.jpg",
+      "file_sha256": "7eebdcb542e3ba5979844d7fda3705beba444cd4218319209a0b1230df31af46",
+      "pixel_sha256": "a9a6e830f66b43389fbf38645dccbfcd55a7470404d447cdf31b737d72321414",
+      "dataset": 1,
+      "image_id": "fruit164",
+      "reviewer_image_id": "be478b217515b3c9d5e657b9",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit165.jpg",
+      "file_sha256": "68830f0fa94a696eea323219cd294b29fd98a2b9223420624f6feaf65ccbe1cd",
+      "pixel_sha256": "452e27ae22703ae00b742a884c4b4b3cd9819551144b20b0262c7f1d57b6eccb",
+      "dataset": 1,
+      "image_id": "fruit165",
+      "reviewer_image_id": "0ee62110226100d99e928140",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit166.jpg",
+      "file_sha256": "261946080f72ca626de8259ff0fd500ed00d60fceb16cab377b1007487b5230d",
+      "pixel_sha256": "4864dcf34fbb77ef83238b2fa43977c2121bf758ae9a38f5e61962871854e3dc",
+      "dataset": 1,
+      "image_id": "fruit166",
+      "reviewer_image_id": "4571f060661f380383f2cd31",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit167.jpg",
+      "file_sha256": "7375e0ca8ef7d4131eafd68b819688ee5d7710e310d2a4c2085e717c619447d7",
+      "pixel_sha256": "411fed929cbf5b2ee5bf898caac3653bf0d34fee130ffa2332c0b07ae391b6f9",
+      "dataset": 1,
+      "image_id": "fruit167",
+      "reviewer_image_id": "2d14d6dddfe2cdc8b1d0e2cf",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit168.jpg",
+      "file_sha256": "e2bc9bab49876312c9bd97d40c475bfde316898ab31e71630bd78b6c345d090a",
+      "pixel_sha256": "61a70f03ae1138e6186e5cedb398c6d1860d2e56fa44bdcf826f5d241710c246",
+      "dataset": 1,
+      "image_id": "fruit168",
+      "reviewer_image_id": "417f173785b1bd5190a34f94",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit169.jpg",
+      "file_sha256": "f1d9be683ae724dc19cdcfce9069a3cebe5de1bd6e8437e182ee5abc4c77baa8",
+      "pixel_sha256": "a13323fe5880a2ce1ab8530ac6fb043731458301d23c0a69eedf52f28453f062",
+      "dataset": 1,
+      "image_id": "fruit169",
+      "reviewer_image_id": "3820b881601ce48e11920b9d",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit17.jpg",
+      "file_sha256": "7061b0c39969a93a9153ad026ad3d4461e9454ca191497ab7503b68723839a28",
+      "pixel_sha256": "a3409c9072788cc8f8c3da3ae4927806555aff331ba4d52169d414c99a70483e",
+      "dataset": 1,
+      "image_id": "fruit17",
+      "reviewer_image_id": "a9d3fc0d258bf909dfff5aa1",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit170.jpg",
+      "file_sha256": "9c97b70be73265cc58ce259bea354ceb9dc141939c8fa0e17ce9d7e529f50928",
+      "pixel_sha256": "f0e07de83dfc314ef2c935850c408c9e9906a2397a2dc6d189882f140d48057c",
+      "dataset": 1,
+      "image_id": "fruit170",
+      "reviewer_image_id": "a9d1f2b24582cd04c3204ffb",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit171.jpg",
+      "file_sha256": "d76c53eb529d200e491703f633d49ac135c4fb7b1ccec9552d6bceacac1830df",
+      "pixel_sha256": "2346aa01bc0b5c3cb2c65dde7a313fafdb36e9aaf5e1196bd0644943b3c4c53c",
+      "dataset": 1,
+      "image_id": "fruit171",
+      "reviewer_image_id": "fe4d9377ad9fa6a327821852",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit172.jpg",
+      "file_sha256": "2c8ab06b5bc29755cbedf888cc54b952a402e3a19187db1e23f7e6ce3a6810c4",
+      "pixel_sha256": "195ae887308e94b36e58e7b0dd6733c78ece3bae844bb70bbf9cac77bb66b10c",
+      "dataset": 1,
+      "image_id": "fruit172",
+      "reviewer_image_id": "ac88b3bfbcc1de178203fe2a",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit173.jpg",
+      "file_sha256": "5b0a5d1f0348bbc6b0ebe086fc1347dc813ee84a30e22c669f43ce057f321de7",
+      "pixel_sha256": "f3dfb0c74d785fe696de245814eee2cb338ab968cef48881f897f4919bcbd8be",
+      "dataset": 1,
+      "image_id": "fruit173",
+      "reviewer_image_id": "32c16fc386e5810f3b53713b",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit175.jpg",
+      "file_sha256": "1c62afb62bfda78edc01f85b0cf381c4654bc606fadd85035fe3a3cfb032df05",
+      "pixel_sha256": "4ded93004b3cd66a65c83fbcf2c0b999e3478600b0113208a7b6ea6b6ead6451",
+      "dataset": 1,
+      "image_id": "fruit175",
+      "reviewer_image_id": "bf7410792edb28c794476207",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit176.jpg",
+      "file_sha256": "e04b8718c311545da3de164467387582fa96887fda90e5f996f8f0e99e66c23b",
+      "pixel_sha256": "e2b56f97ccc6bef256bc358023f67e6fdf6d95217c81cb3c8d58be20fa075815",
+      "dataset": 1,
+      "image_id": "fruit176",
+      "reviewer_image_id": "d471cd7ea182b21faa72c57a",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit177.jpg",
+      "file_sha256": "787762d8ebf15ab039ed2d009f0cf765091e50419a797ed90d0c84902566b3a2",
+      "pixel_sha256": "fccc48f57f264357a2583e88678d5426a5dfdae5ef61b46a0da65c305912c73b",
+      "dataset": 1,
+      "image_id": "fruit177",
+      "reviewer_image_id": "ff691bbbdda7d69ba9e55919",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit178.jpg",
+      "file_sha256": "8066bc63f4c4f0f9bbb093526471dbd8b2bc23aa027e5b463b0f56fd3b1c25d6",
+      "pixel_sha256": "13e28c23ec5ee229e74cf21be943394d973069ca945a08abfd4064fdfb14e3a1",
+      "dataset": 1,
+      "image_id": "fruit178",
+      "reviewer_image_id": "d17e10a8985e83c843755827",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit18.jpg",
+      "file_sha256": "23843f64093bb5d7f02033d60cd59ebd5585e72d2faddfb8fb680a4db175a0bb",
+      "pixel_sha256": "66e1685e5fff205445eb97daa1eb00d3ec9eed1c0760dd2d64641f23be366570",
+      "dataset": 1,
+      "image_id": "fruit18",
+      "reviewer_image_id": "726ac76808ac9d7302dbadda",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit180.jpg",
+      "file_sha256": "3b334ec859cbb369bb4567c8522c01f0be06630fae1f23b0e981be9601c5486b",
+      "pixel_sha256": "eda85e1c5d5c052a0c9916a632ce1e518dc493a0dae865442d16ce204edb3319",
+      "dataset": 1,
+      "image_id": "fruit180",
+      "reviewer_image_id": "ea5cd72e8d58fdc91190c455",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit181.jpg",
+      "file_sha256": "c1958846ec12e975bdfcb2e3a1f1e42bcc92af916fde14b9ab0eed79f390f968",
+      "pixel_sha256": "177d2aac7ba2765901a6c21bb94f644e68b76f77514fe5d80cabb6b56cf9488d",
+      "dataset": 1,
+      "image_id": "fruit181",
+      "reviewer_image_id": "d492023a4cef5b07251c8cc7",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit182.jpg",
+      "file_sha256": "3a8869ecde044de4526d3fa4ab482fea0a0774a48f1ed6f5fbadd0bcfb9110a9",
+      "pixel_sha256": "ae3771185be30412cf6e990109cb12bb5ed13fb0c8c047d7874a181b4738f8be",
+      "dataset": 1,
+      "image_id": "fruit182",
+      "reviewer_image_id": "b530a91a5dfe35945973d9c4",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit183.jpg",
+      "file_sha256": "245685e422e2a5063e895fd61f1ae2f4afea515b3c44ed6cbb7713c481867a8e",
+      "pixel_sha256": "315505ac9ec07ce052890c755cd6e679ef16318d2e900dd7c0f727281ad98d4a",
+      "dataset": 1,
+      "image_id": "fruit183",
+      "reviewer_image_id": "22e2c3ee502227337a846a71",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit184.jpg",
+      "file_sha256": "bd3c21457a866eb6a4b9ea28cf440e8da72738a2327d8b2ac17c60848267cb5b",
+      "pixel_sha256": "88db60318e02d119523d2c8a3adc75d6fe72df03fe35cd0378f65e66778b31c3",
+      "dataset": 1,
+      "image_id": "fruit184",
+      "reviewer_image_id": "5a62264dc4a3d6168e2079a5",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit185.jpg",
+      "file_sha256": "021d3d15c3a6892e15a8ef50957727c3705733c1d40f9309275635473dad3686",
+      "pixel_sha256": "8a0484b470aa2189a949c1915578f10784736f156011642c7d23382aac9e099f",
+      "dataset": 1,
+      "image_id": "fruit185",
+      "reviewer_image_id": "240e1c4e2dfbc621c374dc31",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit186.jpg",
+      "file_sha256": "68e67f62328512cb6638d5e613e7bc44c93205c73df7427702b74406d7eff017",
+      "pixel_sha256": "2ee8d9dcba34eda1fca1c05ced9001f5af25e3a47565e686107cf698361be2fa",
+      "dataset": 1,
+      "image_id": "fruit186",
+      "reviewer_image_id": "df85fefdba51652004376fe8",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit187.jpg",
+      "file_sha256": "72e00b5a1dcd7fade81332f87b38243e4faf72e17a88a242411b5e31656352e1",
+      "pixel_sha256": "5efe795014620f02a967175e14b490324ff5f6fa9e25ecfff182ac925ab84ad7",
+      "dataset": 1,
+      "image_id": "fruit187",
+      "reviewer_image_id": "14fbb8d43df291a6e9b1d6ce",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit188.jpg",
+      "file_sha256": "01c043faff2d3605949f8fa95a0894a5b086bad823c33726c0bfc09bc77321f7",
+      "pixel_sha256": "db0d51695e2375635e18909a1382da161ef4ee88a6083b56eeaf8213812fb17c",
+      "dataset": 1,
+      "image_id": "fruit188",
+      "reviewer_image_id": "ce5df775b407d1bc37cc5d24",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit19.jpg",
+      "file_sha256": "1642a8710ac86634dc34d103e818e317d87392a47bf74267bebf48e982032541",
+      "pixel_sha256": "994f499bdad5ed365a5c692bbc43c497a62b3731ed1f8130a3972e5e0e470d1e",
+      "dataset": 1,
+      "image_id": "fruit19",
+      "reviewer_image_id": "e2f106e1654d106459d0da30",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit196.jpg",
+      "file_sha256": "4508d9864205dab374088cb5176f752afda406193957a64f4588226c552306bc",
+      "pixel_sha256": "bbe5c006446024f7442862c8110a0305f1407d27201dfb14bb0fb60e4b030559",
+      "dataset": 1,
+      "image_id": "fruit196",
+      "reviewer_image_id": "fe65ee1152cb7ecbdfb54465",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit197.jpg",
+      "file_sha256": "e308724416281e31ba4f6e93068aa0d908fa05e060884c7ce6dc44a9ac5f2f6f",
+      "pixel_sha256": "5a7ac53bde404767c1fbefc7340a4bf1a2318a3143c3a9addf2a3371c3f145fc",
+      "dataset": 1,
+      "image_id": "fruit197",
+      "reviewer_image_id": "92856f9a96d30c9e97007266",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit198.jpg",
+      "file_sha256": "b8842f4f94f3226c6cad66ae05aa7d6dd8eaf16c686272c6f8aa64a2ec325b45",
+      "pixel_sha256": "505f90159e124a03eebf47ca182e689fbd89d1c0c35bf2dbb3df21bcc83f546a",
+      "dataset": 1,
+      "image_id": "fruit198",
+      "reviewer_image_id": "313cf4d5b58ced2e6d402f31",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit199.jpg",
+      "file_sha256": "520678487a85c106799276c9e5dd3704693ec3127d4bb39acb4603cd4f183c8e",
+      "pixel_sha256": "15dfb02312a3194cbebbf61993c4db80ec04b6f91a6de2607b025b4b9d412bfd",
+      "dataset": 1,
+      "image_id": "fruit199",
+      "reviewer_image_id": "0a6a93a1d11a4b6178122d7d",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit2.jpg",
+      "file_sha256": "9d46f47335ad3d530e5bdd2745c92d6a0d8c44d63772a5fd5124a4b230166b1e",
+      "pixel_sha256": "9db6e9311fe37366a9868dab21d87088ca37892ec8b7e366612a67c1e7dbc8e1",
+      "dataset": 1,
+      "image_id": "fruit2",
+      "reviewer_image_id": "71c0bc5e1bb7ac162a7ffea3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit20.jpg",
+      "file_sha256": "e40a1e9261204294b8fee1da174893c2cf68328b582d9b31855bc07d8da1bed8",
+      "pixel_sha256": "1ea5a7af48004bfa51c44b8d198dd65aa7e5c8e7cd78da7db651d3739b0cb44a",
+      "dataset": 1,
+      "image_id": "fruit20",
+      "reviewer_image_id": "f85bc409e835d02e578639fc",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit200.jpg",
+      "file_sha256": "f6d28db9ded1d716c644e0535741c8ffc15a6b9ecadbe4aef400ffb29aa33494",
+      "pixel_sha256": "7e80ab31d7a8ffcbc741af2070ebfe212f26f55680602d814508017830046b64",
+      "dataset": 1,
+      "image_id": "fruit200",
+      "reviewer_image_id": "edb71a7ba1f774a3fa0bcc4d",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit201.jpg",
+      "file_sha256": "849a1333d2bb7d5677a74b09101a11813295ad296502166f5b016db5892e8508",
+      "pixel_sha256": "691672687ba27dc0c750a4b231876356cf59f87a141ab6e9085a83a50dc1b692",
+      "dataset": 1,
+      "image_id": "fruit201",
+      "reviewer_image_id": "c4279fd0468bcf39cc48a78b",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit202.jpg",
+      "file_sha256": "cddc2ea3cfdbb115f2e8902a01e64fa9a9182576971d2e1a793e066298b5d114",
+      "pixel_sha256": "b0e153e821f076972332ee797843eb19320938d44d44ab44b28def0cb50429e8",
+      "dataset": 1,
+      "image_id": "fruit202",
+      "reviewer_image_id": "fd93abf9a3bcd13425e9e98e",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit208.jpg",
+      "file_sha256": "bd1005a72b274638aed97da68c2342696fe4df09e48504a407f281467885f1c9",
+      "pixel_sha256": "d5e2340f3a1fe5cad7f52c19c7144983334be79f3baeb4a77108936a6b781e7e",
+      "dataset": 1,
+      "image_id": "fruit208",
+      "reviewer_image_id": "e7d87011bb7df089f25b6c04",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit209.jpg",
+      "file_sha256": "49d4ece4344da565e8a4ac09e318b4f4b23611d14c3e955345098eb55233bda7",
+      "pixel_sha256": "f64a1f76e190e498016d4ec4603779857e8e46e2648cf1e0a31c7a5e4c7453ae",
+      "dataset": 1,
+      "image_id": "fruit209",
+      "reviewer_image_id": "7272a6847005ae03998fc694",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit210.jpg",
+      "file_sha256": "9caa0acd23f577613907cc5260abcb920f1df15552de0e298cd1578794486d6b",
+      "pixel_sha256": "17d226f390f182a6c3bed3b30d5a513ebbe2db06f1410dcc6c2893e5741c4d47",
+      "dataset": 1,
+      "image_id": "fruit210",
+      "reviewer_image_id": "0db16f0a88eeb3a06c04da59",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit211.jpg",
+      "file_sha256": "567038e17ec2b6f74ccbcd28797723ab8e85a789137d6ce288bc714744323f70",
+      "pixel_sha256": "56bf25cf17f8dee6783bdaf005f62e1bc40035c8cd2adabc5505a85fb460d9fb",
+      "dataset": 1,
+      "image_id": "fruit211",
+      "reviewer_image_id": "8def056cefa98776bfa90621",
+      "width": 600,
+      "height": 337
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit22.jpg",
+      "file_sha256": "1fea936e0d30a14b877124c6c3b9d27e73d40124979d47d748312ae86e03b4fb",
+      "pixel_sha256": "b62e9b44a7cf9152b84d10e6b8b168dec5e0443dbc9454c9f9fe787173e5cbb3",
+      "dataset": 1,
+      "image_id": "fruit22",
+      "reviewer_image_id": "770a6a9d2e932fb3a7582bf8",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit23.jpg",
+      "file_sha256": "b618c274fa18ea37ef638a3f10df6a697d0279216c82943c34b35288eac7893e",
+      "pixel_sha256": "131a7f45273b3393edfe39d101ca1250417e79ebfa2a30b498aa5833150bda45",
+      "dataset": 1,
+      "image_id": "fruit23",
+      "reviewer_image_id": "10e54369c0298c6e38232843",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit24.jpg",
+      "file_sha256": "520645964915f01327c2b73d3ee527aed02e2ca0a02ff060cb2804243758ea06",
+      "pixel_sha256": "3350357171a1125c0c9159cba33427ee3db19aa7389375ad5f36cbadf7ef72ff",
+      "dataset": 1,
+      "image_id": "fruit24",
+      "reviewer_image_id": "5132a8cd7b5d1c8ce65c2b30",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit25.jpg",
+      "file_sha256": "5ecc365a3ad3077d55849bc5ee8616af5075f6538ca38cb86777d8225dee8a2c",
+      "pixel_sha256": "9c56b590d048ec73713bf2d42d6f3cda2a46d6bb98b558e36e57a9ddea5b6f2b",
+      "dataset": 1,
+      "image_id": "fruit25",
+      "reviewer_image_id": "80d2ba31040f44e9071c2b6f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit26.jpg",
+      "file_sha256": "6a9b03bd82631a9ee2ee7eb15fe2c747566394b7723597a1fe49baa30a3668b5",
+      "pixel_sha256": "d93c66320566a7c9021a0aa459eeb86dcefc08b81f3bf291df0173c79ce07302",
+      "dataset": 1,
+      "image_id": "fruit26",
+      "reviewer_image_id": "c648c28846ace6cb9d6d444e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit27.jpg",
+      "file_sha256": "c320f71a262221c3b38ea6d8c3615dd1278e05bc993d8e1701b86475f60ebda0",
+      "pixel_sha256": "6d742cc2baf6cb4432c7d1f3bb67d6dd632ca2bc2ae9735a2b1730bee538d595",
+      "dataset": 1,
+      "image_id": "fruit27",
+      "reviewer_image_id": "4d953efd1b6525b0a30353d0",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit28.jpg",
+      "file_sha256": "ade9dc926bae00890f04fe20bf811c28e4220396fa6a4e5ab7838a75922c3089",
+      "pixel_sha256": "31c1be56e3a2c48277c998e0dedabcdd726a3b7329bd60a4e0fce5610aa646e5",
+      "dataset": 1,
+      "image_id": "fruit28",
+      "reviewer_image_id": "1ad7ea4cf033b71a95145c0e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit29.jpg",
+      "file_sha256": "bd5fb86a0e0fd45b30ca125d5a3915d0ecefcff6fa9dd147b8269aed6d11d099",
+      "pixel_sha256": "c8e4c2ccece457cb65cc6c35b70f244e4357d8f66d11a35a56133526d639f429",
+      "dataset": 1,
+      "image_id": "fruit29",
+      "reviewer_image_id": "1a0be53231f38e3fcc931db5",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit3.jpg",
+      "file_sha256": "2e5fc77ef8ec73cc2029554643bd4d2f9002c1e904ee59aa985aa69633bb3fb3",
+      "pixel_sha256": "43cdb3457d17f1b2732ce5a85b0bd2b74016ef9d70db609891535c11debcadf0",
+      "dataset": 1,
+      "image_id": "fruit3",
+      "reviewer_image_id": "fd7aa8ea63ea754904dc78e2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit30.jpg",
+      "file_sha256": "344316812b006b9dcfa8255e6fab6e42aaac7330442df16e2633272a142be871",
+      "pixel_sha256": "cbc2ba2c3d35635cef0f5d0c1bdff80440cd107fe02ddd105ff4367123795e42",
+      "dataset": 1,
+      "image_id": "fruit30",
+      "reviewer_image_id": "a2b773a31d170b0bfb16d9b9",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit31.jpg",
+      "file_sha256": "1364a0fd94f0d0d9b7f77053222d92b8eee182ec5bff25577971259c64e434a5",
+      "pixel_sha256": "87d08989b2f91b2750cc0281e068ac55c7100c77f74547beaf31b0e907fbf3dc",
+      "dataset": 1,
+      "image_id": "fruit31",
+      "reviewer_image_id": "7ec7c61b385a06fc656ae8db",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit32.jpg",
+      "file_sha256": "5670a5ad0dafe0c9390d57eee4b16a02eb6a551b44810873fb4cf142e0b5d5f4",
+      "pixel_sha256": "aa038e719c6f26c32bede590f7104af7d9d18e154d50195706ba1142e04f1c68",
+      "dataset": 1,
+      "image_id": "fruit32",
+      "reviewer_image_id": "7a6066d5c38b7f4b92c66720",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit34.jpg",
+      "file_sha256": "1c1e7d61027cd0f12dbace714807abe59f32332b089b65b60ee5e00dea5c0b61",
+      "pixel_sha256": "4d199a4a2bcf7d5d6cf75ddfb397d675f31459336b851f340134133ab4190814",
+      "dataset": 1,
+      "image_id": "fruit34",
+      "reviewer_image_id": "f78f387541d6282328066350",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit35.jpg",
+      "file_sha256": "05ddca43173d9fae4e8b572784396f29eceb4023e587ff1a5cbe58e103157b37",
+      "pixel_sha256": "b00203d828dffc84a0b86b0018ff2956680c4d0c6239cc4dbe09f07afa0b2959",
+      "dataset": 1,
+      "image_id": "fruit35",
+      "reviewer_image_id": "82ef25ca852bed92c769724b",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit37.jpg",
+      "file_sha256": "048660cdc69795283350f4a9e27456a58c82a1a9971b66fe92467cb90d02a944",
+      "pixel_sha256": "f695f169af5575871328de5a9c8e285bfa87759e6730f35c6cf059ba84e6a8dc",
+      "dataset": 1,
+      "image_id": "fruit37",
+      "reviewer_image_id": "7eaa07c9954e5034b3e8eb1f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit38.jpg",
+      "file_sha256": "e29a747495db65deb144539d166f56fe655a6260b293a468b2bacc1e250fd29c",
+      "pixel_sha256": "686cdfad689e7e92b6e6c7de814cffb583c7e55bebe83c1b236e60925ba8af2e",
+      "dataset": 1,
+      "image_id": "fruit38",
+      "reviewer_image_id": "d6513bd7a03a26bc125b2084",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit39.jpg",
+      "file_sha256": "e69207697f07e629e7bbc2d0cb80edd32fd8a97652318fae249ee2803d81f007",
+      "pixel_sha256": "b8da9d92615d76ab50c2db725d818feb3a21e255a24184245c5c1d030be32d8b",
+      "dataset": 1,
+      "image_id": "fruit39",
+      "reviewer_image_id": "adf965f8e52226a76300bf6d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit4.jpg",
+      "file_sha256": "5d2c72d673d7aa4e101e32bc3fd138fa58ace68f8eaafa07d20452a48ac91ef1",
+      "pixel_sha256": "7a6efaba2b50e8ddf264a071793ca83c2f076ab21435ef32c227f76621307a8f",
+      "dataset": 1,
+      "image_id": "fruit4",
+      "reviewer_image_id": "2ca46994bf39c95664f84e0c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit40.jpg",
+      "file_sha256": "f99b8730ba8cfc0f93ad1da136237df535b2e7cdfc6cc832eec15ab32625cdf8",
+      "pixel_sha256": "fa6e76c620ff399e91b5b3f66975899f3ada4ec1ae4852de793fdcea8c5f9c15",
+      "dataset": 1,
+      "image_id": "fruit40",
+      "reviewer_image_id": "55485fceb8847395a45c5280",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit41.jpg",
+      "file_sha256": "c67d2cc432339f14c47001b9a908b47fa01f0fe8d0c9f91953936ed4d7290a3e",
+      "pixel_sha256": "b7bdf8c778609d81ca11f6b442cf0ed48c6b844b861feb37aeae327e93246ff2",
+      "dataset": 1,
+      "image_id": "fruit41",
+      "reviewer_image_id": "fbd8e7a5bdfd86af212d903d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit42.jpg",
+      "file_sha256": "4f435b990b682b12ffac6c5f6521fa5f6981c82c670205be87f5b46adf107bbf",
+      "pixel_sha256": "934b6fbd8713b2e86781effc66fce201b2c02199ac5a851e2b42b6ce22ffb907",
+      "dataset": 1,
+      "image_id": "fruit42",
+      "reviewer_image_id": "8f4c0a3e9330edf3675743cc",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit43.jpg",
+      "file_sha256": "2748a3717a3cbe191095960d044bea3edb940349af00f49bba634345ab12e6c7",
+      "pixel_sha256": "8c90c74ef25e400a8794d033e4420709fcc03b1f787821d2f8aeb3bf28396303",
+      "dataset": 1,
+      "image_id": "fruit43",
+      "reviewer_image_id": "65a9de01050a8940730ec909",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit44.jpg",
+      "file_sha256": "91e2d1640bc994e17591992a5bfd531e61e21f1f830e13e5938470fbda7eaf5f",
+      "pixel_sha256": "b32333b5b02fc5a63ae395378aa15d8724e7fa801232cef9ad9367719f4c844f",
+      "dataset": 1,
+      "image_id": "fruit44",
+      "reviewer_image_id": "706fc3210ea7029b709767bc",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit45.jpg",
+      "file_sha256": "682b5c6577ac6b2ca1da6715cabcb59e40ba9f00dd96cbdd32eb2d75db0f6338",
+      "pixel_sha256": "f8aa426fbfa7d69a0c2469c833e907544e85b229c276da7a291c136a979a55d3",
+      "dataset": 1,
+      "image_id": "fruit45",
+      "reviewer_image_id": "fa629ad72b951dcec81fdc47",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit46.jpg",
+      "file_sha256": "7de835346f4675896fb931d2e7db57b1cb5377cbd2828096a242dcf8060a8cf9",
+      "pixel_sha256": "3a1c4deabd4627ff0bd291c21acc44788808edbf3bc227c846cf5abe65215544",
+      "dataset": 1,
+      "image_id": "fruit46",
+      "reviewer_image_id": "e305aac371cd2a6a1065da6b",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit47.jpg",
+      "file_sha256": "8261cdf3855701fdfc83e8630e22043dfcfd8dedddf81f7c30706e283ddbada2",
+      "pixel_sha256": "e719487fb7f112526d7b2f2c624488304018a326049fdcd8bc0178c546937c84",
+      "dataset": 1,
+      "image_id": "fruit47",
+      "reviewer_image_id": "75d96baa8d6be6a78ce00f33",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit48.jpg",
+      "file_sha256": "b0fbadbbb450b0f5a2f0fca6d2d2c878ad02178968c4fca052aab157432163ec",
+      "pixel_sha256": "48e4c6b2cefb0a12281541ee167b74165b4780bbacc4198b6daadc5baa36cb95",
+      "dataset": 1,
+      "image_id": "fruit48",
+      "reviewer_image_id": "191b2f9a485a7a91ebbf9187",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit49.jpg",
+      "file_sha256": "71850eaeb4fd9d53cdfa2e7699f9e762af34a00e70ab986e3ebe538a159a57aa",
+      "pixel_sha256": "811143eaa2872465c4c62c7982db7f4af24ccc4098f8fa2c0657c2091a456edc",
+      "dataset": 1,
+      "image_id": "fruit49",
+      "reviewer_image_id": "7d9dbdec180403d6c14d105c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit5.jpg",
+      "file_sha256": "405ff1e7535484ccb10e37015986c7fe7d8f27e7a79df2a486a02e976bbaaa33",
+      "pixel_sha256": "17d968fc7cd54b999a094f6f3c0f0f5dd45556cd90991e17b2278ca2acf0e886",
+      "dataset": 1,
+      "image_id": "fruit5",
+      "reviewer_image_id": "495e1e541d709a057d71fb57",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit50.jpg",
+      "file_sha256": "bb73edde6ed1c01524a9848e71f7457c45081564aa48eb134b58ed6dee9dfb4b",
+      "pixel_sha256": "c98a8c41ba79e409fb54e99bebcff8a7d322fa2c6e9b6a5c6c4eeae9523adcd3",
+      "dataset": 1,
+      "image_id": "fruit50",
+      "reviewer_image_id": "ffa46b448665422ed12c925f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit51.jpg",
+      "file_sha256": "53a1c682c51070b694a17ebc2357a773983b77933a6de0c2a675102f1b5352ed",
+      "pixel_sha256": "28ff65fa3bc14f6e89e1629a0c246448bf6447487484c876d60045470bea07ee",
+      "dataset": 1,
+      "image_id": "fruit51",
+      "reviewer_image_id": "291c1c6a9dec62862d4fc953",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit52.jpg",
+      "file_sha256": "93321e9e6cb46177f5f18221e53971507d71c5a690b82ff87cf0b5af20afe59f",
+      "pixel_sha256": "875364b16b0fd2cededf8b55608805ff843e907d3f162fd06e01a418123bfd18",
+      "dataset": 1,
+      "image_id": "fruit52",
+      "reviewer_image_id": "fd90f1de64babb4da2cf381f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit53.jpg",
+      "file_sha256": "100a7fad2613197bfaa572b4c16f423e73ab8caa5f593a06c46d6d05260f7f6d",
+      "pixel_sha256": "46150a87a6b27bd48f6c2f9d3bd05a5eff5d19870b5539778b96d38ba27d489d",
+      "dataset": 1,
+      "image_id": "fruit53",
+      "reviewer_image_id": "f697c80f4449a7688c9d4059",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit54.jpg",
+      "file_sha256": "c51f091b770e092585120b81d639a6c4ab015b9cdfee6cf1c318a6273f2eb48f",
+      "pixel_sha256": "da5eade80414995ff56677950dc1cbc922e18d017d7a4d20bdfd3fec43ebbe38",
+      "dataset": 1,
+      "image_id": "fruit54",
+      "reviewer_image_id": "a693bdd3a900d2011bc5d7b6",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit55.jpg",
+      "file_sha256": "7e482478f735891ccc47f56e1470d9023ba0c49c3c8f7323af5a14fa339dbaab",
+      "pixel_sha256": "344d6e8559f05d9448269b8365f12189a154b4db891b1281e8a2d22c9cc9aa5c",
+      "dataset": 1,
+      "image_id": "fruit55",
+      "reviewer_image_id": "0d6e169a23250c1fecff324b",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit56.jpg",
+      "file_sha256": "71ebab4efd4252f366827d835b7750f3a9a7afde8084fc873cf8a62999c45622",
+      "pixel_sha256": "53240fa1a0af86328dd28d858e00def64955082e00f73b57aafccc9a6a07c399",
+      "dataset": 1,
+      "image_id": "fruit56",
+      "reviewer_image_id": "775d859217f4f3bcd6a7a866",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit58.jpg",
+      "file_sha256": "d5ec6608363813d41282e8e690d1e3cb53524ae1e87a5f0f1f0aea0e73a55c7c",
+      "pixel_sha256": "afe6deb0fefad8c3f47b34d71daef1a6e50cf6fab35b4af26bcd24c433d721ab",
+      "dataset": 1,
+      "image_id": "fruit58",
+      "reviewer_image_id": "0e11858046263216d450b13b",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit59.jpg",
+      "file_sha256": "b17eef0a6cd3115f7a9cefad2cdbe6943e687cd262d12eddaf124294afa8a43f",
+      "pixel_sha256": "c2ee3d935069b6d22a1ab71778c3e5b90df3534009545570d090e7ed35f013db",
+      "dataset": 1,
+      "image_id": "fruit59",
+      "reviewer_image_id": "4ce6b01166e7e21b11588dc7",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit6.jpg",
+      "file_sha256": "7fb5c2113af93680c589fcac30b243863fadf0cfd28fab4002e852325a93826d",
+      "pixel_sha256": "fb8456046ea52a2195cb27302c9f766879d40c5fcefa1ff4206c6300cdacc999",
+      "dataset": 1,
+      "image_id": "fruit6",
+      "reviewer_image_id": "78ba8a309a26786f64626a76",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit60.jpg",
+      "file_sha256": "54060515965e8cbd81922c8999545d223e9d8a1b9705d5d7df73aef2c7e5a68e",
+      "pixel_sha256": "f34e7b715a4f5199d1b2fd4b99bdd66ca6573e8907fd1dead889d0a46750f6c5",
+      "dataset": 1,
+      "image_id": "fruit60",
+      "reviewer_image_id": "8e505135f2a2c5d777f4a772",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit62.jpg",
+      "file_sha256": "4d2c5a2afc568dfb79366f60007d3c18d6c4991243fd2bdeafd43b1d4c8565b3",
+      "pixel_sha256": "8d0e4a1db35de00a2897c6bac12a818c2b65952bb727ea99a36b80bfe9a7b0c8",
+      "dataset": 1,
+      "image_id": "fruit62",
+      "reviewer_image_id": "7eb5aad65142194b505215e2",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit63.jpg",
+      "file_sha256": "9e91a74914487dce795ae7916f0aa385bd95f076a7cb24961580409d9ddf31d3",
+      "pixel_sha256": "51038a35aef120611b76d27347ec94ef99dc67ebd621f82a0c38109b5da76fd6",
+      "dataset": 1,
+      "image_id": "fruit63",
+      "reviewer_image_id": "e6c5dfb6972f21d658b05dc4",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit64.jpg",
+      "file_sha256": "280d7a9af16c63aeec4bb62ba05fa7e047b76c460d2142da7a7b97480434d968",
+      "pixel_sha256": "7c745e1bef8d5254d209a386344de30a2de2247b86d1a318dea357cc260b6761",
+      "dataset": 1,
+      "image_id": "fruit64",
+      "reviewer_image_id": "f63758e3ec8231c8a904158a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit65.jpg",
+      "file_sha256": "8d87a0e51bd8e9a8221836a0459baf6ed600fd1e1ee645bc3b9953e8f16864b1",
+      "pixel_sha256": "a4e068663cd7e20c34d0f16e37ff3597c88cc781634ef2b0dd02fb967f299dd7",
+      "dataset": 1,
+      "image_id": "fruit65",
+      "reviewer_image_id": "e99d6797894f3883a517538e",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit66.jpg",
+      "file_sha256": "15b198cf5db4aa7120b9f535cfaef8b0bbe3a4a98bcb24ad5dcf599bbc6ac879",
+      "pixel_sha256": "6f477af2815fff0537035ca810589e38a127d17d3563cd8a427f5ae07392d433",
+      "dataset": 1,
+      "image_id": "fruit66",
+      "reviewer_image_id": "c675ab4b3d281cc153498ff3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit67.jpg",
+      "file_sha256": "2adc8d7e10015da5d56167519f20c78aee974d658935af86b829adf697a3cc61",
+      "pixel_sha256": "e5c3440b3043cf9d2724964ce3e39b4ad711d383408351ee8fe77c7cebd00a3d",
+      "dataset": 1,
+      "image_id": "fruit67",
+      "reviewer_image_id": "a936fcaefb869a7ab2f97278",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit68.jpg",
+      "file_sha256": "918dadc0612d5a21aae7cab9f5d0972d1bd51adbbf547b8703262a98a6cd3e3b",
+      "pixel_sha256": "9b446ad2081af19f9e78852409fa115cc6a83509d937b984a19f0e22491d068d",
+      "dataset": 1,
+      "image_id": "fruit68",
+      "reviewer_image_id": "e83f003b8895ee0ee50d5f3c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit7.jpg",
+      "file_sha256": "61814a68e4402d00a9f9ba8c3cef26b26c6547a5d95a8c4adccfd840e6f041d4",
+      "pixel_sha256": "a1abad32e3d9a41d32ccefc13c2f70dccf07b921d435a7a8ecae38fc68e8f26c",
+      "dataset": 1,
+      "image_id": "fruit7",
+      "reviewer_image_id": "f7082ecd4bb971b05a5342f3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit70.jpg",
+      "file_sha256": "c2f5489a76ea7d56c94954dbd1f3f5b13ade987d55adcef2929b24f65e71bfb7",
+      "pixel_sha256": "a6880b9f271759f2075760eb604fe41429a740d8b263f8724a797970ae9a6a5e",
+      "dataset": 1,
+      "image_id": "fruit70",
+      "reviewer_image_id": "3327aceeca1baacfce25b210",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit71.jpg",
+      "file_sha256": "233796f66d1d8ae3cd1c66d9f87753f5d37b73fb5ae5af7bde09ae7dc55e3bd1",
+      "pixel_sha256": "6fabd0b0a423a29a74d9385a48464ab5fd33721e9aed92f7a60d5ec8d311cff9",
+      "dataset": 1,
+      "image_id": "fruit71",
+      "reviewer_image_id": "3c54bc53b98c19cc6085f260",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit73.jpg",
+      "file_sha256": "efa99cdd6eb13f9d3f73d5bc1460b38a057a80dc98aa2dd3f165a49b912cc67f",
+      "pixel_sha256": "9ff85b34e8ca5f69332fa0fb3b7f976877af83d7a3d35f6482bca4ffb844551c",
+      "dataset": 1,
+      "image_id": "fruit73",
+      "reviewer_image_id": "548c8cf9df4688deafc6645f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit74.jpg",
+      "file_sha256": "849225d339a93b4859527e219efea318e24efcd2d8d1750529e1bb67415daeaa",
+      "pixel_sha256": "5769f88fcd8a41a1e315af876b7a1cd496a279eb93cfa32e61741caf35031507",
+      "dataset": 1,
+      "image_id": "fruit74",
+      "reviewer_image_id": "308922a0adc1357ae1864286",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit75.jpg",
+      "file_sha256": "fa75f91afb760487b5b2f2a32e825ce01526564b5a5a6c0d4c244fb31892f89a",
+      "pixel_sha256": "aff0bf724bce5c71c916c116e518a4ee40f3faf905035b68f8ee796c5dbc15ec",
+      "dataset": 1,
+      "image_id": "fruit75",
+      "reviewer_image_id": "1c630a1192d3facabf7e1603",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit76.jpg",
+      "file_sha256": "64ca841faca6b96319e39253baad9cf8ae54ee8ccccb065a14b57fd8b03d6a79",
+      "pixel_sha256": "559116e9ce8ad05ad441e150e69b10945e607f2e39d527af40e99a3fef57ea95",
+      "dataset": 1,
+      "image_id": "fruit76",
+      "reviewer_image_id": "e85b0e044ea2df4deaeb83bc",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit77.jpg",
+      "file_sha256": "ba7f463a2bafad266a2f41582994e4c9d268c5297edaaccb9ffe2bf7636899eb",
+      "pixel_sha256": "e42b35aba85d1a5dc5fb0cafcce1a14666431aceab3a81c1d08f586609e93929",
+      "dataset": 1,
+      "image_id": "fruit77",
+      "reviewer_image_id": "8d2984c127c8d666d6dafbae",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit78.jpg",
+      "file_sha256": "de5d827072a1d6f7b7b1ba6866e4bf1a774cfcbaf977740b4b02c0c2429d544c",
+      "pixel_sha256": "5c1400719eb15efa370dd3395168a0741d1c83229414867ff9c471739f612d36",
+      "dataset": 1,
+      "image_id": "fruit78",
+      "reviewer_image_id": "ee9a9bbbcaae215ff30841d5",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit79.jpg",
+      "file_sha256": "6232f02fd2e3ab525d931189777578cf17d98b19139a66fb47cff1a8de819a99",
+      "pixel_sha256": "ad96fa413783b8033fae001b54d8eca1ec368537ab296edc64a45bef2b62d000",
+      "dataset": 1,
+      "image_id": "fruit79",
+      "reviewer_image_id": "d870432af8cbd3756603e316",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit8.jpg",
+      "file_sha256": "26a904828f94d9ea25d9d910435b7ddb47a9425fb1af965db1f7f1bfbe878cd7",
+      "pixel_sha256": "8a7748f53c8fdb1688943e382559903430e93c29684965a625610225912ffff3",
+      "dataset": 1,
+      "image_id": "fruit8",
+      "reviewer_image_id": "316af80871d6dd9ecd05cc10",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit80.jpg",
+      "file_sha256": "ebe6c96021558d540829cf2f8b9767019f25e7d6174bb048d92de20a0f748d99",
+      "pixel_sha256": "a28bf7edd0df951d101711749fdf02f88f0577c816a84674dabed515da026df4",
+      "dataset": 1,
+      "image_id": "fruit80",
+      "reviewer_image_id": "68469f0ca18cc9107995c511",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit81.jpg",
+      "file_sha256": "7f413c66526b2fe7d66173970b4a86335f6e89d29b347993781bf4f76ac103e5",
+      "pixel_sha256": "3c70a4b7533ee0e6aa8935c6838da38f48a487fba4e2b153e7572746513a3f84",
+      "dataset": 1,
+      "image_id": "fruit81",
+      "reviewer_image_id": "9d3b1cb70d8df3b382ccaeba",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit82.jpg",
+      "file_sha256": "f8d5f60532e8517926160d588c6456047c6ba5bd5391e25c085928836958ef6d",
+      "pixel_sha256": "b8c0534348b9e61eeca520146413c2190c3ee2c54621e633aee00286e8d3effa",
+      "dataset": 1,
+      "image_id": "fruit82",
+      "reviewer_image_id": "dbbfe6e0bafd184c5483a67b",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit83.jpg",
+      "file_sha256": "bd5de60ed1638683ef7a5de1fb3c57dddbcec719c66ebc313c2253e8a41fec37",
+      "pixel_sha256": "bd8fab40a9a3512dffc22ef42a686e8338052427be38d7343524a094568fadfe",
+      "dataset": 1,
+      "image_id": "fruit83",
+      "reviewer_image_id": "bf55b6d13915ec2378fe998c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit84.jpg",
+      "file_sha256": "b7ac71874161ca5c1f931d78e2bc83246ad49ff5dbd89883509cfc98d559918a",
+      "pixel_sha256": "73a3738514d04c037878c9bb598d928e559d23d11a6911bad0b95bd90b566872",
+      "dataset": 1,
+      "image_id": "fruit84",
+      "reviewer_image_id": "0ea4805144d2e26ebbdb2230",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit85.jpg",
+      "file_sha256": "2d18f2b98e37e75217cbe5bd01b87ce9b5f4dd54dfc1b1648312b55deca615c8",
+      "pixel_sha256": "d2f7511c2d7c95fee0cef7ad0b3322f5121e0aadf85d2f301eb86a2d62d95bb1",
+      "dataset": 1,
+      "image_id": "fruit85",
+      "reviewer_image_id": "40f157aaf50643fa2f51815c",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit86.jpg",
+      "file_sha256": "ba61adc1beb2583fd3a1ef05f83baef937df8ea56cd7cda7d86b06e23cea5b29",
+      "pixel_sha256": "a793dc1968a77d23cbc1d525fc6160a787df6fa4d716998edd76aecf2332eedc",
+      "dataset": 1,
+      "image_id": "fruit86",
+      "reviewer_image_id": "92890fd1ed0bf22688195eca",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit88.jpg",
+      "file_sha256": "c2ecf88faaca8672e2ddf9dc40e9e98328076d7d8e30ffaeca0aba1a1e96a741",
+      "pixel_sha256": "371ce08a4b67982bed3b5cd19c324141a46cc095e98cbc44f36a3f691f0454b5",
+      "dataset": 1,
+      "image_id": "fruit88",
+      "reviewer_image_id": "14cab59185aa65f3be966e98",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit89.jpg",
+      "file_sha256": "419cc25fe609a831a6682a094d3492bde1a4911a957cd262747d95760f7c0f57",
+      "pixel_sha256": "8a1fa571aa5b09ab696ec8c28f2fbbce072adb265d0800febc31de2c5496cb66",
+      "dataset": 1,
+      "image_id": "fruit89",
+      "reviewer_image_id": "630e2d91028cfcc17ff29167",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit9.jpg",
+      "file_sha256": "2c0ad366abd9c84c9989a8eb7bfb202492d4d108bdfe3a01920a365e90caaae3",
+      "pixel_sha256": "90ee60a7c1de4816f7c0fe32d0e5094db017c3d04390dfff3a9ea91ba7f5f48b",
+      "dataset": 1,
+      "image_id": "fruit9",
+      "reviewer_image_id": "f745aeaa2cefee94c3c37d4d",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit90.jpg",
+      "file_sha256": "5d541b2f9c5e379a2b8269a162c6ecb40cfef626054f32ae0aef2b3b878ded48",
+      "pixel_sha256": "4265344ec64d7d214157d5b9183f5c873889beb6f3088f9ba9981fb3fd5b9196",
+      "dataset": 1,
+      "image_id": "fruit90",
+      "reviewer_image_id": "dfceec64df79f13ffacf43e4",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit91.jpg",
+      "file_sha256": "5f74d778f7dc974db1d5ec8fdfdff8a3ee359c6600cbe5ed373c9ce0e13d9427",
+      "pixel_sha256": "2f92b444860507c2fd7c53e825400266c447e36d3ed37d6e3a1533b75a6a664f",
+      "dataset": 1,
+      "image_id": "fruit91",
+      "reviewer_image_id": "1a1c1c9c604b20c39ac34464",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit92.jpg",
+      "file_sha256": "eeb4b100f02e1b6836d8441f77505a6ffdbb349705b6ee79ebe826799f8260e9",
+      "pixel_sha256": "d7c7c7a65bd5231ba1cb5cd173ed2aa8ef7daf961dbd1bdb62364140b30fa200",
+      "dataset": 1,
+      "image_id": "fruit92",
+      "reviewer_image_id": "676fecc15b87dda687941140",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit93.jpg",
+      "file_sha256": "14f20b746f3e4d5601b344bcb218be0aba6fac172bbfbc8061c2376ecd21ee1d",
+      "pixel_sha256": "a14ed94bb4d0664e775c0edc970268054ce7e6b4011e9d480a2dc00184c89579",
+      "dataset": 1,
+      "image_id": "fruit93",
+      "reviewer_image_id": "2cb92ccbe2db58195527263f",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit94.jpg",
+      "file_sha256": "eb140cd8a03def9580f278cb553e6520da9b155f1ef722a5a375cda829eacc82",
+      "pixel_sha256": "8c58ec253bc6d0086e4d28b5584ae36e0d40805d1198f8234fdb3a1a74b8b1bf",
+      "dataset": 1,
+      "image_id": "fruit94",
+      "reviewer_image_id": "ae7afc5e8e72b2c637ed07a3",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit95.jpg",
+      "file_sha256": "8d66d6759b190b780945661dfb413ac33d5dd03f138e0e72899e27c069c9ddd7",
+      "pixel_sha256": "246b08643e37ee02ac36ac54a85541e0537bfafcd289aeeb6507c0eb4f2e13e4",
+      "dataset": 1,
+      "image_id": "fruit95",
+      "reviewer_image_id": "a096cb59cd3b019af41ca903",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit96.jpg",
+      "file_sha256": "9f7a79bf3d583c60720e765442298904fecae327071ce59761ab045f52b56b81",
+      "pixel_sha256": "e6ee97dcbed3d645d6bdb483761b85a4ade07eee01740cd43a6032052467ebfa",
+      "dataset": 1,
+      "image_id": "fruit96",
+      "reviewer_image_id": "00d59c6a13fe4c896efbd716",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit97.jpg",
+      "file_sha256": "41a264a9c1b7caac44f509414e9be1b08a621bf9857267f50c1d0a2a476691cb",
+      "pixel_sha256": "eac9a76397d0b1c14ce60576cf947c97364ea34aa4856048cecd662315cbff96",
+      "dataset": 1,
+      "image_id": "fruit97",
+      "reviewer_image_id": "240de589be542c1b6942efce",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit98.jpg",
+      "file_sha256": "031b92e1848590eec02c420331b52d40c4c1eaa868141873ecdea660bf1f6624",
+      "pixel_sha256": "6384a4533b9e21974f523c7941291722e2b5ff7e534337c454d7a42248554794",
+      "dataset": 1,
+      "image_id": "fruit98",
+      "reviewer_image_id": "cf80595a1e25265c6cc2414a",
+      "width": 400,
+      "height": 300
+    },
+    {
+      "relative_filename": "1_Fruit Detection/images/fruit99.jpg",
+      "file_sha256": "5ced6e7f74d8823ac43bdac69ffa724151ad24532846536d8a5937744abb3216",
+      "pixel_sha256": "4aa64de5ce2ce5973c45b205950c9852f87c40046002d5d5bbac3471137e7713",
+      "dataset": 1,
+      "image_id": "fruit99",
+      "reviewer_image_id": "fed404156f3ea4e682cd80de",
+      "width": 400,
+      "height": 300
+    }
+  ]
+}

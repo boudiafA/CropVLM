@@ -1,0 +1,12 @@
+# Optional detection environment. Install compatible torch/torchvision and
+# Detectron2 first; see docs/detection.md. Do not add these to the demo environment.
+openai-clip==1.0.1
+groundingdino-py==0.4.0
+segment-anything==1.0
+transformers==4.30.2
+timm==0.9.12
+numpy==1.26.4
+scikit-learn==1.6.1
+Pillow==9.4.0
+opencv-python==4.6.0.66
+yapf==0.40.1

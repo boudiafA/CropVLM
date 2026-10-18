@@ -1,0 +1,69 @@
+{
+  "model": {
+    "features": [
+      "rcnn_vlm_score",
+      "dino_score",
+      "native_score",
+      "rcnn_label_support",
+      "dino_label_support",
+      "native_label_support",
+      "mask_quality",
+      "signed_margin_mean",
+      "signed_margin_std",
+      "top1_fraction",
+      "available"
+    ],
+    "mean": [
+      0.10985184457151921,
+      0.018761276939063848,
+      0.00357807392038742,
+      0.2854312183297125,
+      0.22215025725236148,
+      0.06279060067939275,
+      0.7820987662093254,
+      -0.009642201766581102,
+      0.0,
+      0.2566317693989133,
+      0.8741732854865946
+    ],
+    "scale": [
+      0.23027018502192412,
+      0.046760518592454496,
+      0.04662267751772679,
+      0.45161957213180837,
+      0.41569161701314433,
+      0.24258594589495713,
+      0.15859433761273511,
+      0.024953820934208615,
+      1e-05,
+      0.4367744318686651,
+      0.33165396489125093
+    ],
+    "coef": [
+      0.8820500863790902,
+      0.21593741049929377,
+      -0.0010426742044196413,
+      -0.1990730714406162,
+      0.4028081512934567,
+      -0.01813973669057181,
+      0.15002317036062052,
+      0.37785731637206726,
+      0.0,
+      -0.005547090519502487,
+      -0.5811209040446654
+    ],
+    "intercept": -5.850265426522209,
+    "training_candidates": 690506,
+    "iterations": 29,
+    "objective": 0.04275771094227048,
+    "converged": true
+  },
+  "heldout_dataset": 5,
+  "excluded_D5_pixel_duplicates": 0,
+  "reference_encoder": "Agricultural CLIPB32",
+  "reference_semantics": "63prompt legacy rectangle single-crop",
+  "D5_annotations_used": false,
+  "training_images_count": 1484,
+  "source_sha256": "b30e9894429fc59985bd5a7548ff969f15501c30989482d0379b1f4de622fc95",
+  "calibration": "Frozen reference-feature head. This is not a newly fitted final-encoder head."
+}

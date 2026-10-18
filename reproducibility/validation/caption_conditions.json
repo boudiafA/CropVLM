@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "splits": {
+    "train": {
+      "full": 36610,
+      "class_disjoint": 28345,
+      "caption_subset": 9153
+    },
+    "validation": {
+      "full": 4067,
+      "class_disjoint": 3151,
+      "caption_subset": 0
+    },
+    "test_available": {
+      "full": 7399,
+      "class_disjoint": 7399,
+      "caption_subset": 0
+    }
+  },
+  "all_training_short_and_masked_captions_match_frozen_inputs": true,
+  "exact_input_order_verified": true,
+  "validation_and_test_captions_preserved_by_condition": true
+}

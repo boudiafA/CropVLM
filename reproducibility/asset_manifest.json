@@ -1,0 +1,51 @@
+{
+  "status": "bulk_assets_prepared_locally_not_published",
+  "assets": {
+    "CropVLM_reviewer_records.zip": {
+      "path": "upload/CropVLM_reviewer_records.zip",
+      "bytes": 12165234,
+      "sha256": "99f54314902d24e049b1187c9a1e5c1b4f52a8332d6ec7cc676d7a4eb9eacfcf",
+      "published_url": null
+    },
+    "CropVLM_detection_reproduction.tar.gz": {
+      "path": "upload/CropVLM_detection_reproduction.tar.gz",
+      "bytes": 2534364662,
+      "sha256": "cfe1608a4717d3b16d3353af4f58d3ba78fccf34feabc6e80bc8252cb96cfeeb",
+      "published_url": null
+    },
+    "cropvlm_full37_full20.pt": {
+      "sha256": "2c9eaefb8ce52b607800b9aeb1cfc9dd59570a801edb5908748a4758e9c2484c",
+      "bytes": 3509654766,
+      "role": "full37 full epoch20",
+      "published_url": null,
+      "path": "weights/cropvlm_full37_full20.pt"
+    },
+    "cropvlm_full37_lora20.pt": {
+      "sha256": "9d873abc702b710c26e27cc00b8af20b8b90ce360c226ca9b593f8b821f0d312",
+      "bytes": 3509654894,
+      "role": "full37 lora epoch20",
+      "published_url": null,
+      "path": "weights/cropvlm_full37_lora20.pt"
+    },
+    "cropvlm_disjoint_full20.pt": {
+      "sha256": "fbcc7a6cb00b9a08300982f0443139709819268075ac71dce5b68f6ffccaafab",
+      "bytes": 3509654766,
+      "role": "disjoint full epoch20",
+      "published_url": null,
+      "path": "weights/cropvlm_disjoint_full20.pt"
+    },
+    "cropvlm_disjoint_lora20.pt": {
+      "sha256": "b701d314d8cdf793b91f7ee9dedca585d9728a6687cca214cc89c598d4f8bd7e",
+      "bytes": 3509654894,
+      "role": "disjoint lora epoch20",
+      "published_url": null,
+      "path": "weights/cropvlm_disjoint_lora20.pt"
+    },
+    "CropVLM_tokenizer.zip": {
+      "path": "upload/CropVLM_tokenizer.zip",
+      "bytes": 614657,
+      "sha256": "f8c6b63d0dd0fe2ec85e0b6bec121728d5116d81d847c6d10e92f25ee8ab717c",
+      "published_url": null
+    }
+  }
+}

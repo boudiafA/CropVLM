@@ -1,0 +1,26 @@
+{
+  "longclip_b16": {
+    "url": "https://huggingface.co/BeichenZhang/LongCLIP-B/resolve/107b6f178477e1bf8af8bfe565c13e691e2c356f/longclip-B.pt",
+    "bytes": 599433439,
+    "sha256": "ca2face3716d60473a4e284e5be2cf0a1f3a4ad9954a6a651d878e814cc0c894"
+  },
+  "metaclip_b32": {
+    "url": "https://dl.fbaipublicfiles.com/MMPT/metaclip/b32_fullcc2.5b.pt",
+    "bytes": 1815677239,
+    "sha256": "885b7ec11fe07a9826e2e6812d70e5011918e32fe9b12136b49d5dded92b4386"
+  },
+  "openclip_b32": {
+    "url": "https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/resolve/1a25a446712ba5ee05982a381eed697ef9b435cf/open_clip_model.safetensors",
+    "bytes": 605143316,
+    "sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6"
+  },
+  "openclip_config": {
+    "url": "https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/resolve/1a25a446712ba5ee05982a381eed697ef9b435cf/open_clip_config.json",
+    "bytes": 604,
+    "sha256": "4302a891b495ad0966d1e7eeff102b5f34a3f1e647e57a9198933f862d5f8ba7"
+  },
+  "longclip_source": {
+    "repository": "https://github.com/beichenzbc/Long-CLIP",
+    "commit": "3966af9ae9331666309a22128468b734db4672a7"
+  }
+}

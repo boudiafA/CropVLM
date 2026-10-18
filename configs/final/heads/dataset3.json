@@ -1,0 +1,74 @@
+{
+  "heldout_dataset": 3,
+  "encoder": "original_cropvlm",
+  "training_images_sha256": "082f758cbc12f5b68bcf2c5452937cd65ac865005229ad67a38df3b7da7c338f",
+  "training_images": 845,
+  "training_datasets": [
+    1,
+    2,
+    4
+  ],
+  "training_semantic_view": "legacy prepared-image R-CNN rectangular crop with native center-crop",
+  "refitted": false,
+  "model": {
+    "features": [
+      "rcnn_vlm_score",
+      "dino_score",
+      "native_score",
+      "rcnn_label_support",
+      "dino_label_support",
+      "native_label_support",
+      "mask_quality",
+      "signed_margin_mean",
+      "signed_margin_std",
+      "top1_fraction",
+      "available"
+    ],
+    "mean": [
+      0.10912860606147173,
+      0.018707922003887604,
+      0.0036335831535401915,
+      0.2850367104301436,
+      0.22154640290253785,
+      0.06540955238205748,
+      0.775417981564822,
+      -0.009537709436809538,
+      0.0,
+      0.2572322990626713,
+      0.873844772102113
+    ],
+    "scale": [
+      0.23101085827909587,
+      0.04646368414798648,
+      0.04715265771635054,
+      0.45143192636018387,
+      0.41528736347680045,
+      0.24724712908182742,
+      0.16040097947438303,
+      0.024885985092835836,
+      1e-05,
+      0.43710850298467213,
+      0.3320242255800684
+    ],
+    "coef": [
+      0.8590377737180512,
+      0.1900132106684089,
+      0.0006025209866793494,
+      -0.2016618542376094,
+      0.4037153045092521,
+      -0.008958669983597045,
+      0.1679874960310437,
+      0.4622013248631227,
+      0.0,
+      -0.027962715051452848,
+      -0.6334731560938015
+    ],
+    "intercept": -5.934024936924774,
+    "training_candidates": 382410,
+    "iterations": 34,
+    "objective": 0.042854245685829545,
+    "converged": true
+  },
+  "source_sha256": "7a4e3c4f3db1723ef7aa4dfcc86724db71394c715d69dbe8c936427bdb3ce468",
+  "calibration": "Frozen reference-feature head. This is not a newly fitted final-encoder head."
+}

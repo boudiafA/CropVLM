@@ -1,0 +1,2 @@
+# Install separately from inference: archive quicksort ties depend on this version.
+numpy==1.23.5

@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "GPU_used": false,
+  "comparisons": {
+    "cropvlm_cfm_policy": {
+      "exact_prediction_string_parity": true,
+      "images": {
+        "1": 200,
+        "2": 300,
+        "3": 639,
+        "4": 345
+      },
+      "summary": {
+        "AP": 29.871061684712338,
+        "seen": 37.68654684777458,
+        "unseen": 19.352002655493582
+      }
+    },
+    "cropvlm_full": {
+      "exact_prediction_string_parity": true,
+      "images": {
+        "1": 200,
+        "2": 300,
+        "3": 639,
+        "4": 345
+      },
+      "summary": {
+        "AP": 37.80312654750745,
+        "seen": 45.153930595072595,
+        "unseen": 30.02295129387257
+      }
+    },
+    "siglip_cfm_policy": {
+      "exact_prediction_string_parity": true,
+      "images": {
+        "1": 200,
+        "2": 300,
+        "3": 639,
+        "4": 345
+      },
+      "summary": {
+        "AP": 29.363115632925417,
+        "seen": 37.361870815163165,
+        "unseen": 18.510350189376407
+      }
+    },
+    "siglip_full": {
+      "exact_prediction_string_parity": true,
+      "images": {
+        "1": 200,
+        "2": 300,
+        "3": 639,
+        "4": 345
+      },
+      "summary": {
+        "AP": 37.68387281439869,
+        "seen": 45.28723263863238,
+        "unseen": 29.42635809050105
+      }
+    }
+  }
+}

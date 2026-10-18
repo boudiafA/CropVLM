@@ -1,194 +1,44 @@
-# CropVLM: A Domain-Adapted Vision-Language Model for Open-Set Crop Analysis
+# CropVLM and HOS
 
-CropVLM is a CLIP-based zero-shot image classifier adapted for crop and fruit recognition. It compares one image embedding against text embeddings for candidate class names, then returns the class with the highest cosine similarity.
+CropVLM provides agricultural image–text representations for crop classification and retrieval. HOS uses CropVLM region semantics with detector and segmentation evidence for crop localization.
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2605.03259"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="Paper"></a>
-  <a href="https://huggingface.co/boudiafA/CropVLM"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-Hugging%20Face-FFD21E" alt="Model"></a>
-</p>
+This revision release includes the final **SigLIP SO400M/14 full fine-tuning20 + both-encoder LoRA20** implementation, matched evaluation scripts and reviewer reproducibility records. Earlier CLIP-based model2 code remains available under its existing interfaces and is documented separately.
 
-![CropVLM framework overview](docs/figures/cropvlm_framework.png)
+## Reproduce the revised experiments
 
-This repository contains:
+| Task | Guide | Entry point |
+|---|---|---|
+| Full fine-tuning and LoRA | [Training](docs/final_training.md) | `scripts/train_final.py` |
+| Classification and retrieval | [Evaluation](docs/final_evaluation.md) | `python -m cropvlm.final.evaluate` |
+| External VLM comparisons | [Evaluation](docs/final_evaluation.md#external-encoders) | `python -m cropvlm.final.baselines` |
+| Final HOS detection, D1–D5 | [Detection](docs/final_detection.md) | `scripts/reproduce_detection.py --mode fresh` |
+| CPU replay of detection results | [Detection replay](docs/final_detection.md#route-1-replay-recorded-proposals-and-semantics-on-cpu) | `scripts/reproduce_detection.py --mode replay` |
+| Filename/hash/split verification | [Records](reproducibility/README.md) | `scripts/verify_reproducibility.py` |
 
-- a simple CropVLM Python loader,
-- a Gradio demo for classifying one image,
-- a zero-shot evaluation script for ImageFolder-style datasets,
-- five strategically selected high-margin example images in `examples/`.
-
-## Agri-Semantics Data
-
-CropVLM is adapted with dense agricultural image-text supervision. The Agri-Semantics dataset spans 37 crop classes across fruits, vegetables, grains, and industrial crops, with examples covering visual diversity such as ripeness levels, varieties, and growth stages.
-
-![Agri-Semantics crop coverage](docs/figures/agri_semantics_coverage.png)
-
-The generated captions encode crop identity together with phenotypic cues such as ripeness, count, color, and spatial position.
-
-![Agri-Semantics annotation examples](docs/figures/semantic_annotation_examples.png)
-
-## Zero-Shot Classification Comparison
-
-We evaluate CropVLM against CLIP-based baselines by encoding each crop class name once, encoding each test image, and assigning the class with the highest cosine similarity in the shared image-text embedding space. The table reports results on the held-out 37-class crop test split.
-
-| Model | Overall Accuracy (%) | Per-Class Mean +/- Std (%) |
-|---|---:|---:|
-| AgriCLIP | 3.64 | 3.64 +/- 12.69 |
-| RemoteCLIP | 42.52 | 42.52 +/- 27.57 |
-| BioCLIP | 48.33 | 48.34 +/- 34.95 |
-| BioTrove-CLIP | 51.07 | 51.07 +/- 36.20 |
-| BioCLIP 2 | 67.74 | 67.74 +/- 31.17 |
-| OpenAI CLIP ViT-B/32 | 70.24 | 70.24 +/- 28.83 |
-| **CropVLM** | **72.51** | **72.51 +/- 29.71** |
-| SigLIP 2 | 92.51 | 92.51 +/- 16.61 |
-
-SigLIP 2 is reported with fixed 64-token text padding, following the official SigLIP2 preprocessing requirement. AgriCLIP is reported using its official `Agri_Dino_aligner_DPT_CPT.pth` aligned checkpoint; because AgriCLIP is a DINO-to-CLIP alignment pipeline rather than a standard CLIP-style encoder, this result should be interpreted cautiously.
-
-## Installation
-
-Create an environment and install the dependencies:
+Run commands from this repository root. Install a CUDA-compatible Torch/Torchvision pair and `requirements-final.txt`. Fresh proposal inference additionally requires Detectron2, GroundingDINO and SAM. Bulk outputs and caches belong on a dedicated storage volume, selected through explicit paths and environment variables.
 
 ```bash
-conda create -n cropvlm python=3.10 -y
-conda activate cropvlm
-pip install -r requirements.txt
+python -m pip install -r requirements-final.txt
+python scripts/verify_reproducibility.py
+python -m unittest discover -s tests -v
 ```
 
-For GPU inference, install the CUDA build of PyTorch that matches your system before installing the remaining dependencies. For example:
+## Models and fixed text conditions
 
-```bash
-pip install --index-url https://download.pytorch.org/whl/cu121 torch torchvision
-pip install -r requirements.txt
-```
+The final full37 checkpoint is the LoRA epoch20 export initialized from full fine-tuning epoch20. The class-disjoint counterpart excludes eight species from both adaptation stages. Classification uses **`a farming photo of {class}.`** by default. Detection uses the exact **clear-photo** mapping in `cropvlm/final/prompts.py`. Native-truncated and chunk-pooled retrieval are separate reported conditions.
 
-## Model
+[Checkpoint identities](reproducibility/checkpoints.json) list the exact files and checksums. Final weights and detection replay assets are prepared locally outside Git. **Their public download locations have not yet been published.** Existing weights under the earlier Hugging Face release identify the historical CLIP model and are not substitutes for the revised checkpoint.
 
-The CropVLM model weights are hosted on Hugging Face: [boudiafA/CropVLM](https://huggingface.co/boudiafA/CropVLM).
+## Data and evaluation conventions
 
-Place the checkpoint here:
+D1–D4 are publicly available through the links and verified downloader in the [detection guide](docs/final_detection.md). Exact evaluation image rosters and original-coordinate annotations are included. D5 uses the author's original-resolution crop collection. No source photographs are bundled with this code.
 
-```text
-models/CropVLM.pth
-```
+The [reviewer records](reproducibility/README.md) include filenames, hashes, split membership, duplicate candidates and calibration-fold membership. Recorded revised runs use 36,610 train / 4,067 validation / 7,399 test images. These are distinct from the historical manuscript counts pending author reconciliation. Full-gallery retrieval, seen/unseen cohort definitions, inclusive-coordinate AP and frozen/refitted calibration distinctions are specified in the guides.
 
-The checkpoint is hosted on Hugging Face because it is large:
+## Historical implementation and attribution
 
-```python
-from huggingface_hub import hf_hub_download
+The earlier `cropvlm.model` classifier, demo and `scripts/detect.py` retain the CLIP/model2 interface. See [historical release documentation](docs/historical_readme.md) and [model2 detection](docs/detection.md). They do not invoke final HOS.
 
-checkpoint = hf_hub_download(
-    repo_id="boudiafA/CropVLM",
-    filename="models/CropVLM.pth",
-)
-```
+HOS proposal infrastructure builds on [Cooperative Foundational Models](https://github.com/rohit901/cooperative-foundational-models), [Detectron2](https://github.com/facebookresearch/detectron2), [Grounding DINO](https://github.com/IDEA-Research/GroundingDINO) and [SAM](https://github.com/facebookresearch/segment-anything). CropVLM uses [SigLIP](https://arxiv.org/abs/2303.15343) through OpenCLIP. Upstream configuration notices are retained in `cropvlm/detection/_vendor/cfm`. Downloaded datasets and model assets retain their upstream terms.
 
-You can also download it manually from [boudiafA/CropVLM](https://huggingface.co/boudiafA/CropVLM) and place it at `models/CropVLM.pth`, or pass any local checkpoint path with `--checkpoint` or `--cropvlm-checkpoint`.
-
-## Gradio Demo
-
-Run:
-
-```bash
-python scripts/gradio_demo.py \
-  --checkpoint models/CropVLM.pth
-```
-
-Then open:
-
-```text
-http://127.0.0.1:7860
-```
-
-The demo lets you upload any image and edit the candidate class names. The default class list is:
-
-```text
-apple, avocado, banana, barley, bell pepper, broccoli, cacao, canola,
-cauliflower, cherry, chilli, coconut, coffee, corn, cotton, cucumber,
-eggplant, kiwi, lemon, mango, olive, orange, pear, peas, pineapple,
-pomegranate, potato, pumpkin, rice, soyabean, strawberry, sugarcane,
-sunflower, tea, tomato, watermelon, wheat
-```
-
-The included examples are `cacao`, `olive`, `cauliflower`, `sugarcane`, and `sunflower`. They were selected from correct CropVLM predictions with a large cosine-similarity gap between the correct class and the second-best class. The selection details are in `examples/selection_metadata.json`.
-
-## Use CropVLM In Python
-
-```python
-from PIL import Image
-from cropvlm import load_cropvlm
-
-classifier = load_cropvlm("models/CropVLM.pth")
-image = Image.open("examples/cacao.png")
-
-for label, score in classifier.predict(image, top_k=5):
-    print(label, score)
-```
-
-Use custom candidate labels by passing them to `predict`:
-
-```python
-custom_labels = ["cacao", "coffee", "mango", "olive", "sunflower"]
-
-for label, score in classifier.predict(image, labels=custom_labels, top_k=5):
-    print(label, score)
-```
-
-## Evaluate Zero-Shot Accuracy
-
-The dataset should be arranged like `torchvision.datasets.ImageFolder`:
-
-```text
-Crop_Dataset_testing/
-  apple/
-    image_001.png
-  banana/
-    image_001.png
-  ...
-```
-
-Run CropVLM and the supported comparison CLIP models:
-
-```bash
-python scripts/evaluate_zero_shot.py \
-  --dataset /mnt/e/Desktop/Datasets/FruitDataset/Crop_Dataset_testing \
-  --cropvlm-checkpoint models/CropVLM.pth \
-  --output outputs/zero_shot_results.json \
-  --batch-size 64
-```
-
-By default, the script evaluates:
-
-```text
-cropvlm
-openai_clip_vit_b32
-bioclip
-bioclip2
-biotrove_clip
-remoteclip
-siglip2
-```
-
-You can choose a subset:
-
-```bash
-python scripts/evaluate_zero_shot.py \
-  --dataset /path/to/test_dataset \
-  --models cropvlm openai_clip_vit_b32 bioclip2 \
-  --output outputs/subset_results.json
-```
-
-The output JSON includes:
-
-- `models`: compact per-model scores,
-- `model_results`: full per-model details keyed by model name,
-- `results`: full per-model details as a list,
-- per-class accuracy,
-- per-class accuracy mean and standard deviation,
-- confusion matrix,
-- optional per-image predictions when `--save-predictions` is used.
-
-The mean and standard deviation are computed across per-class accuracies.
-
-## Notes
-
-- BioCLIP, BioCLIP2, BioTrove-CLIP, RemoteCLIP, and SigLIP2 weights are downloaded automatically by their libraries when first used.
-- The score used for classification is cosine similarity between normalized image and text embeddings.
+Code and reviewer records are maintained in this repository. Bulk model weights and reproduction assets are tracked separately in the asset catalogs.

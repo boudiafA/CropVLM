@@ -1,0 +1,63 @@
+{
+  "model": {
+    "features": [
+      "rcnn_vlm_score",
+      "dino_score",
+      "native_score",
+      "rcnn_label_support",
+      "dino_label_support",
+      "native_label_support",
+      "mask_quality",
+      "region_margin",
+      "region_std",
+      "region_top1",
+      "region_available"
+    ],
+    "mean": [
+      0.0,
+      0.08483857700931238,
+      0.0,
+      0.0,
+      0.9999999999999998,
+      0.0,
+      0.9017416280170979,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1e-05,
+      0.06325333112428043,
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05,
+      0.10715537539727556,
+      1e-05,
+      1e-05,
+      1e-05,
+      1e-05
+    ],
+    "coef": [
+      0.0,
+      0.45005215212586347,
+      0.0,
+      0.0,
+      -2.554823366721908e-12,
+      0.0,
+      -0.11609678006718696,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intercept": -3.5333412610986117,
+    "converged": true,
+    "iterations": 7,
+    "objective": 0.1351823810782815
+  },
+  "heldout_dataset": 2,
+  "variant": "dino_only",
+  "source_sha256": "fbd37f00eec53c4c8d851fce86823a94d7d0a4621230a1c339343cde8b8211f9"
+}

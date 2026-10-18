@@ -1,0 +1,10 @@
+# Keep source and release-checksum inputs stable across Linux and Windows.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.gz binary
+*.png binary
+*.pdf binary
+# These archived records retain their original bytes, including CRLF endings.
+reproducibility/detection/ground_truth/** -text whitespace=cr-at-eol
+reproducibility/records/*.csv -text whitespace=cr-at-eol

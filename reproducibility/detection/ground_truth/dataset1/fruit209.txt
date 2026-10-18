@@ -1,0 +1,3 @@
+banana 297 79 413 186
+snake_fruit 262 228 338 278
+dragon_fruit 152 54 264 166

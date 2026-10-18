@@ -1,0 +1,20 @@
+# Python 3.10. Install the CUDA-compatible Torch/Torchvision pair first.
+# Recorded semantic/training runtime: torch 2.6.0, torchvision 0.21.0.
+# open_clip is deliberately pinned to the implementation used for the checkpoints.
+open_clip_torch==2.23.0
+timm==0.9.12
+transformers==4.30.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.6.1
+Pillow==9.4.0
+pycocotools==2.0.11
+sentencepiece
+protobuf
+ftfy
+regex
+tqdm
+safetensors
+
+# Native OpenAI baseline loader, also needed by the historical proposal stage
+openai-clip==1.0.1

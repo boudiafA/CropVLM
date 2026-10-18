@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "datasets": {
+    "1": {
+      "exact_files_verified": 200
+    },
+    "2": {
+      "exact_files_verified": 300
+    },
+    "3": {
+      "exact_files_verified": 639
+    },
+    "4": {
+      "exact_files_verified": 345
+    }
+  },
+  "scope": "Recorded original folders, not a fresh Kaggle download"
+}

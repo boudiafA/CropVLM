@@ -1,0 +1,60 @@
+{
+  "cropvlm/final/grouping.py": {
+    "source": "round_1/revision_experiments/arbitration_20260916/core.py",
+    "source_sha256": "8142905e34c9f8f5fde77d804b3180fb012873fd173febc3f28d811c84c423a6"
+  },
+  "cropvlm/final/cropping.py": {
+    "source": "round_1/revision_experiments/full_object_crops_20260919/cropping.py",
+    "source_sha256": "f4be5eef9c2185b9f2ebc1b96ee938e3e2349dbf48b2e1c3a00efa0d439474df"
+  },
+  "cropvlm/final/objective.py": {
+    "source": "round_1/training_revision/siglip_adaptation_20260926/objective.py",
+    "source_sha256": "157c659899181bf3758220a4b6aa5ac33b72076a12adc6df89a45f7698f1dcd5"
+  },
+  "cropvlm/final/adapters.py": {
+    "source": "round_1/training_revision/siglip_adaptation_20260926/models.py",
+    "source_sha256": "d068dc941d98057069e4aa7e1d0604bae09f215fc03f30cede9ed72902727c6c"
+  },
+  "cropvlm/final/features.py": {
+    "source": "round_1/training_revision/siglip_adaptation_20260926/features.py",
+    "source_sha256": "61f730f7ca1d77074ae7a1bf38f3131eec7eb41a5b8ca301a71c261627632f59"
+  },
+  "cropvlm/final/train.py": {
+    "source": "round_1/training_revision/siglip_adaptation_20260926/train.py",
+    "source_sha256": "40880f4a90cdd70f24ac0156034720cb6332bd9279e4503688cffb934564461d"
+  },
+  "cropvlm/final/fusion.py": {
+    "source": "round_1/training_revision/reviewer_ablations_prompt_20260929/hos.py",
+    "source_sha256": "9a43e1f3706ffe4641a4ecc2e9af4ffd12c34c905e27f29b2cd8756020f70490",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  },
+  "cropvlm/final/prompts.py": {
+    "source": "round_1/training_revision/reviewer_ablations_prompt_20260929/cells/dense/prompt_policy.py",
+    "source_sha256": "b9608dafa2d8f3d67521467ce21158e78e88216c45e75bdc5934901816e566b8"
+  },
+  "cropvlm/final/semantics.py": {
+    "source": "round_1/revision_experiments/lora_evaluation_20260920/detection_extract.py",
+    "source_sha256": "3c41ebb04b1f04f88fa7275c7501f3145c7aea459b85d0a997b248001545af95",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  },
+  "cropvlm/final/masking.py": {
+    "source": "round_1/training_revision/caption_ablation_20260921/prepare.py",
+    "source_sha256": "0e4c919eecf81859a3a5f8caf6e8586a81309452e8b5485fcd2946829d906e6d",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  },
+  "cropvlm/final/calibration.py": {
+    "source": "round_1/revision_experiments/semantic_consensus_20260919/run.py",
+    "source_sha256": "e0d7f303359b228d4faf14bca047946348d5ba0c33dc7cc3314b49dd8f1416f9",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  },
+  "cropvlm/final/proposals.py": {
+    "source": "round_1/dataset5_final_hos_20261015/generate_stages.py",
+    "source_sha256": "fffcc025325c2b26c81d4068070defc838e7dfdbb691d2db3c2f4e74c3de10dc",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  },
+  "cropvlm/final/metrics.py": {
+    "source": "round_1/revision_experiments/extended_metrics.py",
+    "source_sha256": "be8fc53985f1c216223dd719ca3c0fc2a346aad50632629ccefa154c7df54389",
+    "port": "Portable package imports and paths. Scientific behavior checked by release validation."
+  }
+}

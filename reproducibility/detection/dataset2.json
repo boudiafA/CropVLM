@@ -1,0 +1,3005 @@
+{
+  "dataset": 2,
+  "images": [
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_57.jpg",
+      "file_sha256": "fb037fd77a36c2560c637cacd7f67486fcfb537c8efe8ddf5421da593d54a546",
+      "pixel_sha256": "4b0d5317daa7074acf35a6e3b7a554932dc28894248731243b94aa9ccf5f94ee",
+      "dataset": 2,
+      "image_id": "banana_57",
+      "reviewer_image_id": "a3405fd9d14ce0e68dbdc808",
+      "width": 2569,
+      "height": 4605
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_25.jpg",
+      "file_sha256": "51930f19e0488440f87a4798ea28eff43b7e4887131a2bd5bee503015fe5349f",
+      "pixel_sha256": "00143445fbdc1cbc49a1cbdadd3c86bf04b7ff4a84ad6b5cf51204da913df50c",
+      "dataset": 2,
+      "image_id": "mixed_25",
+      "reviewer_image_id": "8b75c864977560a9bcad9158",
+      "width": 450,
+      "height": 320
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_25.jpg",
+      "file_sha256": "643078a60cb56c3c08fae21e652c9581aafcd0c4c68521fcb66fcb8840654ebd",
+      "pixel_sha256": "002cf4980250b31b099cc093ed3a50cd31c4a0738e119c98f978ad9fb3be0f06",
+      "dataset": 2,
+      "image_id": "apple_25",
+      "reviewer_image_id": "acbc92425323752c6fe148ee",
+      "width": 350,
+      "height": 241
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_24.jpg",
+      "file_sha256": "e9336e8900550f99c6f589256dd63b2a95443dcdf80968bcb4295e387b540e23",
+      "pixel_sha256": "00ae051940b2373ea20378189387de06af96773e8ffdba06003f52a5bebbad5d",
+      "dataset": 2,
+      "image_id": "mixed_24",
+      "reviewer_image_id": "b4095fc009ed8a3c9379a54d",
+      "width": 460,
+      "height": 260
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_17.jpg",
+      "file_sha256": "3b813750e9219c72090c7b9c0c72d19fd4a70f0bdc0e75790f955a128f4043c2",
+      "pixel_sha256": "00c436bbb81db109ef3808576f0784b635963273819208cf3253d2a18658773a",
+      "dataset": 2,
+      "image_id": "banana_17",
+      "reviewer_image_id": "80e3b604446a9d729f850dc4",
+      "width": 640,
+      "height": 620
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_81.jpg",
+      "file_sha256": "8ea05bbf314699e83a1134f50d899bbb1ee788597790070b67d8332dd819baf0",
+      "pixel_sha256": "014766b422b8fb09c3ead3beb4fdf371913af59b8920ec45f9abc35cbd9e09d5",
+      "dataset": 2,
+      "image_id": "apple_81",
+      "reviewer_image_id": "3da068f7a575e643493a87fc",
+      "width": 1500,
+      "height": 1749
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_11.jpg",
+      "file_sha256": "737ed066ab833b359da7108bb52d3ed39ca59a11f4dd573bce071b0cfec78b89",
+      "pixel_sha256": "03369cf05980fa05d9342059dd6ab587a137301df35de7b92099676752233783",
+      "dataset": 2,
+      "image_id": "orange_11",
+      "reviewer_image_id": "f96d39525e5cbef717864053",
+      "width": 686,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_70.jpg",
+      "file_sha256": "e4375722569af58e862bb8aacaa58c02be5bf95804cd2aa3d48fb62f34a772dd",
+      "pixel_sha256": "0538081baf1faac31d2ffe209261fe5697e6ad16fdbb3f684318679faf4e651e",
+      "dataset": 2,
+      "image_id": "banana_70",
+      "reviewer_image_id": "e37507af37e7140389f21ec1",
+      "width": 1940,
+      "height": 900
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_55.jpg",
+      "file_sha256": "708a503390b39df873fa6f66979bcf5ea4f3db8404dc85a1712ddbf31c78c066",
+      "pixel_sha256": "060e26a529392c37c4cb55b875d2c7b3fbf28de269533eac6cf2c11b6fede50e",
+      "dataset": 2,
+      "image_id": "orange_55",
+      "reviewer_image_id": "f295febedbc1ed2d3c7caa38",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_33.jpg",
+      "file_sha256": "ceb023aef6f3696a73dfbd8cc77c3b66f466eb04e4e5039ea4db7afa0f79bb00",
+      "pixel_sha256": "06d88f97063e20b44bc8c94c351ee7d4f6ef3d4ad697b02ca33b28cea1debf52",
+      "dataset": 2,
+      "image_id": "banana_33",
+      "reviewer_image_id": "219da30a434eca060fa3009a",
+      "width": 718,
+      "height": 512
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_24.jpg",
+      "file_sha256": "e4b65838ad89a864cd5503ebb93f2e017f07b7337ae8a73adb3fd591b222dd41",
+      "pixel_sha256": "079f4a691d435f2f43afcd3b86368c62f9f08e960fc41e5afe1563a25273f3ee",
+      "dataset": 2,
+      "image_id": "orange_24",
+      "reviewer_image_id": "7fa1237c493f2403f20da796",
+      "width": 1280,
+      "height": 853
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_81.jpg",
+      "file_sha256": "684518fcce920e4497b5e5e9434f171b02950487944998513c765ddbe4b300c1",
+      "pixel_sha256": "089d1c0be8984e8eb73e4b414b8653b358ee90faa0cdccda3f66c586b6c1526a",
+      "dataset": 2,
+      "image_id": "banana_81",
+      "reviewer_image_id": "1c1b32ba0504a276ad54666e",
+      "width": 766,
+      "height": 547
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_88.jpg",
+      "file_sha256": "1eb3413215532ec8c08732550b790ccb92957c31f768d7d1e63a924eccfeff80",
+      "pixel_sha256": "09eda5b1325a8812304c8d29d1e51b6b9543298ebc90631694288a6ea2690cc5",
+      "dataset": 2,
+      "image_id": "apple_88",
+      "reviewer_image_id": "01e0c8862b18e1a3aa907a52",
+      "width": 1300,
+      "height": 1300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_41.jpg",
+      "file_sha256": "3f5dc725286c6e88be29e37b5aa9af37d71bc0d2e1557700d120fb315a46e012",
+      "pixel_sha256": "0a12c364a09cd0385bf8a11edfeaf9c9362d43e4cb19caca093f9ca4eff050c3",
+      "dataset": 2,
+      "image_id": "banana_41",
+      "reviewer_image_id": "9d015a563a5f08e0216f5577",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_6.jpg",
+      "file_sha256": "fefef67e832390987f2c24955e03898745228f4e9f2340bb14b7bfa1d8d40908",
+      "pixel_sha256": "0a7fabf7a206aa9661f8354635c1cd0e69d0d3d39a1a8b2558a0e16a53b87ac8",
+      "dataset": 2,
+      "image_id": "orange_6",
+      "reviewer_image_id": "949bbce236d816d05553680b",
+      "width": 333,
+      "height": 240
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_65.jpg",
+      "file_sha256": "0f08fb960f24ad049f0f488db6e1aece754aa2c0827aff0b587dfd5296c98ef8",
+      "pixel_sha256": "0b464adf0b044aec3fa3c624db487dc69be48fcc47725a00dfc2831cdfbc2bee",
+      "dataset": 2,
+      "image_id": "banana_65",
+      "reviewer_image_id": "9a1470e544f69f299f57f7da",
+      "width": 640,
+      "height": 427
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_91.jpg",
+      "file_sha256": "bbdd799ea005a4fa6adaa71e82296ab68f7f2154dece428cdfbc61469e213048",
+      "pixel_sha256": "0b79f85e5fb5062236d68ecfde986abd3b45b6444870b87f93298f713260950e",
+      "dataset": 2,
+      "image_id": "banana_91",
+      "reviewer_image_id": "56ea7d64a9ff31231f3aa031",
+      "width": 750,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_1.jpg",
+      "file_sha256": "7a278cc0d23f07d9b9678bcef1b8390c3b92a51488df751ee1b88c8ade632fce",
+      "pixel_sha256": "bba9aa2e15398354c242ba7ec0ec5eba9a8e1327d2f2b060444f1399663f34cb",
+      "dataset": 2,
+      "image_id": "apple_1",
+      "reviewer_image_id": "85974cddf3e1c1d1ce0a3275",
+      "width": 349,
+      "height": 349
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_10.jpg",
+      "file_sha256": "8ba9b161b90d6b8d2019ef6bd93c86e47f762d3384d4a463f0135a9a4be953da",
+      "pixel_sha256": "36697188ca4e7f2bc5ab8912ba5555f305b4a475a161dbba05b13af5cc1aa65c",
+      "dataset": 2,
+      "image_id": "apple_10",
+      "reviewer_image_id": "ea979cf7bc142a398e6c6868",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_11.jpg",
+      "file_sha256": "4d0c124f9f605bd6db39ebec53c412151b11092ab642591606fbb04a380cdaf0",
+      "pixel_sha256": "90e304b62322a716405d34fcb41132f91118944da7a843b4cb536d0970bede73",
+      "dataset": 2,
+      "image_id": "apple_11",
+      "reviewer_image_id": "ea9f250aecdf3ba80e294aa0",
+      "width": 652,
+      "height": 436
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_12.jpg",
+      "file_sha256": "15595d41f7d62839f98be47292f943e284773a08482e62709337e8e0c6866384",
+      "pixel_sha256": "75faa4797ba9d44d303fe3c32bb7a387522d4243398282404b737979f442be84",
+      "dataset": 2,
+      "image_id": "apple_12",
+      "reviewer_image_id": "4b1c9c8ea8a5e7801848422c",
+      "width": 450,
+      "height": 428
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_13.jpg",
+      "file_sha256": "b3d287bbf34467272e30d7e564aa5a526c939af4a3408722e073ba8efd810122",
+      "pixel_sha256": "edd56d6d634c5acab351e5e3f0677fc35d22c5f4b2fd4978d8223d7997e0ee10",
+      "dataset": 2,
+      "image_id": "apple_13",
+      "reviewer_image_id": "9dc2d2272ddddfbe15c4ddff",
+      "width": 800,
+      "height": 800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_14.jpg",
+      "file_sha256": "d67b7e7171d24ae13e5c4f4db3dc5cb1695aeea69ea6dcfca72ca48c82772442",
+      "pixel_sha256": "7bd37f3925a81dae48b74dd9505792572e1b06de25ba92fb3ae7720087f0b1ab",
+      "dataset": 2,
+      "image_id": "apple_14",
+      "reviewer_image_id": "abde8df7d292b4f4f41ad5c0",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_15.jpg",
+      "file_sha256": "6726e8ff1bf49783fdea397c9c05cdbba1c3cb6c4e59d8524f422d8da5ebc31e",
+      "pixel_sha256": "30984a9ab1b72433494f429a169c5edac748257f7cf363bc1ecb871ec23e633d",
+      "dataset": 2,
+      "image_id": "apple_15",
+      "reviewer_image_id": "628b824dda51017d3e35a284",
+      "width": 1400,
+      "height": 1046
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_16.jpg",
+      "file_sha256": "ccb05473f7f001179e4b24eb5d1ac28a63048f62005dce63e0d6cf13022afc36",
+      "pixel_sha256": "98c03b961f38dee56200e77ae95fae69f43d7e56549e5675ed3759a4398f199d",
+      "dataset": 2,
+      "image_id": "apple_16",
+      "reviewer_image_id": "04ea4e02bf029421df55a2f6",
+      "width": 333,
+      "height": 300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_17.jpg",
+      "file_sha256": "299a58cbaddb944b6bef28e6b8a25cdd1c88742966391c91900e8557c50e3561",
+      "pixel_sha256": "cf5ad4879728994953be48af9d12553ac491b1ee90fe0863767d40d2a13ed705",
+      "dataset": 2,
+      "image_id": "apple_17",
+      "reviewer_image_id": "15a8c4de890f6d90053cddf3",
+      "width": 700,
+      "height": 800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_18.jpg",
+      "file_sha256": "4ac6dc23ddd3d74841c3bb5db4bc269b68f2f4b0e40f924f6d30b7eaf058b706",
+      "pixel_sha256": "5eeddddd440625c219d49e5ced253d9ad94da8280c421711a93e8e246fb85dca",
+      "dataset": 2,
+      "image_id": "apple_18",
+      "reviewer_image_id": "788f2b781044b6a8cd745299",
+      "width": 610,
+      "height": 458
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_19.jpg",
+      "file_sha256": "b40966d57705beca8e9ad45344afc31ad88f07122e7f5080f6ec60edc4fb0287",
+      "pixel_sha256": "47717441a08a614396d2d24e207c6c0de1135c472728d1b900cf715149b41638",
+      "dataset": 2,
+      "image_id": "apple_19",
+      "reviewer_image_id": "92326cd976be0bf1bb0e8518",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_2.jpg",
+      "file_sha256": "a453943c7b6f8c2717650499fab657ff8da4f70ea455b69f19478449e9a619d4",
+      "pixel_sha256": "a9f03aefbfcd5d364e445cf5d41c2708d526bcd2d73c94ab43a86fb5b4433595",
+      "dataset": 2,
+      "image_id": "apple_2",
+      "reviewer_image_id": "5054bbab05073364a28a81f0",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_20.jpg",
+      "file_sha256": "70a470aab18b43367b433e7513128ebe73a98343f69928808802019b25146e07",
+      "pixel_sha256": "1527a21204b1c5524e3177b39f50ed58764ae766deaaee1aa32bfba7100d8273",
+      "dataset": 2,
+      "image_id": "apple_20",
+      "reviewer_image_id": "f438496008ee22fe7a54398b",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_21.jpg",
+      "file_sha256": "28ada17432644bbfe86f042bda3dcd7bceffd7f4fe153234bf6a059428f64d26",
+      "pixel_sha256": "53d93825a522f5b2945fd70ec0efd77c049cc1e577c7f961e990f6e5c7ff6a12",
+      "dataset": 2,
+      "image_id": "apple_21",
+      "reviewer_image_id": "15c4aa79a11a49caeadc5c1f",
+      "width": 640,
+      "height": 426
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_22.jpg",
+      "file_sha256": "8a5a86ab3515daad175dbbca804ac98be1ac48c39772e2caf02325263661bf8a",
+      "pixel_sha256": "9f78b3e64f88ebbc5f8a557b9613ac6d79b1fdf7ba8e80287d353e57282eb374",
+      "dataset": 2,
+      "image_id": "apple_22",
+      "reviewer_image_id": "1f47b751d4110fd12e2873a2",
+      "width": 693,
+      "height": 693
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_23.jpg",
+      "file_sha256": "4a8f28e43e9e98b65e9ca01e2d9d64e52d945cc7eeb4d46bc424b9d942003231",
+      "pixel_sha256": "4ce920a0774bc65c69f3b0687ed2fbcb261ff13a31e23d70c489dddac9f44e4b",
+      "dataset": 2,
+      "image_id": "apple_23",
+      "reviewer_image_id": "c025b4d9346c8174290088c3",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_24.jpg",
+      "file_sha256": "87137e745649f2467c15796b6c3ca68f3b30c5fc72cd64de5e0c13b2023493fa",
+      "pixel_sha256": "1a903c0fb8bb5cbc3449b810d7da768484ad59e64174ce5f3844f937ddd79032",
+      "dataset": 2,
+      "image_id": "apple_24",
+      "reviewer_image_id": "8a1ed84770a2610d846d1de8",
+      "width": 1132,
+      "height": 1696
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_26.jpg",
+      "file_sha256": "2460af7bc4422954c2c56af0e1c5e3620a4ecdfba3cd0b06ddac79594c4a51d7",
+      "pixel_sha256": "4884e2bb1d7347ba961f4b9b04921c893209e8152150c839f6400b8b546b93cb",
+      "dataset": 2,
+      "image_id": "apple_26",
+      "reviewer_image_id": "4f3269d29ee38475107726b8",
+      "width": 350,
+      "height": 241
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_27.jpg",
+      "file_sha256": "e972725a46188b7350949643027706785436cc1a44f921cf38cb9286f0164fb7",
+      "pixel_sha256": "4a4e18586fbfe553a259d5adbc88c407ae09250ffa4ea00ec7d902dcb9dbe10d",
+      "dataset": 2,
+      "image_id": "apple_27",
+      "reviewer_image_id": "55fa1ebd6d9a1e0ac9322c33",
+      "width": 700,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_28.jpg",
+      "file_sha256": "9153168e5d7abec19ffa5c1774e59303ee063a97fb6eb69ff10ac77ef43acc59",
+      "pixel_sha256": "96a3f41a46befc82b1a2426d49e1bc2de509ddbf19f58557df34f5866d8a56f9",
+      "dataset": 2,
+      "image_id": "apple_28",
+      "reviewer_image_id": "dcc07543f317d1dbeb4532c1",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_29.jpg",
+      "file_sha256": "94acd1b3e98a34ddbd73a2f7bdd6a9cd2452a950c2c83cf0e23362d682391fdd",
+      "pixel_sha256": "9b1db5b196f25cf4a78c2713b7f6efb741219ebde1dabd6022e975f7d091eb15",
+      "dataset": 2,
+      "image_id": "apple_29",
+      "reviewer_image_id": "0b4f93d5b2b56d0b07e8452e",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_3.jpg",
+      "file_sha256": "c8ed1b231f718e1a421f870b076be130640dbb4a903fde53af2328932ef0e09e",
+      "pixel_sha256": "2a77551ba422ef5c1f40ae0f8d58dacffe21e1d0b46f10fe07dda75b33d48294",
+      "dataset": 2,
+      "image_id": "apple_3",
+      "reviewer_image_id": "3c5139c1f1c917f0f9d5b6c5",
+      "width": 1000,
+      "height": 708
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_30.jpg",
+      "file_sha256": "f90491c5f24c8a53094752a1aac263d2b446c763a2b028e5fbfbc6bc071129d8",
+      "pixel_sha256": "347c6196fc5961259b70abf16d47fbad6cc1f827caf5806b02d58c085a898b80",
+      "dataset": 2,
+      "image_id": "apple_30",
+      "reviewer_image_id": "865cf5872233807b5ec02793",
+      "width": 800,
+      "height": 800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_31.jpg",
+      "file_sha256": "615b2db279aead252288775d378f58ce434224d89a4a132d414890fc20d3990d",
+      "pixel_sha256": "678549c80fae35b3f5463ca955bc5f22d042fcea958ed3008c7ec50cd98b055a",
+      "dataset": 2,
+      "image_id": "apple_31",
+      "reviewer_image_id": "b1c7faad95d181bc5d0c0ebd",
+      "width": 780,
+      "height": 439
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_32.jpg",
+      "file_sha256": "478349b8eb5036e2acfe916ce342e2413ada04160d8936e60c63c8c0bbaae634",
+      "pixel_sha256": "607e569d7da3960a1104c4a3631244fae7d3fea2f07cc50035d0538165f6dfb3",
+      "dataset": 2,
+      "image_id": "apple_32",
+      "reviewer_image_id": "c3fe2ba05ad8303910fd0317",
+      "width": 1320,
+      "height": 947
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_33.jpg",
+      "file_sha256": "e445fcc6907a9bb059c120ea4fcbe8b9ec7aa54efc5bf5d4aa22694a29d396a0",
+      "pixel_sha256": "7761672f783ea5db04eba95e41f077fa8149059dca300de7f6b87afb795a7efe",
+      "dataset": 2,
+      "image_id": "apple_33",
+      "reviewer_image_id": "8dae65541f71ce7ec55815c2",
+      "width": 800,
+      "height": 797
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_35.jpg",
+      "file_sha256": "a182b946334af67c7aff1f6179aee53a2cd653e3ab728508878d952cd9304ee9",
+      "pixel_sha256": "6c4337f182d727bb205919540c630141867b730118666cac485112cfd71aec9f",
+      "dataset": 2,
+      "image_id": "apple_35",
+      "reviewer_image_id": "743784f35ba41568b9bb1e6f",
+      "width": 298,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_36.jpg",
+      "file_sha256": "43ae51a1c71aa91443f6bd5c7f63cde59fd77993b863d62e72a32cbef010ea0b",
+      "pixel_sha256": "760a592cc3d69d4db76a4ab18cba8b71f5526dcd248f0c2e5cb61b02044d03d1",
+      "dataset": 2,
+      "image_id": "apple_36",
+      "reviewer_image_id": "4ed6cc70c11a9022b639cae0",
+      "width": 166,
+      "height": 171
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_37.jpg",
+      "file_sha256": "7f6842eb2398e34c7c57fa2b68e70b2552b398d69ec4ed38b5ce199a9eb48de8",
+      "pixel_sha256": "82f2cf79174c2c5179c3ee831c8bbd4ddcd4d291fbff193ac67110f01e4a1d77",
+      "dataset": 2,
+      "image_id": "apple_37",
+      "reviewer_image_id": "ba9048acddfc42c8674779ca",
+      "width": 389,
+      "height": 352
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_38.jpg",
+      "file_sha256": "832c86a97b0bdad58ddde50b300991a855cb16a8aecc5b5d9b75c2d5e08fd972",
+      "pixel_sha256": "f75d4923c3e60c92e8bf1a86a9fcf30452afb18f7e032206e5503588cd1920a1",
+      "dataset": 2,
+      "image_id": "apple_38",
+      "reviewer_image_id": "3ed7917958f47902c4d55cca",
+      "width": 1300,
+      "height": 1390
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_39.jpg",
+      "file_sha256": "f805b660717c6836b723fd88393fe81d297bf3c23aabcbc8acde9a043d80bbe9",
+      "pixel_sha256": "39fbb12c6f735103d1880d5af0fb225469b35451c811f2981b7f68c53cc3fdf1",
+      "dataset": 2,
+      "image_id": "apple_39",
+      "reviewer_image_id": "17a7e4decb4e14e8dfcf7ed9",
+      "width": 1366,
+      "height": 768
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_4.jpg",
+      "file_sha256": "8c85eb63c5a48e1faa727a14b3567e117225a77bfd915870810632990c5009e7",
+      "pixel_sha256": "20ecd40d9ee46dab1ca186a6dca43a4bdd8e2ddeeda970d67d4efaa4742ec46a",
+      "dataset": 2,
+      "image_id": "apple_4",
+      "reviewer_image_id": "c6a7647da4e2951fd93a041b",
+      "width": 351,
+      "height": 240
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_40.jpg",
+      "file_sha256": "2ec11f60b09fb5a0d1eca37bcada209658d111695108306697a60e10a0535d23",
+      "pixel_sha256": "45e49a6dcb7aff45253724611c5e82b46c5cb4a6fdacdaa21ce72b9613308aef",
+      "dataset": 2,
+      "image_id": "apple_40",
+      "reviewer_image_id": "8095a17fd8c86fa751830dac",
+      "width": 620,
+      "height": 387
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_41.jpg",
+      "file_sha256": "18e850e1522962d897027cbf5a8bbfc071f67eb98e1e6e013d1e03cc7a496bee",
+      "pixel_sha256": "a67a60865d29cf774bbf9f23eeb55ce2c5bf32c34c1dac220743bfeb63d5e2f3",
+      "dataset": 2,
+      "image_id": "apple_41",
+      "reviewer_image_id": "9b263dd5190dbf656bf0917b",
+      "width": 338,
+      "height": 287
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_42.jpg",
+      "file_sha256": "9f2718f911dd456f9f30ac0ded8091b4d6fd5ff0615db9121c6f7d39d64d41e9",
+      "pixel_sha256": "2c690b4f32357d6b553847625de66b1a3d3280f0a1a69ac3f0d95555c993bb50",
+      "dataset": 2,
+      "image_id": "apple_42",
+      "reviewer_image_id": "ac9a2c22aea6b2852714bf45",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_43.jpg",
+      "file_sha256": "60c7fe44df9c2ecb3f7758dd54838e1bbb56d503c438fd991899bfef4711c689",
+      "pixel_sha256": "74131fcd1c164f00ff616d73151a4e493f05d0d46b0f12aae80dfea4c5a8810b",
+      "dataset": 2,
+      "image_id": "apple_43",
+      "reviewer_image_id": "5fc33cfed0649d1e018a8231",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_44.jpg",
+      "file_sha256": "1238cd21e23913df5786370e90539b5317582d002dc9caedf2816400ec780abf",
+      "pixel_sha256": "e1064dafba9f856bc32b34d7ea8a19d9957807277e095698b929ed5f2a155a49",
+      "dataset": 2,
+      "image_id": "apple_44",
+      "reviewer_image_id": "7b82802550bc052e9cff0d0e",
+      "width": 337,
+      "height": 335
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_45.jpg",
+      "file_sha256": "ea09248c121eeea8639cb81a55f244253133f27514270f004653c444b7a5d66e",
+      "pixel_sha256": "7d35ca4576d0e4741a7199f00b4668bcfb590d626c93e1f8ec1673bea0998a66",
+      "dataset": 2,
+      "image_id": "apple_45",
+      "reviewer_image_id": "f304b17ce11a488a6d9d96e8",
+      "width": 602,
+      "height": 452
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_46.jpg",
+      "file_sha256": "6138287e7759ad06c9b0f43da4223c230e681786d0af59bdde6d3c0cbd0d2466",
+      "pixel_sha256": "22ceda6571c6982968994341a5dbe2ad57802dba9f6c56ee770f078376978078",
+      "dataset": 2,
+      "image_id": "apple_46",
+      "reviewer_image_id": "fe6dfe2b68621c22f28caa0c",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_47.jpg",
+      "file_sha256": "d5243c2d6fd17008a3a428de886dfb928c48eee6d435ccebe4d8855e5744df73",
+      "pixel_sha256": "56ac4802a5b897a53c3adb4736a42b7f0012ed029698813e8f57f729a9bdfb6a",
+      "dataset": 2,
+      "image_id": "apple_47",
+      "reviewer_image_id": "c9427ef49535cbfc086827aa",
+      "width": 960,
+      "height": 641
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_48.jpg",
+      "file_sha256": "6ac8933f11877333e68b53e1959ec8cd2bb776a95d5619968a5d35b49079b2f5",
+      "pixel_sha256": "95c2e5406e21c28cd886b696c4c1e3991d1e92d45ed6a9e4bbc5c850875e0c4f",
+      "dataset": 2,
+      "image_id": "apple_48",
+      "reviewer_image_id": "dc9f38d88e6dcf6ec2b1d4cd",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_49.jpg",
+      "file_sha256": "e164d775f05109c8eae5ba062f4e0dff6a0fa7453ab5b6fb9382e404ac4354db",
+      "pixel_sha256": "d521882f5325005a34b97b04a5e90270f420d791e2540fc53a311caf065b94fb",
+      "dataset": 2,
+      "image_id": "apple_49",
+      "reviewer_image_id": "95f0b27fde1100012ade4450",
+      "width": 271,
+      "height": 300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_5.jpg",
+      "file_sha256": "05b817f758deff8d329ab172652f36af2825c87aa6fe80cb787d145853702566",
+      "pixel_sha256": "abda242182ff96317ddd393b7a2348ebacacb9caf94a98c32df68e5f87a39ea7",
+      "dataset": 2,
+      "image_id": "apple_5",
+      "reviewer_image_id": "92b3e39d2014b6c7132fb1dd",
+      "width": 620,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_50.jpg",
+      "file_sha256": "45c6c48074a22e0e1c6eaacaf597c1688274f3ea18f1435c087731114cf14aee",
+      "pixel_sha256": "1e9d80137c0e07593dc3201804d5d9bbabf6c99ba16d14802fd52b10ceb5e284",
+      "dataset": 2,
+      "image_id": "apple_50",
+      "reviewer_image_id": "f9ee9c1d675c18cd10ee1236",
+      "width": 300,
+      "height": 227
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_51.jpg",
+      "file_sha256": "6b2c1c99632bb3d7635f8513f0f3e471b1197b4de8da516e7dbd812e1ae32d1f",
+      "pixel_sha256": "ffc72874028ae4056e006fb7c9d1b794514337dba74922c7157b392c515f0f2e",
+      "dataset": 2,
+      "image_id": "apple_51",
+      "reviewer_image_id": "92e569721d48caead698fff6",
+      "width": 260,
+      "height": 295
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_52.jpg",
+      "file_sha256": "653638a0f2a316373460689ec8744e9e240528f06bbb15c6e564905fea152b3f",
+      "pixel_sha256": "e81d032f6929da1c019480ecb3a3ea52dcc2326cb802dbf3fbde79227c6fe272",
+      "dataset": 2,
+      "image_id": "apple_52",
+      "reviewer_image_id": "a05f43c30ccd83e94f027f23",
+      "width": 468,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_53.jpg",
+      "file_sha256": "b0df31ff5ba31adce1539e6807329b1c434c61aded68ea89cb9efb2166225733",
+      "pixel_sha256": "9a2a4a14a49a2112027f580b5ebb28f8227bfa1e48e03a405f60388e05273b9f",
+      "dataset": 2,
+      "image_id": "apple_53",
+      "reviewer_image_id": "521b76aaa9d1ac7ecc11db37",
+      "width": 300,
+      "height": 261
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_54.jpg",
+      "file_sha256": "2da49b318be0a50618c791f24f863c3ac6ace0bc77e53079523dff9c6fb8017e",
+      "pixel_sha256": "5df254cbea4c6d15fdfb4465da9ed3a677ebbb1a66d7d60833102024f0d83ad4",
+      "dataset": 2,
+      "image_id": "apple_54",
+      "reviewer_image_id": "3fe7d378dd7eb60b46141a54",
+      "width": 1023,
+      "height": 936
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_55.jpg",
+      "file_sha256": "3f1fb6800c4ad6182a2a33102d8d00634025108342a7b9f80393c640545f50de",
+      "pixel_sha256": "2073be88b8ea1b9f3eaddbfd0fa60c7cd10b716a4f46d81ec6adf535ddb36dda",
+      "dataset": 2,
+      "image_id": "apple_55",
+      "reviewer_image_id": "21345cc399410eb04e79b3e5",
+      "width": 350,
+      "height": 232
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_56.jpg",
+      "file_sha256": "52829be2e5454a5526c87f0ba2ec9fa135aa3eb508109b0105d16efddcb937b8",
+      "pixel_sha256": "c4023b8fa48188b5754c51f3df3e4fc63bffa52a2531aa2374bb4f570b1c05ab",
+      "dataset": 2,
+      "image_id": "apple_56",
+      "reviewer_image_id": "138f9b4b70b575cb75fb5340",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_57.jpg",
+      "file_sha256": "afd8c7cd2fa02b7c3a3ea93765e55fdb02daf3cc91f3d2d7cba9fe63cbc38e1c",
+      "pixel_sha256": "7eda289dfc5ddcf54caaa2a715075904c85632aecc94ebc5e6467365283faaa2",
+      "dataset": 2,
+      "image_id": "apple_57",
+      "reviewer_image_id": "12986077464c44d333e3f07e",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_58.jpg",
+      "file_sha256": "1303c65d21669b728564c0f8cec8da77a19367236559a475b22bf63b6e26bd7d",
+      "pixel_sha256": "be061092fdde8553da38147852f0028698da0eecbd333b138e4d6ddd168202d6",
+      "dataset": 2,
+      "image_id": "apple_58",
+      "reviewer_image_id": "fda7c7260655e60d0bee862a",
+      "width": 720,
+      "height": 810
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_59.jpg",
+      "file_sha256": "98acafc63c2713671e738d336e227731aac1eee534dec3b2f8421be1bb181269",
+      "pixel_sha256": "212de76b9252871237a56b8d70d47e37d0a4f02d5daf14afa55108c904d7337b",
+      "dataset": 2,
+      "image_id": "apple_59",
+      "reviewer_image_id": "4369a721aeaf0def26601735",
+      "width": 1600,
+      "height": 1135
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_6.jpg",
+      "file_sha256": "222eaad2554f6e36b35f0c4d153e12917816d0e4f5869d69b861a86bf3a25cc1",
+      "pixel_sha256": "3fe843da21aacfb4df7bd2eefe6c191ea363975bf152b7ff04e2a5227827a115",
+      "dataset": 2,
+      "image_id": "apple_6",
+      "reviewer_image_id": "581d15f592e022434ad281eb",
+      "width": 950,
+      "height": 587
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_60.jpg",
+      "file_sha256": "8c33db7961e391c3bcac9a888c345b3046da0782aa2500e013e85374a2bd61ef",
+      "pixel_sha256": "6ca3c59f168460fb4a5e887cf6d92e845e1de4735800087185ef0837475d7492",
+      "dataset": 2,
+      "image_id": "apple_60",
+      "reviewer_image_id": "b2b65146ab435a72b1045ac0",
+      "width": 645,
+      "height": 645
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_61.jpg",
+      "file_sha256": "1658cbec0de7b5e09178ac5306a079ff1c09b5a519ea70469f8d3084a9f76dcb",
+      "pixel_sha256": "f8a0d1f5b46e01def58b4099132dd413587cb2bf70cc2ce407982840d3115830",
+      "dataset": 2,
+      "image_id": "apple_61",
+      "reviewer_image_id": "e332edecbd1de02372d83c70",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_62.jpg",
+      "file_sha256": "036301f39545179394c1448b9fc1e1ff1ed749db71145eb3245efa1c33a4c6d0",
+      "pixel_sha256": "dc1ce459c8b3aa35b176ebba678cab92ec8dc7ad3fbf6f9537c9b87c9712a961",
+      "dataset": 2,
+      "image_id": "apple_62",
+      "reviewer_image_id": "fe2d9e991de7f0041097906b",
+      "width": 490,
+      "height": 340
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_63.jpg",
+      "file_sha256": "5cb3fccd1f379051f44d1e5f005ff901f48c9b51644289ef6e930cdaac628165",
+      "pixel_sha256": "e4c40525a977cd22e573d9bdf8549e73b2eb21690c532c4567ca0facdf0c6f10",
+      "dataset": 2,
+      "image_id": "apple_63",
+      "reviewer_image_id": "640bda5b4f5c76a50f466c65",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_64.jpg",
+      "file_sha256": "2704c53d3d122d0073aa5658cbd7a87b9eb55b483841447cf79f5b710ad672d0",
+      "pixel_sha256": "9ba0aa1b7c164f91e6c595bd1c39193c1e3de6a4d1bcae466d7e1c647bd8511f",
+      "dataset": 2,
+      "image_id": "apple_64",
+      "reviewer_image_id": "b42e1568f407f64756cb3fc4",
+      "width": 640,
+      "height": 640
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_65.jpg",
+      "file_sha256": "9c86c4b7a3241139b8c127cc63fcc55074c55223857474bffd8aec3e36d9d4a3",
+      "pixel_sha256": "da3331973dd79e51b19059a26a47d006eca566b715c06b288eb938ca647fb73c",
+      "dataset": 2,
+      "image_id": "apple_65",
+      "reviewer_image_id": "78a25ec76eac1f6facbaf3b9",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_66.jpg",
+      "file_sha256": "ba8cde2a611ae561d70737c251db4d37cb24c7c1b0783f951966bb19630f0365",
+      "pixel_sha256": "8173f58fc425d9beff61f4d110ba1cea9ac19d406bc51a6623fd3b88f743b2d5",
+      "dataset": 2,
+      "image_id": "apple_66",
+      "reviewer_image_id": "d36b447c42c7e1bcf37c1780",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_67.jpg",
+      "file_sha256": "6824bb6a60ac0e4a4b95a15d14d3067060701773b50f587197259d9a3deb4885",
+      "pixel_sha256": "d0d4906167476fd6ca6fd3008f22c373ae4da3e28c1f533736595ce964863c81",
+      "dataset": 2,
+      "image_id": "apple_67",
+      "reviewer_image_id": "1ac8a753e3601b74f2e07573",
+      "width": 634,
+      "height": 476
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_68.jpg",
+      "file_sha256": "a9356f2f0dc656fd1a35ef6d7bcd67fa46a72cd08814d6e5a4dee71df79e0c51",
+      "pixel_sha256": "477569414766f4dbdd1e5a4a62408b8ba4ac87d275cc490dce4e193749259663",
+      "dataset": 2,
+      "image_id": "apple_68",
+      "reviewer_image_id": "4de4859c64ccddc93df76f88",
+      "width": 1010,
+      "height": 1010
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_69.jpg",
+      "file_sha256": "74eba75a1a6c88b7fb4315c3975ad79435e8c405473820086f1ce5e69423ce04",
+      "pixel_sha256": "2d7350ca77bf82ed7b3c9e87ccad9577c2f6937c4d3016c7770f87f585120c8f",
+      "dataset": 2,
+      "image_id": "apple_69",
+      "reviewer_image_id": "208c4584af6746d83194630d",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_7.jpg",
+      "file_sha256": "210fadaf30496a4a0f8d96a39f6b4a725f35d76e866545e77800de28850e8029",
+      "pixel_sha256": "de61456aabf2b9a0db615e1372d52b461f025a51e52499b7d134aff5958c566f",
+      "dataset": 2,
+      "image_id": "apple_7",
+      "reviewer_image_id": "3acd4f4b5121d99179684440",
+      "width": 1300,
+      "height": 1332
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_70.jpg",
+      "file_sha256": "1f3926c0bd03d87244b44cc453ad567deadde790eba7cd7dffb6afd2b43e9e8f",
+      "pixel_sha256": "131c3c1f0a26bb8c8b60a493c94f697e7963cea9d44365c408a295d0863ac59a",
+      "dataset": 2,
+      "image_id": "apple_70",
+      "reviewer_image_id": "ae8452e7c2f94685da7aad87",
+      "width": 196,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_71.jpg",
+      "file_sha256": "7a09cd53b0bab94dcf7fc3cf905e32d0895a94e1c9406d3fb2f8ce867305a3da",
+      "pixel_sha256": "f39200007cd22fa1f6fff3e5dc82e37367fcf3a70c03793bc2f4a60362a52bc9",
+      "dataset": 2,
+      "image_id": "apple_71",
+      "reviewer_image_id": "29321742cbabd8a99516a9b7",
+      "width": 654,
+      "height": 368
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_72.jpg",
+      "file_sha256": "62639593aefda4857a2a9f533c3290f4ba6b0925d9dd30cad5bf9edcca7d8cfd",
+      "pixel_sha256": "5f6f7c325bbbc03d6f5c28fe5c6e9343f014067afa3ecec656a1bc87dc7fcccf",
+      "dataset": 2,
+      "image_id": "apple_72",
+      "reviewer_image_id": "2849918da01dd32404425659",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_73.jpg",
+      "file_sha256": "4df26049ab1a71c2d6218fcd0ab0d7ea16555555811f7ce90c0e16c0ff0f34fd",
+      "pixel_sha256": "50d850178b7237afe482f33b0f5ce194ed02999e4e8266ec4bd539f40b38dffb",
+      "dataset": 2,
+      "image_id": "apple_73",
+      "reviewer_image_id": "e7b8c0e199ba141e58234980",
+      "width": 220,
+      "height": 220
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_74.jpg",
+      "file_sha256": "bbdf93e1d033fb10f4e52242e796918e65405fabb2c6ac58a0f253198410c130",
+      "pixel_sha256": "7d520ecb0acda38f9c51c12566b322f451803c99821988d7b996f4e9697ef127",
+      "dataset": 2,
+      "image_id": "apple_74",
+      "reviewer_image_id": "73c821189dfe5c75a9cd0f25",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_75.jpg",
+      "file_sha256": "4e5cb69905e557ceb158c4718316d98f1d16321b9c220273ec5cdf0862a94fbb",
+      "pixel_sha256": "d4241de551cbb329a08503867bce77c2b7f49c59b05bf98b1c567bc1a010b200",
+      "dataset": 2,
+      "image_id": "apple_75",
+      "reviewer_image_id": "40bda273192dc4c0e5a24d03",
+      "width": 290,
+      "height": 290
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_76.jpg",
+      "file_sha256": "f4736326e27ded136041b1f012f231d5304d90f71dd86debd29d7760415c7631",
+      "pixel_sha256": "cfe6d7ad52bdb159025895370b0e190ddf779a3218f857f3d671d16b05d9327c",
+      "dataset": 2,
+      "image_id": "apple_76",
+      "reviewer_image_id": "7933eb173e1743da24ecb5dd",
+      "width": 450,
+      "height": 353
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_77.jpg",
+      "file_sha256": "01f516b4ddcf10f368ee82f0d2efb21d619347128994fc700a9efc17c7200d46",
+      "pixel_sha256": "e2cc0e44645ac4d2facceb661def31756454533cfd0bff7690d212be68c71bc8",
+      "dataset": 2,
+      "image_id": "apple_77",
+      "reviewer_image_id": "baf1211474180e714bd054eb",
+      "width": 300,
+      "height": 229
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_78.jpg",
+      "file_sha256": "58cd6dd3dcf187e504922b6b4b2f8b728739cb08c0192167f1b7ce20a6a6ae72",
+      "pixel_sha256": "2f424ab9c43a07e96686b0625e7c421c47bd8c663452159ff3f0ebb3c55037de",
+      "dataset": 2,
+      "image_id": "apple_78",
+      "reviewer_image_id": "05ceccb12a49d199af7477ab",
+      "width": 350,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_79.jpg",
+      "file_sha256": "2ad511509ea8ceedf1b7ab69472e002f28eb2287ff675548b557d20e92759555",
+      "pixel_sha256": "b869c683d8271c244c43cc9d5874226821281dca4e55f0db68216f2c7d248989",
+      "dataset": 2,
+      "image_id": "apple_79",
+      "reviewer_image_id": "71ce5fe1f6a52cbe3d633a80",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_8.jpg",
+      "file_sha256": "f536951c714e41a78eb68b41babbb18f2cd792a906f33af35dbeff79f7628f93",
+      "pixel_sha256": "1ae6377c418298d7f7ec71ec485cb065ba21633878b8fc654c975741f93764ac",
+      "dataset": 2,
+      "image_id": "apple_8",
+      "reviewer_image_id": "1ee4ad2b2bbd227d6a4b04c3",
+      "width": 238,
+      "height": 168
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_80.jpg",
+      "file_sha256": "2c8e4018462272a0f66c1a54c60a218944e2534f06f4add6f00012cfaec1b7d0",
+      "pixel_sha256": "825f57d3c1d1d6459f8c582810563d05ed1c673b98c6c1b4478bb7f286b92969",
+      "dataset": 2,
+      "image_id": "apple_80",
+      "reviewer_image_id": "7c6f7c6e5ce5b6dd8f9596eb",
+      "width": 600,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_82.jpg",
+      "file_sha256": "3247d686d9bc80cd308f9dde86bb4519918a531a8e79af42753920e80cfbb183",
+      "pixel_sha256": "a2350f5e635a61f5407798688ade5e82d2c4b539d9dc48319673565f42125664",
+      "dataset": 2,
+      "image_id": "apple_82",
+      "reviewer_image_id": "af4827bbbda2ade7099ef01c",
+      "width": 416,
+      "height": 470
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_83.jpg",
+      "file_sha256": "35b4b729a1ffc7d1d59066a1ba5082c2c5e5a709182081b13e9812c5fa7a1698",
+      "pixel_sha256": "a0258e8a47f5e57c00eb67e41a6b2aebf7f2827ea0db4485e01d038e222fe740",
+      "dataset": 2,
+      "image_id": "apple_83",
+      "reviewer_image_id": "d7b989e68c193dfe07c9b7d0",
+      "width": 800,
+      "height": 745
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_84.jpg",
+      "file_sha256": "f7530ecece1506110184657bb15794ed37fb563ba98eaae639d6f1d4e7fd662b",
+      "pixel_sha256": "7ed43a6c9b365fa503236bb7da70e42886b5154a7bde8c7c4dfb468f0b224735",
+      "dataset": 2,
+      "image_id": "apple_84",
+      "reviewer_image_id": "1be40b63cb8d3584ea94eb4a",
+      "width": 850,
+      "height": 565
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_85.jpg",
+      "file_sha256": "ae83b46c9bd7ebd1a01a5a3a12f283f6881a0909cfbfbcc5de3dd9e52904cf62",
+      "pixel_sha256": "c9a375c814af789054d24f2dd39dc52b08cf66af1bcd96018831e2a340cedc90",
+      "dataset": 2,
+      "image_id": "apple_85",
+      "reviewer_image_id": "d7b534f6f177a33ec934dfb1",
+      "width": 500,
+      "height": 400
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_86.jpg",
+      "file_sha256": "5783e2157c4af6a22b4ee764eec169d94a3545e011124a1473a5aab2082688f4",
+      "pixel_sha256": "1a4ca8b09d5e2d42dd0537b814d189f401160f366583cba572ce0fb1a061fe58",
+      "dataset": 2,
+      "image_id": "apple_86",
+      "reviewer_image_id": "ccbdef1dfc6cf1d1ffd6278d",
+      "width": 425,
+      "height": 282
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_87.jpg",
+      "file_sha256": "31f9ae804b282b49ca93c3a4cda7ef02a2232fa5d300b1f82e69578f6ef82d04",
+      "pixel_sha256": "74c9853999a68709fedad21c433947b571a123eed78396ac42213a457a968733",
+      "dataset": 2,
+      "image_id": "apple_87",
+      "reviewer_image_id": "d9c7c878b5998c155d81973c",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_89.jpg",
+      "file_sha256": "dfd1a498b820eed8166330167a8090d25adc608f939a227c80b3e4b8e9ae3127",
+      "pixel_sha256": "2254dbda313dea45965acdb8bea6a64426830b12db83ccbe5435b9a3dbf863a4",
+      "dataset": 2,
+      "image_id": "apple_89",
+      "reviewer_image_id": "3e0e5e8c13bace7e6ce471f8",
+      "width": 319,
+      "height": 364
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_9.jpg",
+      "file_sha256": "e4ceff50acf5b07bccad2de60237f402411a4f5bc07754928c9228021a16d987",
+      "pixel_sha256": "f12a47cbda2991751434113f472a6545e96723b229290e141f60a7623a21a726",
+      "dataset": 2,
+      "image_id": "apple_9",
+      "reviewer_image_id": "b2d2632412ad49d96f7c8bb4",
+      "width": 700,
+      "height": 525
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_90.jpg",
+      "file_sha256": "0e08b228cb39ed4606288194c35f5e59c8b6361912bcd8abb58ac5b93313fe2a",
+      "pixel_sha256": "5fbda2e24b3a0557375e6a70a24211424981d4825203f154a8e1875e8a8d006e",
+      "dataset": 2,
+      "image_id": "apple_90",
+      "reviewer_image_id": "008179659b7cdcf9044f97ed",
+      "width": 1814,
+      "height": 2000
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_91.jpg",
+      "file_sha256": "7e45bde4e977cb1ac1dc20b48f0c9b2e26e9b3078a58aefb7b53440f7474f96a",
+      "pixel_sha256": "a2143dcc1f218447282ef20b8b3e49b058d85d90b1208860cce7b3856afe5974",
+      "dataset": 2,
+      "image_id": "apple_91",
+      "reviewer_image_id": "b8727022f0dce3a71b45f907",
+      "width": 960,
+      "height": 573
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_92.jpg",
+      "file_sha256": "38c3aa9e4eabcf1d21e4dc188b8d67f085cd1e6cb960a3244adee34523eaa5df",
+      "pixel_sha256": "535e0535f137263b862decc4f635715e91fb2292dd525c4b5430d15cf22dee00",
+      "dataset": 2,
+      "image_id": "apple_92",
+      "reviewer_image_id": "869948d303b53b56d6d8cf96",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_93.jpg",
+      "file_sha256": "a0715accb5b4ac2187bb2d64f1ceda39f51992e2fc69d785586e74e181c9a3ac",
+      "pixel_sha256": "935caeb40a6db9a40c4f1fb59f957f0a8972a93ef57a3fcf9550c8a2e27e4b79",
+      "dataset": 2,
+      "image_id": "apple_93",
+      "reviewer_image_id": "a8ccf5d4a4c0a36a3c1df382",
+      "width": 528,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_94.jpg",
+      "file_sha256": "c711fe08cc4f0f1c1874497b4e299d4ec648c38de3e669f3192c32d5ce88fea6",
+      "pixel_sha256": "ac9d09bfd195783a5ff01a28ca623df9cd1100e0a284f76db88685a82a1862b2",
+      "dataset": 2,
+      "image_id": "apple_94",
+      "reviewer_image_id": "0e44ffab967f7bf5314972ea",
+      "width": 673,
+      "height": 448
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/apple_95.jpg",
+      "file_sha256": "7b6d228d55f7dc1c78ec4c3b26e62268f0262bebbbb9ce7f23ac970adff54c32",
+      "pixel_sha256": "149f6c90b1dd29ccf038e0f6fca06fddce9ef66c6a7547b74d7ab4997ad95a7d",
+      "dataset": 2,
+      "image_id": "apple_95",
+      "reviewer_image_id": "8dae8de0d6695bd8d09de451",
+      "width": 1920,
+      "height": 1200
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_1.jpg",
+      "file_sha256": "dc5fae83a2e55b6f1a62937938b3e9a152727b45dd6ac810d3d4c66e2bb968d3",
+      "pixel_sha256": "64f939dd34c55c0b2b14607cb092e72e5c791aeea1ac3c76d42de580d3a75dd5",
+      "dataset": 2,
+      "image_id": "banana_1",
+      "reviewer_image_id": "35e769c3beb2f1444a65ba83",
+      "width": 722,
+      "height": 406
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_10.jpg",
+      "file_sha256": "814e8a78bcba4fa408dc8a5c683e4f0394e95ada44b7813306ed70bef11c586f",
+      "pixel_sha256": "5f1b1f67de0589d7f0439f43bd80cf49e22507e13d0b63c87e63b362a3838692",
+      "dataset": 2,
+      "image_id": "banana_10",
+      "reviewer_image_id": "22f309c9ecdf443ac0ba5650",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_11.jpg",
+      "file_sha256": "05d57c55070e12fef707a0a8c6250e7fb69f59fb560bd74d76889734ff2ebc6d",
+      "pixel_sha256": "7893e0c78a3a03d787f681b535b89fe5bca1b13367fa4fe6ee0fc990b2c55302",
+      "dataset": 2,
+      "image_id": "banana_11",
+      "reviewer_image_id": "2da36c3ab3dee15fa4988fe1",
+      "width": 300,
+      "height": 300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_12.jpg",
+      "file_sha256": "a700e0b813d399713658a6ef64072f38b0c1d77d52829b21daf1e87135a7a594",
+      "pixel_sha256": "497fc0aab052cd9478c1b3a4e7a7f6d3a978efd5d3347e9bd34812ea52360d05",
+      "dataset": 2,
+      "image_id": "banana_12",
+      "reviewer_image_id": "9a52b741a15f72dbd027bc02",
+      "width": 640,
+      "height": 620
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_13.jpg",
+      "file_sha256": "c2cfdf8b096f10b99ef1cd0590114be8dc73dbe21179537801b0d2e2cf5c0778",
+      "pixel_sha256": "c01b7e50b672aaab756a58ac38abf50ae847262a6e47e865f9e8b82f4037a036",
+      "dataset": 2,
+      "image_id": "banana_13",
+      "reviewer_image_id": "b0b0217f202f325ab2a83266",
+      "width": 2850,
+      "height": 2850
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_14.jpg",
+      "file_sha256": "a8753a33cb7a0f73c32d51aabbf7533105c7d8bcaba4791fd081c7dde62c1f8d",
+      "pixel_sha256": "6579bead8f07f2ca5954ad6ba93a1e5ed2cf1ef1f12682a2dacddf257ce4b828",
+      "dataset": 2,
+      "image_id": "banana_14",
+      "reviewer_image_id": "c49cae546e02c263dfb8f949",
+      "width": 514,
+      "height": 386
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_16.jpg",
+      "file_sha256": "20c8db91ff14f8dbc40f6088711571824b978e19a2043e909154a71b580e248b",
+      "pixel_sha256": "3f595eb58c62f69e9fd3730f32abb3f21a70744e1e0ca4a9a429026d103b178a",
+      "dataset": 2,
+      "image_id": "banana_16",
+      "reviewer_image_id": "6a0edafcb07743eb5cecff2f",
+      "width": 1000,
+      "height": 595
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_2.jpg",
+      "file_sha256": "746c269f3e6296d547d7d7231cc8b013ca1b2168d8c88a18d302f1ae38fd9bf9",
+      "pixel_sha256": "1fd5e2848704026aa8b3776a08e054f0f447560ea8e07be943122e2165406078",
+      "dataset": 2,
+      "image_id": "banana_2",
+      "reviewer_image_id": "2bf14e40d76f358598ff7065",
+      "width": 1000,
+      "height": 840
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_20.jpg",
+      "file_sha256": "ce94d01baeacde5a4a96377bd348f6ee113007d0763d6294bec627f51dd022c9",
+      "pixel_sha256": "111ab6d620b1f3d420d8ebc20aa26f4e67688218b337247a9c0e10800135c725",
+      "dataset": 2,
+      "image_id": "banana_20",
+      "reviewer_image_id": "cf648ff5b5c590b6099b1f05",
+      "width": 625,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_21.jpg",
+      "file_sha256": "51ce82688a306390d3d47bb6f7cb4fb281126a5d3762ef3400124a018bd09ca2",
+      "pixel_sha256": "0f229e8323506d1a964b635c7de7e16ea29b4a508012aa892fdb7b00ed6e8a19",
+      "dataset": 2,
+      "image_id": "banana_21",
+      "reviewer_image_id": "7ca0dcc325737d6eda960157",
+      "width": 780,
+      "height": 439
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_22.jpg",
+      "file_sha256": "5d5f1ec980a49500e930727f6f0954be0d833fabae9665a7487657cd07bc10d3",
+      "pixel_sha256": "52fb7aec2a23ba2dbf9ea538573ac8363bddf704b9a1ad8c28ef686ec39c5ff6",
+      "dataset": 2,
+      "image_id": "banana_22",
+      "reviewer_image_id": "a03e1dc0b311cc5ff4fdf0c9",
+      "width": 640,
+      "height": 417
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_23.jpg",
+      "file_sha256": "cc14868829e1683fa31a7fca590c0058a4452952cb5c2a49605d04964d72a152",
+      "pixel_sha256": "5364427bd9c6731945f3acb5fe64abe039c9f2ce0db1c8f2f033f9fd6f362f05",
+      "dataset": 2,
+      "image_id": "banana_23",
+      "reviewer_image_id": "7a38c3b0e95a540a8ddc0349",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_24.jpg",
+      "file_sha256": "2a29ce0a1fba8d48175bbd770a89c32a26086114e9672e4d801fa9b69e131519",
+      "pixel_sha256": "7356967a8e47638660b73a6fe5d44c51a60ed0e6cad901c39b10bee882fd891e",
+      "dataset": 2,
+      "image_id": "banana_24",
+      "reviewer_image_id": "70227930555ead3d784ae9d1",
+      "width": 640,
+      "height": 327
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_25.jpg",
+      "file_sha256": "d0d62ab243d10215b615843feea0d8a8f70bae31e29ab450f9f307fae66fbf0f",
+      "pixel_sha256": "b1833211c2a77c87a4415dcd1e821def1bdde48b95a608ab946fa40f5fea2b39",
+      "dataset": 2,
+      "image_id": "banana_25",
+      "reviewer_image_id": "39354a2a55f660cead9ab800",
+      "width": 331,
+      "height": 505
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_26.jpg",
+      "file_sha256": "8059a16042c286aee3aa906e3a6894c7221815ac86624074a1f1865122884138",
+      "pixel_sha256": "c1bf585201a9324d2012518b6b8e749e7b75995338ff698be7b9cd835ee876fd",
+      "dataset": 2,
+      "image_id": "banana_26",
+      "reviewer_image_id": "dcd2feb0c804e0ba1e0a39e2",
+      "width": 780,
+      "height": 408
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_27.jpg",
+      "file_sha256": "370b3e907feaa66ba925870f5210cc1389ab01566e2198bd0cbfb3d62753f211",
+      "pixel_sha256": "3e3df5f168a98350544eb5c007202d7d8b808323c9e106f371bf02238cd818f1",
+      "dataset": 2,
+      "image_id": "banana_27",
+      "reviewer_image_id": "f712a67a1d62423253101599",
+      "width": 1600,
+      "height": 1205
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_28.jpg",
+      "file_sha256": "58c15c84b7493819458fb5556302ee17d747f230798ff16176ab4534580a470b",
+      "pixel_sha256": "7d680761799e59da3d77c0926e7a60955bfe2712371ae0be16e8aae1238888ca",
+      "dataset": 2,
+      "image_id": "banana_28",
+      "reviewer_image_id": "673eb7c5718e5f26b4fc763d",
+      "width": 1008,
+      "height": 1008
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_29.jpg",
+      "file_sha256": "2865ff8bfcbd2179490e22c7ba499ebc7f3b6bb0590dba1aaae20a7161cb16e4",
+      "pixel_sha256": "120125e27f25a22cda175a5d2742ea879690ccc4952333f5a8851bdaee6694a9",
+      "dataset": 2,
+      "image_id": "banana_29",
+      "reviewer_image_id": "3501467d6ba098618e8bd7f8",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_3.jpg",
+      "file_sha256": "54de3a82603b8e5e8fc87472df4d1920c23092e65fff95219d92c61d7c3082ef",
+      "pixel_sha256": "445c48006bd5f0190c2e1f06e960a3634c669ad40d04b84c7d548a4f10be2d9f",
+      "dataset": 2,
+      "image_id": "banana_3",
+      "reviewer_image_id": "46046ef8ff0d09279cfb28d6",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_30.jpg",
+      "file_sha256": "a33edc84d83ac6f663243d86b4f417b959d375cd022d2344996835faa7ea4b30",
+      "pixel_sha256": "43e8ee13e35c673e0079161c1b9f7a777944143a42c95aa3e42384603e5757bc",
+      "dataset": 2,
+      "image_id": "banana_30",
+      "reviewer_image_id": "e67263ef919f1c4170e71810",
+      "width": 444,
+      "height": 354
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_31.jpg",
+      "file_sha256": "27042c84890f0c890be57dfafcde2b05749f7f44f5c864152b2427163e56413e",
+      "pixel_sha256": "dfa7e19e2e68b26666b3d177e1b2532ce6b920ca1dcdc81b20aba83443f3cf81",
+      "dataset": 2,
+      "image_id": "banana_31",
+      "reviewer_image_id": "4c240f581440bdc6f89d901c",
+      "width": 694,
+      "height": 383
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_32.jpg",
+      "file_sha256": "5d295ea1f42ff576e0d116184a92c7398a8a7b3ba457863e6010b97838a9c998",
+      "pixel_sha256": "263a31bcd90908514c41ef38c96491a711f0110e273c78562e800ed64ef50ef2",
+      "dataset": 2,
+      "image_id": "banana_32",
+      "reviewer_image_id": "cfc14eabfbb122662dfdeb6f",
+      "width": 196,
+      "height": 160
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_34.jpg",
+      "file_sha256": "a73d171cd4b9877a8e37d292e15d393976519c5c2baf0c1b8b8c5800cd5d796a",
+      "pixel_sha256": "fff524954550a797596350c103a1e67747431292ef119f258cb13ece04cd780a",
+      "dataset": 2,
+      "image_id": "banana_34",
+      "reviewer_image_id": "6284d740b58ab733b8c9f5f7",
+      "width": 300,
+      "height": 318
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_35.jpg",
+      "file_sha256": "59cf50f3b5a7ebb03e55745f7287dc88e9355af8eac0024c17474812ec95176d",
+      "pixel_sha256": "20a92c77167c8d59187cae99445a125ce83f0e28acfa2f6d8c461cb93d9e3d06",
+      "dataset": 2,
+      "image_id": "banana_35",
+      "reviewer_image_id": "b1e7ce0651d140a72b2cd817",
+      "width": 312,
+      "height": 210
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_36.jpg",
+      "file_sha256": "19df52362246065d4cfa3bab77e8e6096891963636b10222e495343eeb2d0558",
+      "pixel_sha256": "c565f6e43428a02e19b9e92d0d0ea3a50f0deb7e8f75e6666de3fe2bb7eafe03",
+      "dataset": 2,
+      "image_id": "banana_36",
+      "reviewer_image_id": "dbee8e049bb3dffb26dd3e93",
+      "width": 620,
+      "height": 387
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_37.jpg",
+      "file_sha256": "6724c2a8fa74145389cae09b9de7bcc6cc6e872f7ab8df00ef87f193334e82a9",
+      "pixel_sha256": "2b179c999676ca505684e833bd53e394621d7ef14e2b70703efb80dedbc3dd05",
+      "dataset": 2,
+      "image_id": "banana_37",
+      "reviewer_image_id": "daaf740c1e6eb0713fe8f66e",
+      "width": 1024,
+      "height": 576
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_38.jpg",
+      "file_sha256": "5e2881a1d0f54d192441cf9f4dfea98888f60b64a585d899130e7b3b0e62ee75",
+      "pixel_sha256": "4d2faa38535903ae294af97c9bdcb6aaf9e4718eeedc33b7861786f162c39b5c",
+      "dataset": 2,
+      "image_id": "banana_38",
+      "reviewer_image_id": "8927cc11715ffb237207e378",
+      "width": 600,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_39.jpg",
+      "file_sha256": "6ff4f93ff09d84d82236cc3f87f2150ff719a5f2c4f1315b381a05b93a966ca0",
+      "pixel_sha256": "4cdd06b6e0ac1c980fb72cf647153af430c84707f58b13b2b7245b75014b2f87",
+      "dataset": 2,
+      "image_id": "banana_39",
+      "reviewer_image_id": "699b2267ef9525345c99779f",
+      "width": 460,
+      "height": 460
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_4.jpg",
+      "file_sha256": "6a7d9c75a92abe043238a43af6c0bddd2592a97d2bf779f55dbdae68da77e9db",
+      "pixel_sha256": "19b3d7b6860b4c2b8b864cbe1d73c38f41119b1c81ce986dd814c1476cefdaea",
+      "dataset": 2,
+      "image_id": "banana_4",
+      "reviewer_image_id": "b4ef87d5b1126d2fa83ee03c",
+      "width": 1100,
+      "height": 756
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_40.jpg",
+      "file_sha256": "39b5b9cdce7f42bed71f277c888c82eb7f01e18d50415571fed3c7c775d2975d",
+      "pixel_sha256": "5e91eebe8f7493e584d246923e3c7621c5035125770ec3a6bf647e260a467f68",
+      "dataset": 2,
+      "image_id": "banana_40",
+      "reviewer_image_id": "9638b0d99d09857e17f29a3d",
+      "width": 634,
+      "height": 420
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_42.jpg",
+      "file_sha256": "7958bd73f7cb90db26dccf65c280208aeebfbfce0c30c652ffaef732edc9932c",
+      "pixel_sha256": "264031327fdcb54e9e50a59dee10c4af1c58a84dc70ee0ea47bf4646d078958d",
+      "dataset": 2,
+      "image_id": "banana_42",
+      "reviewer_image_id": "9c6045e9a427a4caeabb4faa",
+      "width": 1200,
+      "height": 630
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_43.jpg",
+      "file_sha256": "b03211f8b64a5af9bdc5f0438d652ef6b36e6c62ee85d233e69978da6706d17c",
+      "pixel_sha256": "c017cdb19d1a3b18ba618946ae640b54f8083005267f4613ad7dd5867d97f799",
+      "dataset": 2,
+      "image_id": "banana_43",
+      "reviewer_image_id": "4c1bfab686ac931422f83e98",
+      "width": 437,
+      "height": 290
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_44.jpg",
+      "file_sha256": "79e91eb334783b31acb2f480374054202a24ef5b15bd192f5f089d9fefa6bc89",
+      "pixel_sha256": "26879431ede22aa99d0c1e0e0881ce6166265625c4a1dfe395ee27772b55cdef",
+      "dataset": 2,
+      "image_id": "banana_44",
+      "reviewer_image_id": "840abb5760bb18081c839092",
+      "width": 680,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_45.jpg",
+      "file_sha256": "fce9906e2418161692bc281d019769979ba65800fe70f47a7fd6a481d64ac6bf",
+      "pixel_sha256": "12556759199fc24d9f4ae236e0f28b6f1073061663b3dfe0ee152ce6137656d3",
+      "dataset": 2,
+      "image_id": "banana_45",
+      "reviewer_image_id": "d366e574bdb5d530c562f272",
+      "width": 724,
+      "height": 780
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_46.jpg",
+      "file_sha256": "33128a7d5637fb8d12f300d8d81114a643840f1cd913e91096be411988ac98f0",
+      "pixel_sha256": "40bf0fd13e21634e1c21e70572c3a7f1e49e9fa4a1cdbc66e863c9e7037774a4",
+      "dataset": 2,
+      "image_id": "banana_46",
+      "reviewer_image_id": "a1bc1535ffce95e02022e1b9",
+      "width": 438,
+      "height": 219
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_47.jpg",
+      "file_sha256": "793fd54b83f9727eef327ab02538267fc14b6c2395badde6804173844e663645",
+      "pixel_sha256": "3938feca28d3f3e1061e9f3f1ba1973b218b9def4fe025eb80be29029c95f924",
+      "dataset": 2,
+      "image_id": "banana_47",
+      "reviewer_image_id": "8510b5c9a2429c3ee51a7aa8",
+      "width": 350,
+      "height": 263
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_48.jpg",
+      "file_sha256": "ff6ce5f4f04a12cbb768f5c97dd017f3c029a3071be8c7fc305b10678d9365d9",
+      "pixel_sha256": "a2a3348d636b575c87cbed797f1c321ce2b6ba69f3fc3dc63aab659a79e7f142",
+      "dataset": 2,
+      "image_id": "banana_48",
+      "reviewer_image_id": "60a38ed52591c21ed7dfb099",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_49.jpg",
+      "file_sha256": "cc7c59c8936411c18b1a993e778ea98512c6a928b231d1a8b7fe89a1be89ccf0",
+      "pixel_sha256": "61683e2ecf062cf78a8408100aae8c2cd158908a3f26d2647c85c22daaf94089",
+      "dataset": 2,
+      "image_id": "banana_49",
+      "reviewer_image_id": "da615f40c7142c32fda37fb5",
+      "width": 660,
+      "height": 330
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_5.jpg",
+      "file_sha256": "da6d8423120f154693781c967fca4d9633cf948bfac39a163fbc7730a1ca6365",
+      "pixel_sha256": "1c6e7362db08c742fcf193652346c881d5630b2bb92bed7afca5f3f872eb5634",
+      "dataset": 2,
+      "image_id": "banana_5",
+      "reviewer_image_id": "74d9cbbfd5843cb7aba7d47d",
+      "width": 1200,
+      "height": 1800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_50.jpg",
+      "file_sha256": "ccf7a4b8d8dd48da6bb0c4592f224886b96a14048e2fc8dc6b014d88bd2f8100",
+      "pixel_sha256": "6fa7ea221db4cfc86c545228ea1ddc0a56e2dcd3cf21852c94a5cea1fb8b56f5",
+      "dataset": 2,
+      "image_id": "banana_50",
+      "reviewer_image_id": "8022eb5cc35ac3566b70db5b",
+      "width": 620,
+      "height": 413
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_51.jpg",
+      "file_sha256": "81a1dfe43d3feaadde2f1ba961d4ae4655320a2915cc4f0b17a548face8d9a6a",
+      "pixel_sha256": "8dde3ecc3c5df0c6d82d281ccdfdd8ebdd5b3bbc7d436fe304f51e74f3e027f1",
+      "dataset": 2,
+      "image_id": "banana_51",
+      "reviewer_image_id": "ae075ebc8de4129a54d7ea1f",
+      "width": 800,
+      "height": 416
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_52.jpg",
+      "file_sha256": "01769692b4ffa624e3a7dd2acf5297d8bbe686a0811e433ef6542099ce7a5971",
+      "pixel_sha256": "cfaf96b35f3d6bca5e116639a59a821e65e14b649fecbada01ade384e72ebefb",
+      "dataset": 2,
+      "image_id": "banana_52",
+      "reviewer_image_id": "cec41358fca4f172663ad11d",
+      "width": 501,
+      "height": 180
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_53.jpg",
+      "file_sha256": "03b8bbd793dffb2057718358de5e0638321859af7f0bd9c51cd9c1317a81a311",
+      "pixel_sha256": "5b413e3e9f70ef85c54d01ce385a6c9175a7b8706be4d01ee3d92c05d6dd9b7d",
+      "dataset": 2,
+      "image_id": "banana_53",
+      "reviewer_image_id": "5c49189a9b46864cd7545a66",
+      "width": 409,
+      "height": 440
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_54.jpg",
+      "file_sha256": "aec7110940c89e23b7746b50567a8b7a7d68dc2fd58764010c2e62783fe9df02",
+      "pixel_sha256": "38a9bac64cd1983872546c5cdf82a12f9144c931d37545bc01478a1026f46887",
+      "dataset": 2,
+      "image_id": "banana_54",
+      "reviewer_image_id": "6efb8299a9b6da8fd0ee91e7",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_55.jpg",
+      "file_sha256": "f673ad52e3104784bcd224442f797be33d0fb685951a475467c6fd49c6a82dcb",
+      "pixel_sha256": "7b6394973362ba0c8486f10f0bd7b5d9fc645788959b9d21ca0588e29479cf33",
+      "dataset": 2,
+      "image_id": "banana_55",
+      "reviewer_image_id": "4a298957aab336d943b8125f",
+      "width": 1360,
+      "height": 2104
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_56.jpg",
+      "file_sha256": "9c50705359391aa02ae4936b569cc7ba7432ae30f0c3b3d59151398ce04f44c2",
+      "pixel_sha256": "e6426a394d2c23ac470dfebb91ab5e86684e6347b25a95c72197ba64def9796d",
+      "dataset": 2,
+      "image_id": "banana_56",
+      "reviewer_image_id": "41f54bbd6f2a52d4e968c5b6",
+      "width": 1910,
+      "height": 1000
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_58.jpg",
+      "file_sha256": "866c9533a5a5f83f00da2980ee19185e3fa60e37d251f3ed8a5b39be06f330f2",
+      "pixel_sha256": "b6c2ff955585d69a2e053d813288202eba512c37ba485eb85ef8e5c94abb06a3",
+      "dataset": 2,
+      "image_id": "banana_58",
+      "reviewer_image_id": "cd45c8a4dd8b50b4dbdbd100",
+      "width": 700,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_59.jpg",
+      "file_sha256": "ff705d607edaec8e746b7999b47f6a9fa188fc183c8c637793b4db70e737da66",
+      "pixel_sha256": "15d9a8c4e9c308b0219384fd540e123ef0358c09c4673bad20238e40744903e0",
+      "dataset": 2,
+      "image_id": "banana_59",
+      "reviewer_image_id": "0dc5fbd65d937d83935fd8ac",
+      "width": 728,
+      "height": 485
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_6.jpg",
+      "file_sha256": "792b2f11c1b5f15fc3b5b5283a3e10c431bfecb510c5265876aef0856183fd36",
+      "pixel_sha256": "15afa5963051ac25a1c73a1fa5803d0892d50b3e690d7c2b09f7b750f70d0c2f",
+      "dataset": 2,
+      "image_id": "banana_6",
+      "reviewer_image_id": "091390147710415b1a068141",
+      "width": 2091,
+      "height": 1394
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_60.jpg",
+      "file_sha256": "107a7590000bcf96190566fce43cd4a7e82211210c5e1b48a2b5196ae0b03193",
+      "pixel_sha256": "4b6a26b1968614f35cf27753e602dd82771dc8b69b4a60746b09fc8aa62a1349",
+      "dataset": 2,
+      "image_id": "banana_60",
+      "reviewer_image_id": "75c43fe6ae7798ec5358de15",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_61.jpg",
+      "file_sha256": "d2736dbee5c3b4b7a701eb3c9d1918dfba4c3dea1c5a7e8f2ca8e4894a5bd5da",
+      "pixel_sha256": "54711a620ab1556fc61a348a5a732e25d46bf98444487542bde4887dfe5d7a28",
+      "dataset": 2,
+      "image_id": "banana_61",
+      "reviewer_image_id": "bccc26e1187c1f13686097fa",
+      "width": 640,
+      "height": 364
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_62.jpg",
+      "file_sha256": "c284c38a358709b47e0892fe26275fdcbf9e1058836beaf3457b80e9042efdbd",
+      "pixel_sha256": "c5d659ee660d7c73d71ccc84e84a3e0d3c999f53ce394c452b7a5ff0f64093a4",
+      "dataset": 2,
+      "image_id": "banana_62",
+      "reviewer_image_id": "51065900b8bb28f92250667e",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_63.jpg",
+      "file_sha256": "cf4234a0d472e689e3e8b8b29e2ae23ba577fc8da0245f19433714695909ae9c",
+      "pixel_sha256": "24e81ffd8cc9f5d287b3e6e9131a91661c1211c6f094c2961688975a7a0892f9",
+      "dataset": 2,
+      "image_id": "banana_63",
+      "reviewer_image_id": "3a93d6cfccbeb4141e1419cd",
+      "width": 1300,
+      "height": 1118
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_64.jpg",
+      "file_sha256": "e713c3fb60dd8946ddf47163e1cc1b8e7e72e64a83399456d3e74d0ce893a4da",
+      "pixel_sha256": "3dfe007a86fedb3418d8ef36410cba99dab49ae5d66bec0499dc47d646d01a1a",
+      "dataset": 2,
+      "image_id": "banana_64",
+      "reviewer_image_id": "f320d0a6c653ea9b240b3f1a",
+      "width": 673,
+      "height": 421
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_66.jpg",
+      "file_sha256": "16553678757067ac13fd844616e68018aee736d8af5489137a9f12592a3be8de",
+      "pixel_sha256": "0de711d1433b1f02a48396cf71500bbc1d43d8134e4e44cab2efaa811849dea0",
+      "dataset": 2,
+      "image_id": "banana_66",
+      "reviewer_image_id": "85982065c59d0dd76c84cb36",
+      "width": 425,
+      "height": 282
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_67.jpg",
+      "file_sha256": "438b73e8cee60a119d9ca1aa672669d00f99d6cbda2d9402b78aa89005240f83",
+      "pixel_sha256": "3a2fd51d4291250305c9159a8a2e82e2fde7372e106ffcb7475e1bcdc75d6903",
+      "dataset": 2,
+      "image_id": "banana_67",
+      "reviewer_image_id": "e57b08cb060888ad417847b5",
+      "width": 355,
+      "height": 355
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_68.jpg",
+      "file_sha256": "12e7b0d0990bb330602ffb0c0d683e7d1710546704b567d436a9054b1a84ec17",
+      "pixel_sha256": "298815b0d0cbcf3ce89d9ecd7c5e47c4c9e7eef4d83e1390a7f825bc039d2e38",
+      "dataset": 2,
+      "image_id": "banana_68",
+      "reviewer_image_id": "f7a365b325fc1397f435f14f",
+      "width": 1199,
+      "height": 674
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_69.jpg",
+      "file_sha256": "e3d46e959aab0da01dec833f9a581cac1ee8c663869527afece9ce0e0c195c8c",
+      "pixel_sha256": "2f8ba10b2a607fbfc317f5794616c37497070f61ea1e883a16de23b7c0118ba0",
+      "dataset": 2,
+      "image_id": "banana_69",
+      "reviewer_image_id": "a846fa12797d3b7af5777a73",
+      "width": 700,
+      "height": 320
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_7.jpg",
+      "file_sha256": "698bb445ec395f3f7e197414602a2c93b2a3e1a59e1768eb975769d2e74a89e8",
+      "pixel_sha256": "c7ca7d508eb5e747be78768604c466af38755968ec38505e5eec1755ba3308ee",
+      "dataset": 2,
+      "image_id": "banana_7",
+      "reviewer_image_id": "d8d505fbb616f69b75eab28e",
+      "width": 615,
+      "height": 865
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_71.jpg",
+      "file_sha256": "14342909da73219e21c12de018dedfaa4bd594c72d5301bced69094648ca1737",
+      "pixel_sha256": "31a6b1db162c439997aac057b4654adf4fe60a070e895c38fe2da0f7ab33abe6",
+      "dataset": 2,
+      "image_id": "banana_71",
+      "reviewer_image_id": "1daeb0e65849de3bfd3c8fc2",
+      "width": 478,
+      "height": 224
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_72.jpg",
+      "file_sha256": "9989055f35a8ceef8c0cfb58a605f756ac701a6a15d80bf5d2fa72f5f7fcd79b",
+      "pixel_sha256": "6567746b1067ace7ebb5a0c86cfba874985bdbb7c9f0f44850feb23250113f63",
+      "dataset": 2,
+      "image_id": "banana_72",
+      "reviewer_image_id": "6ed7f3d17e83ce53e0ebddb3",
+      "width": 2000,
+      "height": 1332
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_73.jpg",
+      "file_sha256": "cecd84796d5e96b9edfffb7fc57882fced06abdcb732a6c211f946d6f2a8b1b3",
+      "pixel_sha256": "301933586b6f94bda101e6446460304239581d2f453ebd771c2fda96a3216b5d",
+      "dataset": 2,
+      "image_id": "banana_73",
+      "reviewer_image_id": "536e071affcb4a2d78cff278",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_74.jpg",
+      "file_sha256": "f7a9bd37400c2f98e9f3c641daf786e6f372f4db1b13669de6a5df5b01da950e",
+      "pixel_sha256": "50e76e796702db8eb4a79108aa0b68fa9a5029e6a39b146ea977f2d077cd0683",
+      "dataset": 2,
+      "image_id": "banana_74",
+      "reviewer_image_id": "5fd00966ad9980469c886291",
+      "width": 720,
+      "height": 480
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_75.jpg",
+      "file_sha256": "1a20a2e8ba55cdbffcf8c3211f12e450351ed9c535a8585f0be6e03aaebac018",
+      "pixel_sha256": "4234de60175c6375117d4c2371518e66ea6d4356322a02d37d35bfcac51d212b",
+      "dataset": 2,
+      "image_id": "banana_75",
+      "reviewer_image_id": "a4f179cd148befd38948007e",
+      "width": 581,
+      "height": 374
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_76.jpg",
+      "file_sha256": "8719bd237eebe63c7d0b37929c0d53622b8d3c3b389c861832509e993ef046db",
+      "pixel_sha256": "4eccdfe2568cbc2ada7ca83b46e7c3328298102e4884b5d1c4398820699fb179",
+      "dataset": 2,
+      "image_id": "banana_76",
+      "reviewer_image_id": "a7ea6b74e3d5da536264137d",
+      "width": 300,
+      "height": 180
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_77.jpg",
+      "file_sha256": "43abc6d9f7154a55434cdb74efa71eb5bd00297488d59f777d72a7427bfb0bda",
+      "pixel_sha256": "7cb0fd022e344c57f15dc4aeaf00a0fd14893150e95a9f9a1d74dc17fd30c7e7",
+      "dataset": 2,
+      "image_id": "banana_77",
+      "reviewer_image_id": "850ae98be1173c79b434149e",
+      "width": 300,
+      "height": 360
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_78.jpg",
+      "file_sha256": "603a5a1002f5e4f9ee47d5ba80fbc5aa7d0ae99d837020373edfb534d0d19a2a",
+      "pixel_sha256": "73eebed095427cab7367ef08023eb7d2ca6ab8906ba16b40f4ee72b28906c279",
+      "dataset": 2,
+      "image_id": "banana_78",
+      "reviewer_image_id": "5276de9c773b36bcdf108137",
+      "width": 361,
+      "height": 360
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_79.jpg",
+      "file_sha256": "649e4d2ebd5e625aeed127909d5adf8e702b2c972351863d1ec424fddc1f750e",
+      "pixel_sha256": "692f1acb844fcb74fe7564fb07d87b70a07c89ba507e111dfac5b30fb5cdca92",
+      "dataset": 2,
+      "image_id": "banana_79",
+      "reviewer_image_id": "7684d1db394caf48d4b18780",
+      "width": 1300,
+      "height": 797
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_8.jpg",
+      "file_sha256": "a624a71d172d577b2efebef6ba56d4a1d161b63b46da176ec6655e0537f74c38",
+      "pixel_sha256": "c770697e2fa6c247bb5760fc9e3affe2d36eb04981e4c7367c7b972c38ecf6e8",
+      "dataset": 2,
+      "image_id": "banana_8",
+      "reviewer_image_id": "6c5c5884d51e2be6955b447c",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_80.jpg",
+      "file_sha256": "bb863af79fafeeaea773438dc42a5b4f09d7a279c8d451e3cc37e63d103c1c56",
+      "pixel_sha256": "12844a3859b12a886aace29bcaaf42caed5ff71315dcf1e5a648a2fe9f4c2c4c",
+      "dataset": 2,
+      "image_id": "banana_80",
+      "reviewer_image_id": "cb48d7c44c195429b2a07ebb",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_82.jpg",
+      "file_sha256": "a064449472f04e4d30e3ec77193c8e4fb4825354999643cc37ed395dd75411ab",
+      "pixel_sha256": "34678c22e121f2ba54d33a255f92cf68f18a1b864a367061696ed8ba4a36cdc0",
+      "dataset": 2,
+      "image_id": "banana_82",
+      "reviewer_image_id": "c4c73f2daba942663f1163ae",
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_83.jpg",
+      "file_sha256": "d24aaf69d6f960cb7662a77a66c3a77a068619578715b8731cad4bb7dcf8dae4",
+      "pixel_sha256": "2130d21ede994a0e14f5280d25e38df47f294437063751f2bcdf9505ae4445bd",
+      "dataset": 2,
+      "image_id": "banana_83",
+      "reviewer_image_id": "1817fb69f3a756465663737c",
+      "width": 630,
+      "height": 355
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_84.jpg",
+      "file_sha256": "c760070133f2dd0a723dd4a017ee969af4e8afacf718caedf21128d357d67288",
+      "pixel_sha256": "774d87b2ac7b335939b1fe2dd02e7b7e101e68423aa18ae794961577bea791c9",
+      "dataset": 2,
+      "image_id": "banana_84",
+      "reviewer_image_id": "72a2cba5e7975f03ec486154",
+      "width": 650,
+      "height": 366
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_85.jpg",
+      "file_sha256": "da62a1e8cf02e4de4e7e0caa456bf056b004ec0711407cd4373e88996680fcfc",
+      "pixel_sha256": "961a1f5ef4607b2299e0621541280a6538052f8604605152b0ac940e6d0a5c2d",
+      "dataset": 2,
+      "image_id": "banana_85",
+      "reviewer_image_id": "dbf40b367e30bea615a3588b",
+      "width": 2679,
+      "height": 1506
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_86.jpg",
+      "file_sha256": "c8243b70068058c2efac5b79894774fdf4d0fa88522cefeef9bbc421307c2615",
+      "pixel_sha256": "5910ad20718ac11c135155ba5fdee538291e27caad9026ebe4906c70f2ebd0d3",
+      "dataset": 2,
+      "image_id": "banana_86",
+      "reviewer_image_id": "b43f511ff22a8cfcabfdcafb",
+      "width": 1320,
+      "height": 1980
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_87.jpg",
+      "file_sha256": "094e1ecdd0c243f4c6bc4f3d1e195fc5714efd08a342d36c6cbfd957f28ba421",
+      "pixel_sha256": "764abafd0cb798c8fe63d80ed11fc7b43ca8d6dbad4bd42219a32bb9f14085b1",
+      "dataset": 2,
+      "image_id": "banana_87",
+      "reviewer_image_id": "3dac17482df9cf380211007a",
+      "width": 824,
+      "height": 325
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_88.jpg",
+      "file_sha256": "8b3abebbfcab9098e2145aee5e21e0edfff7e994e6546c74f79c3fed7e6f8e33",
+      "pixel_sha256": "82c860f4a13fc9ba6f01d77566316830e5b25298e3bbcadfde07960933410d39",
+      "dataset": 2,
+      "image_id": "banana_88",
+      "reviewer_image_id": "2d0821b94935c73bc0ba5c87",
+      "width": 732,
+      "height": 549
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_89.jpg",
+      "file_sha256": "497c5634b273b4fb8b6b1771680407e35293a90a56b36cc55feb6b05241bf4bd",
+      "pixel_sha256": "2fa6e7b40c951d7cd14ffe559c6402892d459f3cdd5e55607985b6302471390d",
+      "dataset": 2,
+      "image_id": "banana_89",
+      "reviewer_image_id": "02c329a6d28eb08871d321ff",
+      "width": 1000,
+      "height": 1000
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_9.jpg",
+      "file_sha256": "a1e044254847326dce888170d9b0e013bf08db42181ce41ba6fc5f06fb13f9e0",
+      "pixel_sha256": "85b48958282da1ef459cc23d1b24511ada68610da75d17265699e024bad7a4ce",
+      "dataset": 2,
+      "image_id": "banana_9",
+      "reviewer_image_id": "bffd628b21e846424bb8f13b",
+      "width": 2048,
+      "height": 2728
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_90.jpg",
+      "file_sha256": "c41045a96fe4517d9b6b88e491bb493732158361022ac6e3fda6c96f00192ce2",
+      "pixel_sha256": "6cdc250f3dedb40c061bc79412053ab296a401435233311068ad66426f4bf3df",
+      "dataset": 2,
+      "image_id": "banana_90",
+      "reviewer_image_id": "c91a810d8ed2983fdebda49e",
+      "width": 851,
+      "height": 478
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_92.jpg",
+      "file_sha256": "e01df38d95f9a41ad68e83487f2809b0aea89349ebbb3a89f58bd4a409d29ef2",
+      "pixel_sha256": "ecae95353c5e0b497f5a47921e7fee9cd6249665c6f35d67571906711298fa2f",
+      "dataset": 2,
+      "image_id": "banana_92",
+      "reviewer_image_id": "02f65cf6c8fd6cb7d7535385",
+      "width": 344,
+      "height": 355
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_93.jpg",
+      "file_sha256": "5b20a49ded856ab3dad7800ff0fe12b40531019da302ec07f759c12a3f13a8f8",
+      "pixel_sha256": "ed7e05657e8cf55d928cc0d61ff2d26fe851898467e4f0fd0adcac3bdc5c7400",
+      "dataset": 2,
+      "image_id": "banana_93",
+      "reviewer_image_id": "eeabcad5f36989debda50c75",
+      "width": 450,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/banana_94.jpg",
+      "file_sha256": "7b920ec8be1ee9aac9ef807a6cc6c8edd2b74fde57f607550e3f438af8300869",
+      "pixel_sha256": "5328246deb9f3775ea5c4b5c7535d1169e2f5ebada70c06cdfd2bf59d9d4d307",
+      "dataset": 2,
+      "image_id": "banana_94",
+      "reviewer_image_id": "45ea46674a3c266709fad3d1",
+      "width": 355,
+      "height": 312
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_1.jpg",
+      "file_sha256": "816b2a37a6a900f95396b0e7f0f5128ada1d9c877a991c704693f6630d16d4ab",
+      "pixel_sha256": "703c4e63416f975783376a984fad5bb47b4a5d14ee9c651eb343c498c6206bda",
+      "dataset": 2,
+      "image_id": "mixed_1",
+      "reviewer_image_id": "ac322818f891780c8fb7b5fa",
+      "width": 800,
+      "height": 564
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_10.jpg",
+      "file_sha256": "7c1d9a617e7a239352303ace00b5e386cceae957a8a6e98c65d3deb7154c36ed",
+      "pixel_sha256": "8e793d2f1063c0acb32227feff78a97f07a11146682b13712293b144c8f12998",
+      "dataset": 2,
+      "image_id": "mixed_10",
+      "reviewer_image_id": "305c523829a1861c717e9ca7",
+      "width": 800,
+      "height": 533
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_11.jpg",
+      "file_sha256": "03a339897fdc4f4162cc947dd77c17f8761848097139d882c3d577f5107c731f",
+      "pixel_sha256": "7c7aaa373bbf558b1da10e7809914c289a0b5e4cfcd23af577ae680972eb33e4",
+      "dataset": 2,
+      "image_id": "mixed_11",
+      "reviewer_image_id": "02e69b67270bfde113007e38",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_12.jpg",
+      "file_sha256": "d682065cff94a4f561508b41ed6cf5619cb9ed2e27a3f210c9c0d846547fb4cb",
+      "pixel_sha256": "70aad269f8c27cd85080e5cba1708efe0576b9df92c377b96f249296adb29ebb",
+      "dataset": 2,
+      "image_id": "mixed_12",
+      "reviewer_image_id": "13244599cb57bf0e4c83b121",
+      "width": 1024,
+      "height": 637
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_13.jpg",
+      "file_sha256": "357957f56c658b9d9cb6a8c9016bc54513e50a324066ccc1eca093e92e2f12ff",
+      "pixel_sha256": "55932bad4cf49635ed5edb75235cbaa2286ce0f77301029886aa1c4f1e1d05a7",
+      "dataset": 2,
+      "image_id": "mixed_13",
+      "reviewer_image_id": "8478dda7061272e366d35025",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_14.jpg",
+      "file_sha256": "f2d5a7cf5d2635d1b21eb7c1ad27382038ac61419ef0b4da88354b105b7eec25",
+      "pixel_sha256": "0d698f598020b3ae9e7d8f1690008d18f2673e68a12ab45b967fdbaa898f3d9b",
+      "dataset": 2,
+      "image_id": "mixed_14",
+      "reviewer_image_id": "7ab4c848fb39018505d20840",
+      "width": 1360,
+      "height": 1223
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_15.jpg",
+      "file_sha256": "b381c6fc34284cde12b4fbf4a530dde50777df956074555d766353b7df828509",
+      "pixel_sha256": "77c56959f67c539303553d48d1f357ccd9cf125b4e7285926528ac4b731c11d6",
+      "dataset": 2,
+      "image_id": "mixed_15",
+      "reviewer_image_id": "5dee0e0301e60acf884bcbf0",
+      "width": 1200,
+      "height": 798
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_16.jpg",
+      "file_sha256": "39829595792a384463adfa15d5f43a9045d44db2de96125dc3acbd568a14a58b",
+      "pixel_sha256": "6ee636ac02a1ba260636f51c9fe44b4a0faa1a53a8d7176fdf4e3ecb49b5657f",
+      "dataset": 2,
+      "image_id": "mixed_16",
+      "reviewer_image_id": "4aa2fac6978ffc943d763ba2",
+      "width": 439,
+      "height": 417
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_17.jpg",
+      "file_sha256": "a42cd49c85455d4594806145810d4d55ac904334c833a70d296c99423aee44d9",
+      "pixel_sha256": "0f69263e860e88d67abb958a6b284d8f1e46b885f1dab62b1470e388522f36c4",
+      "dataset": 2,
+      "image_id": "mixed_17",
+      "reviewer_image_id": "9e5b71bd659a8bc67298e3d2",
+      "width": 630,
+      "height": 423
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_18.jpg",
+      "file_sha256": "f1e8923eb7e27706fa57aa75063cf61cc531f2f66fa4544507191881787090cc",
+      "pixel_sha256": "fff1125f6e54228316a5cf131bcf2fd2033fb5da7073953290a08d54b7adff97",
+      "dataset": 2,
+      "image_id": "mixed_18",
+      "reviewer_image_id": "384e2443144a250764220258",
+      "width": 1023,
+      "height": 682
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_19.jpg",
+      "file_sha256": "10ec403ee243f36e7daf41e3404d2e42f70628e943777ace8eb44a0b7969422d",
+      "pixel_sha256": "8971214463437ee11b2db4dad21be7b3ac09f54d765b98b075f5d6925589a4b2",
+      "dataset": 2,
+      "image_id": "mixed_19",
+      "reviewer_image_id": "15b505f50f732ef812e60e75",
+      "width": 300,
+      "height": 279
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_2.jpg",
+      "file_sha256": "58f17fbd23cd3f25fb8687113aa8c44ef2728fbd72b1c94b0e54997ec5e8db01",
+      "pixel_sha256": "874a30981ab90936dfd929ce7caf8f0c8152734b8dfd11b80e3b01e7911fd99d",
+      "dataset": 2,
+      "image_id": "mixed_2",
+      "reviewer_image_id": "d79bea3ae89e66caa73816e5",
+      "width": 1300,
+      "height": 957
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_20.jpg",
+      "file_sha256": "7f1e135039586c2f32c23b36b79d9563fc5f55c94d4780692b87ff0871e49d7d",
+      "pixel_sha256": "49be68be5e9f7d1243faeb48cd8027e12a4d24418ce85eadb0f4168bc9058ab7",
+      "dataset": 2,
+      "image_id": "mixed_20",
+      "reviewer_image_id": "6983f8878334ce2726bd78ac",
+      "width": 350,
+      "height": 306
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_21.jpg",
+      "file_sha256": "9a19c7b8d7c43036ad0953671ffb8eee5b4db55a9efe7b84039f238c621a1f2c",
+      "pixel_sha256": "60e326b081a816439330399496f3d016628f10fab3d857f82242cd94b52bdc97",
+      "dataset": 2,
+      "image_id": "mixed_21",
+      "reviewer_image_id": "97095c11f776fc11a08cb348",
+      "width": 800,
+      "height": 535
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_22.jpg",
+      "file_sha256": "a486a81232b97de039b9b5bdfd0679c003184a2c7d8cab41ad61820f865ed8d0",
+      "pixel_sha256": "7b03cb21867382b8328c36a25399ed7c25e4513041db9860cb7dca03ac60234a",
+      "dataset": 2,
+      "image_id": "mixed_22",
+      "reviewer_image_id": "2b0c25d0853641b8d2e78792",
+      "width": 1009,
+      "height": 1024
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_23.jpg",
+      "file_sha256": "e3061aab23295ba2efec18eedf1b1fe218827804247ff8c9476e9232289f8c6d",
+      "pixel_sha256": "23849fdfa606e2e8db4f36d3904eb71327af287307a849582903a74590f3c995",
+      "dataset": 2,
+      "image_id": "mixed_23",
+      "reviewer_image_id": "9638fc1be9291d3b5441eeba",
+      "width": 1500,
+      "height": 1124
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_3.jpg",
+      "file_sha256": "140e431576917c7e35cec6a7aeeb2080667062a68ebea47a86673a8343304d11",
+      "pixel_sha256": "3c6fc821bd9b2203eaa0450e19cc05d0a29240737446b2f66229ded1fd3e40c1",
+      "dataset": 2,
+      "image_id": "mixed_3",
+      "reviewer_image_id": "789ca3a2f3900c529955187c",
+      "width": 800,
+      "height": 657
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_4.jpg",
+      "file_sha256": "204dd4b7ed73a812df07e4c889ec9622e3992b2298c432f43303dc27b2ada09d",
+      "pixel_sha256": "c00679a62ecf35dc7da4b59db1d6a68b5ee321adac4575589b3be87589443353",
+      "dataset": 2,
+      "image_id": "mixed_4",
+      "reviewer_image_id": "9abf54901499837c447b21e6",
+      "width": 640,
+      "height": 857
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_5.jpg",
+      "file_sha256": "a57ee9e5227998aa0170bc26227f8a980893020e5923856a76dae0306ca5df50",
+      "pixel_sha256": "e5fbfd574634ad18d000d88938c59a73d3fe00d91580a429a87c47868d749d54",
+      "dataset": 2,
+      "image_id": "mixed_5",
+      "reviewer_image_id": "be405173b6c662098ade51b9",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_6.jpg",
+      "file_sha256": "aa9f5433a49c0ef857b44aa4a8670aca806abad0761e2262ae7a19550e14024c",
+      "pixel_sha256": "f09c68dcf8ccbf195a5db5dae7784ef6750d3dfef0dccbd5cd04d5f7d539c38e",
+      "dataset": 2,
+      "image_id": "mixed_6",
+      "reviewer_image_id": "41cddb0665e223d9da29a170",
+      "width": 350,
+      "height": 233
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_7.jpg",
+      "file_sha256": "9c8a9d24e95716402a93555ec8af91ac65acf138ac6188059a60ecdd65bcb2b8",
+      "pixel_sha256": "8ed173fc176c63585984620277c1d37364c8cae9a196ca2870be85b8095ca247",
+      "dataset": 2,
+      "image_id": "mixed_7",
+      "reviewer_image_id": "a44a12a79f527b6d0af70b18",
+      "width": 800,
+      "height": 516
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_8.jpg",
+      "file_sha256": "c284a82f8696876bd1747f472a175df025b56fc435d2323e8db5767e609072d7",
+      "pixel_sha256": "2ed21edd8f34dbc756651802f1013b20b6b2752587bab19020bd99352dd46dac",
+      "dataset": 2,
+      "image_id": "mixed_8",
+      "reviewer_image_id": "c2cb97d5943ad8355e03839a",
+      "width": 800,
+      "height": 757
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/mixed_9.jpg",
+      "file_sha256": "3b381846f9caea12395215155ed56e654b6b093bc7f7a043d06a83c4b92c33aa",
+      "pixel_sha256": "0e6320eb5a37e267613d6d6164e6f983060711fb77d81706a1113a63a18d9153",
+      "dataset": 2,
+      "image_id": "mixed_9",
+      "reviewer_image_id": "24c5401b506ba6f2d4d5fae2",
+      "width": 450,
+      "height": 470
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_1.jpg",
+      "file_sha256": "c378a2842b73a67394b8ed82215f5930a035b6ea2e4e1138b43e41f66cd4f1e0",
+      "pixel_sha256": "53f6cbbf7a611bd0d6702fb1361444d42c99085b4f0b64a2e465e5d69259af12",
+      "dataset": 2,
+      "image_id": "orange_1",
+      "reviewer_image_id": "5191b73892ae009fb54d24fd",
+      "width": 640,
+      "height": 347
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_10.jpg",
+      "file_sha256": "bb451e1f27d5b1cde8f2be4b545a8e980c1edec1929498f9f9a9bb017dd7f8fe",
+      "pixel_sha256": "9662525ba326807bc07adacdb43ca7c9f61603af6024e5a1f1dbaa1515fdb9fa",
+      "dataset": 2,
+      "image_id": "orange_10",
+      "reviewer_image_id": "d4088045a8884d38d4792c73",
+      "width": 280,
+      "height": 167
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_12.jpg",
+      "file_sha256": "8dbc054b94fea95582dd70fab26ed3a2643ef37ef55e4052e587b82e2b24058d",
+      "pixel_sha256": "6c31d21d1f0a11a61b518a3455e915c496e3c346ba9dc0158b3c8be7162ae61a",
+      "dataset": 2,
+      "image_id": "orange_12",
+      "reviewer_image_id": "440ebd4df40c457b35a6b65e",
+      "width": 640,
+      "height": 336
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_13.jpg",
+      "file_sha256": "a7f73efe7275287a071ddc10879cc7b534f1143a4862a15e2e8ac955e6bac079",
+      "pixel_sha256": "440393498f19fe709e4713dbc06c89795ed182ee5b3a25f48419da731409b48c",
+      "dataset": 2,
+      "image_id": "orange_13",
+      "reviewer_image_id": "90a21a0cf8ad9c4535f5f9ce",
+      "width": 269,
+      "height": 249
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_14.jpg",
+      "file_sha256": "2484ea36a0bf525f943677f233bd967564cf1f67f58961a2bb219b183a2947be",
+      "pixel_sha256": "d4c3e32003185e74ee727957f500884016ff66f1925bfc291010ca1f80f78ed1",
+      "dataset": 2,
+      "image_id": "orange_14",
+      "reviewer_image_id": "7086feffeddedec6eae5d3cd",
+      "width": 300,
+      "height": 293
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_15.jpg",
+      "file_sha256": "525767846fbc4ef9d85bb9567c79433a6f9f31da73e7d7a8560153a80809c0f0",
+      "pixel_sha256": "a24d632c8f671181cec5bf0fd8d12225e54f47a6c83f670ee8110fbf09f6989c",
+      "dataset": 2,
+      "image_id": "orange_15",
+      "reviewer_image_id": "71937d158a3aaa3dd17bbb06",
+      "width": 600,
+      "height": 398
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_16.jpg",
+      "file_sha256": "0ab9ea9c1fbd1c16ff1439031686967420ca42edd8ee245d91df6cd87e29b529",
+      "pixel_sha256": "d31d73e0d2252771989f515552998207f0546c31b3aa947b49d3cf1c1c950f3b",
+      "dataset": 2,
+      "image_id": "orange_16",
+      "reviewer_image_id": "f3dd5e6f2519f6acfc1b4368",
+      "width": 450,
+      "height": 448
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_17.jpg",
+      "file_sha256": "4375bc2d67d6893968c0adf6fe7067506760d18bc8cd2307e24f4565ab5394f7",
+      "pixel_sha256": "e1a35f302eab8bef54e4d6c54e4986ef9a7fe0b3f313b214fd8a2c21c2c48230",
+      "dataset": 2,
+      "image_id": "orange_17",
+      "reviewer_image_id": "1520a34639b99bc4d76dc813",
+      "width": 1200,
+      "height": 797
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_18.jpg",
+      "file_sha256": "021b8746d32fb8ed3fba55d6590a697e7a3470586888155e5d870ac1d976e91b",
+      "pixel_sha256": "1503fdc34ef49747a3b7be28e8950437ce3bdcc0087d89a6d5064c7157f43323",
+      "dataset": 2,
+      "image_id": "orange_18",
+      "reviewer_image_id": "6552cca77377f94c3bff05d7",
+      "width": 432,
+      "height": 425
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_19.jpg",
+      "file_sha256": "236f924a254c464915eb71b97fc57b22f39bda6da09f3688533c85c75d0c0ca0",
+      "pixel_sha256": "e21175f54031006fd9713ddc52fe253ddb2d233111ca4447903eccc9e65acd57",
+      "dataset": 2,
+      "image_id": "orange_19",
+      "reviewer_image_id": "d8c6b497f1b50848c357c603",
+      "width": 500,
+      "height": 375
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_2.jpg",
+      "file_sha256": "e07d77a76593efcdc15bb19660a523229e103811fe1f373c755a5abf924c493d",
+      "pixel_sha256": "81cf77d21ece286e5bf6101c1fadcf059fb733990f1a5de9e8d4a5b2cc058190",
+      "dataset": 2,
+      "image_id": "orange_2",
+      "reviewer_image_id": "598e2a9c68f98d5b9c57cc80",
+      "width": 670,
+      "height": 584
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_20.jpg",
+      "file_sha256": "844b6dae29bed4b1714fea3411f75aa59cc2ee7cc3f1fc0cb3a43dae68bd891f",
+      "pixel_sha256": "917fda9bed93a434bf5df0cf794dd4ae8db8186befcc4aaf062c6ddc77fdc36c",
+      "dataset": 2,
+      "image_id": "orange_20",
+      "reviewer_image_id": "b48d98dd2674e5499bbdba09",
+      "width": 1300,
+      "height": 1225
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_21.jpg",
+      "file_sha256": "119ba9e67d4a964299cc180916aa28cb6dfbc9b556419af66e787a0eb415943b",
+      "pixel_sha256": "e2bd0a0c171755b97488a6a02b848ffa2e0d600e3a451f754ec889372bcdb875",
+      "dataset": 2,
+      "image_id": "orange_21",
+      "reviewer_image_id": "f5420a23dff18008057f25d8",
+      "width": 1999,
+      "height": 1200
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_22.jpg",
+      "file_sha256": "f183dc933bfcca25c231c835a333b201b6fc6a5a867d9e7bbea5ac36887276e7",
+      "pixel_sha256": "7c85aaa905cd0be632b613e3e67d94270665df0b7d55a24df497d300f84acef1",
+      "dataset": 2,
+      "image_id": "orange_22",
+      "reviewer_image_id": "e38726d68948210d555cdb24",
+      "width": 900,
+      "height": 508
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_23.jpg",
+      "file_sha256": "439200a3ceb87cb2fb4caaadaa9dbf779eac0a55c88c62aa061c36d6c0082c9a",
+      "pixel_sha256": "b2b3d27d663174685393b75f52cc7b5c934762af4424f0b217e05078e1f36045",
+      "dataset": 2,
+      "image_id": "orange_23",
+      "reviewer_image_id": "3902b075f449a06b8a1d3995",
+      "width": 350,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_25.jpg",
+      "file_sha256": "709a3c027cb204c7738f85427cf04f1da6d0fb233657e57212f5520ebf1affd1",
+      "pixel_sha256": "69f749ec6abd028115a200871e28e8433100edfdabacd75265533a183d8dc1e7",
+      "dataset": 2,
+      "image_id": "orange_25",
+      "reviewer_image_id": "1a1576ac33405f3b8a372afa",
+      "width": 200,
+      "height": 195
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_26.jpg",
+      "file_sha256": "82fa6a9ee693837147ed1fa7a0a205fa08824ac02ba9bb93bb36b906af893834",
+      "pixel_sha256": "9507821a159138c229213e604543a607e0e923398c5b31247de7e49348e29384",
+      "dataset": 2,
+      "image_id": "orange_26",
+      "reviewer_image_id": "88f923c3e36cc51ce469b354",
+      "width": 450,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_27.jpg",
+      "file_sha256": "79cec81432cfbc7f8af60868029c4eb4f4a475c8e59447298e437712a6502fa9",
+      "pixel_sha256": "3a64c91d09bac9f621f645912e61408c9741499305e1444ab83e8ff7b5cd5718",
+      "dataset": 2,
+      "image_id": "orange_27",
+      "reviewer_image_id": "18ce9788b55310cfab0553fe",
+      "width": 426,
+      "height": 282
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_28.jpg",
+      "file_sha256": "9099d295cff102e04bd05c81b4438127d789b7ffa17a4f18878c43aff25c24d6",
+      "pixel_sha256": "1426eccdf1e0d1c5e910e5e6f6ad8318b18b4032ddae416bba34eeabe71dd5fd",
+      "dataset": 2,
+      "image_id": "orange_28",
+      "reviewer_image_id": "f2fc2aed8aeeafbcba5096c9",
+      "width": 320,
+      "height": 320
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_29.jpg",
+      "file_sha256": "1bd911801332e1016afc27a271146774bf1a690ce9a22afff0e3393ae396f822",
+      "pixel_sha256": "fa020148f11b3a54f47922f47558d822cd76b19d960289f279f1c25bb5b20dde",
+      "dataset": 2,
+      "image_id": "orange_29",
+      "reviewer_image_id": "bad69a989851dfe5b4ba6ffc",
+      "width": 960,
+      "height": 625
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_3.jpg",
+      "file_sha256": "e1973332d600b97834a5fd62c26f3742b93a9c4688a47506bd8c11c8ed5a4090",
+      "pixel_sha256": "86744197bdf0eb33b94f3f02518b74fac206c075a757b54db4f1bf0eef0127d4",
+      "dataset": 2,
+      "image_id": "orange_3",
+      "reviewer_image_id": "2e43e38e3397533e93509242",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_30.jpg",
+      "file_sha256": "387f7d691b63888c7055abc203d25e9ae56e03f2719a35525f658fc11a43bc28",
+      "pixel_sha256": "1993026b848d77f28af54f56667cca2affe466e64fad3b69b1b9fb404e8c84ae",
+      "dataset": 2,
+      "image_id": "orange_30",
+      "reviewer_image_id": "0f955661069f1d624b697116",
+      "width": 640,
+      "height": 648
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_31.jpg",
+      "file_sha256": "1a13335b0c324914f4a3b68c344e837ffa56bff2eb9c6a8900378c12b570e271",
+      "pixel_sha256": "5187b01d2994a0cef5b874a617a2280486ceadcfd8b2b926da3aea292e17fef6",
+      "dataset": 2,
+      "image_id": "orange_31",
+      "reviewer_image_id": "1e3dd33bb5dbc7af9882d9ac",
+      "width": 1300,
+      "height": 1177
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_32.jpg",
+      "file_sha256": "335fdd5e8820590736c4c64aeba6fb27f604648cc993e2e2fde131902697cb81",
+      "pixel_sha256": "389565fdd9e6c16df83da3220b8fd309d75556b804806ede4bdfbec573ae341c",
+      "dataset": 2,
+      "image_id": "orange_32",
+      "reviewer_image_id": "55dec6c6522c54de810547cd",
+      "width": 400,
+      "height": 293
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_33.jpg",
+      "file_sha256": "4cba81581616d7ff75f90c8cabfa07e37bdddf635e4fa8f9db6de8ebb45f2d07",
+      "pixel_sha256": "9daca2df5c37a64d8f6ddf5f11ee8ca324809404c1940567a6779969c0f4ad7b",
+      "dataset": 2,
+      "image_id": "orange_33",
+      "reviewer_image_id": "698c2c2780e029d3d8d53536",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_34.jpg",
+      "file_sha256": "07c871d5cfdd3319dff5a1717d803d458e0cd4f918520cf23828cbfabf157a58",
+      "pixel_sha256": "98df3a9505b28f8885921756ee65ea1ccb966239618071f2eecdf59ecda361ad",
+      "dataset": 2,
+      "image_id": "orange_34",
+      "reviewer_image_id": "6990142667731b8262c94955",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_35.jpg",
+      "file_sha256": "c6a0d88727c0ed0e7c208cbda1b7a5201554dbd9ee5bfd8ac92fb0b0ff8bb611",
+      "pixel_sha256": "dfc32f54577d01757cbcd40c3dc0900a67e1bd4763fadc216e7398957f0dd02f",
+      "dataset": 2,
+      "image_id": "orange_35",
+      "reviewer_image_id": "e7ee35c9ba1325e9d5082e9d",
+      "width": 300,
+      "height": 295
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_36.jpg",
+      "file_sha256": "d6854ee2d2b27a371f6b54bcc8e4eef5c26f8e3367da8580e2449e37c4afb45b",
+      "pixel_sha256": "a1ddfb5849c5c012b4ea168c118ac560f89347fb52b5637eacca3fdce9864ea2",
+      "dataset": 2,
+      "image_id": "orange_36",
+      "reviewer_image_id": "35021be57df6136ce7012eb4",
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_37.jpg",
+      "file_sha256": "32a151addcf65136200c2c452f42b281591225c3bc1583c6118205a90767fb19",
+      "pixel_sha256": "a48166a0f4c35653381483659aa4eb96b77f1ffaec7718de459cb30a2a2d300e",
+      "dataset": 2,
+      "image_id": "orange_37",
+      "reviewer_image_id": "3ce25cf548ebbe8ad5a4d65d",
+      "width": 600,
+      "height": 483
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_38.jpg",
+      "file_sha256": "b9d3739549fdb514251a0aadf1f0c8bbcfe00fe3dde056ca97635b2d23ba25e4",
+      "pixel_sha256": "a50b00a6aa9beca052dba2ed293e0b1fb978ee38c6af202ebfa282edb44295c9",
+      "dataset": 2,
+      "image_id": "orange_38",
+      "reviewer_image_id": "97dddc635b6632f250ad883b",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_4.jpg",
+      "file_sha256": "1eeedc4205d54e3296daac450c724facdb46c0530ae782d22ed569453c43eb07",
+      "pixel_sha256": "e2a7905ce44b8a33f8e9969a823aee5c57da00be507179e962ce080f3f7ff000",
+      "dataset": 2,
+      "image_id": "orange_4",
+      "reviewer_image_id": "fe08527e5568a5e5e5e7a3c2",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_40.jpg",
+      "file_sha256": "108d550ae00f52c8d5c148addf21a3d67a83cc41d62c9ac9a6d480e2f37bd24f",
+      "pixel_sha256": "5718460ba946db98427cb61903304992d1ba92cb65c7033269214eae99c072e2",
+      "dataset": 2,
+      "image_id": "orange_40",
+      "reviewer_image_id": "a83395a5a9de56bc7fea8e26",
+      "width": 960,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_41.jpg",
+      "file_sha256": "6ef1671e5e748ffcbd5064c64fcbd926c8b6a4e317aabf1b130bb944a7ad3f1e",
+      "pixel_sha256": "3371cc576dae1773ebb58eed735c961123fe752a6723fa68ca8c6a55e310384b",
+      "dataset": 2,
+      "image_id": "orange_41",
+      "reviewer_image_id": "9f66818598361933db57b6c4",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_42.jpg",
+      "file_sha256": "0f1623324fccadccd3b01d714f63fec4414027dbf35978888b59c16d6ea7597f",
+      "pixel_sha256": "db09abb9d6be89e5cdf97e26b4a9dd1422544d4448f0ae13b5a1c2118d1b024e",
+      "dataset": 2,
+      "image_id": "orange_42",
+      "reviewer_image_id": "bf11eb7e07f5a0fc229d6ee6",
+      "width": 1969,
+      "height": 1969
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_43.jpg",
+      "file_sha256": "e4b1ce44da690ed3ccd386aa36f31d84e20ac0e6e3dff00e1977d399ff1331ed",
+      "pixel_sha256": "af78dd4fea11ebb9a811de38b53757fe5c6874784d5e6e1707e791a75065669a",
+      "dataset": 2,
+      "image_id": "orange_43",
+      "reviewer_image_id": "b4d7f6edbcc9ba9d8022403a",
+      "width": 250,
+      "height": 250
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_44.jpg",
+      "file_sha256": "e3213fecd9f5adf1c6dfc1165a881250d3fbc0d2d2e2010353f5a0744f17868b",
+      "pixel_sha256": "2fa5e2c912f168cb88382663e10a925b096102206a4f04b22ff1caa4f102268b",
+      "dataset": 2,
+      "image_id": "orange_44",
+      "reviewer_image_id": "759282e6c621bdd52ca8fb6a",
+      "width": 343,
+      "height": 257
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_46.jpg",
+      "file_sha256": "44746a2874a35ad184f33b0f8f1ded21ff87ae34cdf06ad2b2f9689d1ee59f6b",
+      "pixel_sha256": "1b715e0bb87d67f909eaedfde8cbeea17fdd84aebfe90b562320fbe3227c88f6",
+      "dataset": 2,
+      "image_id": "orange_46",
+      "reviewer_image_id": "543f99422baf2aefcaa66e8b",
+      "width": 300,
+      "height": 280
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_47.jpg",
+      "file_sha256": "cac77e7288da1165d5ce8aa3646d198c87f5bcb38df3bf0d49f9f567f60f3aba",
+      "pixel_sha256": "691621bc35237f2f2eab14ef84b53d61fe696fdfb2d01a0811d70a29f23c76aa",
+      "dataset": 2,
+      "image_id": "orange_47",
+      "reviewer_image_id": "6ba6e8b661779f45fbcbe7ef",
+      "width": 427,
+      "height": 351
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_48.jpg",
+      "file_sha256": "4b8567d58800e7179f80d3839ffc0c53b47fb314ec08eb3812681ab8b2e3bfe5",
+      "pixel_sha256": "b644167378bda891e78f457f4b23e1a789b08619c1beb35d449ebc50bc2e076a",
+      "dataset": 2,
+      "image_id": "orange_48",
+      "reviewer_image_id": "dc93278232459aa30b19562d",
+      "width": 270,
+      "height": 194
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_49.jpg",
+      "file_sha256": "3bb1b89cbd488764823fed08d9788bc0d5885fcf3da81c7e349a707ae1ad3daf",
+      "pixel_sha256": "0e974a5386373ce4a092b78d531846ec7f73f5bc14be13a62485d0abbabf9b6e",
+      "dataset": 2,
+      "image_id": "orange_49",
+      "reviewer_image_id": "41adf3dec7f96dfa313e0ca1",
+      "width": 1300,
+      "height": 1390
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_5.jpg",
+      "file_sha256": "e795b3a56e9c3e92b2c8c0e9ab58022762b7c31c7e4ace9725824dcae9dfc082",
+      "pixel_sha256": "871cad7714d213d8d22b5a20a976fe32501ccd72e20a313e684e2c20d91cdd65",
+      "dataset": 2,
+      "image_id": "orange_5",
+      "reviewer_image_id": "dfd0ce48bc29c45292a29dbb",
+      "width": 440,
+      "height": 343
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_50.jpg",
+      "file_sha256": "1f501c28856645e9a0339e299c0386757a0882c3e97882cc4c7d5a48e798f9ce",
+      "pixel_sha256": "4eab0a2cfb64e8afeab3ff96cc2536d21fa7ec25fd9a6034b8899fa744d8e64b",
+      "dataset": 2,
+      "image_id": "orange_50",
+      "reviewer_image_id": "cb93c6fb8070d53d703609d4",
+      "width": 573,
+      "height": 430
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_51.jpg",
+      "file_sha256": "f4e1da8c2fc57a57766779ec9b49740b2828774dadf76f68a313d8e2f95680ea",
+      "pixel_sha256": "2cc25df2f74e0153a28d10059c47627d41495e525852b46171b4e7148d5b6797",
+      "dataset": 2,
+      "image_id": "orange_51",
+      "reviewer_image_id": "a2f055b50f488ae2be66b433",
+      "width": 602,
+      "height": 400
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_52.jpg",
+      "file_sha256": "22aac44c1c638f4ab8c4c2751d38dc40168751cf0d7a6a2ddca1237739075272",
+      "pixel_sha256": "2d666979ddb7317f586f93ebd432da21e16efb910d4198c5d7920c50d3fcd30a",
+      "dataset": 2,
+      "image_id": "orange_52",
+      "reviewer_image_id": "c90c07bb2f85e8c5b644cade",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_53.jpg",
+      "file_sha256": "fb579b6b0b7d575edf7488a4b37032b17a8468cc8456b09e00b43717e29c13bc",
+      "pixel_sha256": "6935404e10e796fd91718fb40c1f5cbc83d547826f3583d856aca87995435f6d",
+      "dataset": 2,
+      "image_id": "orange_53",
+      "reviewer_image_id": "f101cda0763c1a085bce9f73",
+      "width": 1024,
+      "height": 952
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_54.jpg",
+      "file_sha256": "8116e168442a38e9b259cd5b423be70d61b1e049bd5196f8d54998a6506bd419",
+      "pixel_sha256": "1b9e78f74e3e01c97c061c2761264081dfd1f743d6ad3dc32d07dd29d105a43b",
+      "dataset": 2,
+      "image_id": "orange_54",
+      "reviewer_image_id": "1f48b01d9b56c7ed0c87ae5c",
+      "width": 500,
+      "height": 500
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_56.jpg",
+      "file_sha256": "b1a0876be66a33cd473125d1b04381b788c4833d3f449a09500a1f7c717621ae",
+      "pixel_sha256": "13bd33f49135917bfc277e8830726ae2af4b4e67a76902dc40b16b08ece87f8c",
+      "dataset": 2,
+      "image_id": "orange_56",
+      "reviewer_image_id": "a5bdfafb07f37659d20dd529",
+      "width": 1292,
+      "height": 1088
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_57.jpg",
+      "file_sha256": "0ec58ddc5981ba96ebdc5e90255e9e942d57658d8058e5f5d491026e92578233",
+      "pixel_sha256": "f254699dc7e4cc7a2c5ce359f829614597b9ae318abafdbde4ca7fba87b5bb6a",
+      "dataset": 2,
+      "image_id": "orange_57",
+      "reviewer_image_id": "180a96ffba071d41bfb5d401",
+      "width": 540,
+      "height": 720
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_58.jpg",
+      "file_sha256": "68615b5eb4a1fcf5bfeba781d43336164d20c9ec9fe1850e6bc0b9c8c2fc3f4d",
+      "pixel_sha256": "a0fe0509916f43d8d0402dd64ca4c0b6b525d12d1e18d23583b49cf9965ebff8",
+      "dataset": 2,
+      "image_id": "orange_58",
+      "reviewer_image_id": "b2bf84c8fd7c14831803425f",
+      "width": 600,
+      "height": 320
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_59.jpg",
+      "file_sha256": "12340932dddfb2b1a274b02e4bef8a48617fae7dbe0eeec7f9ccaec5dd8bd111",
+      "pixel_sha256": "21270992fe4c2f9df5fcd11fa855a76febb78539fe008c4b5fdc3763e5fc9c7f",
+      "dataset": 2,
+      "image_id": "orange_59",
+      "reviewer_image_id": "3a4784f6e495da4b38e94484",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_60.jpg",
+      "file_sha256": "9b9bf580fcfa27cc45421c782cd7d50b43ebf43a3cee8ae812391237761d013b",
+      "pixel_sha256": "a1b8ce89171e5efee0ded959bd79234a7fefff776ae41a87e40c4794f7a9f017",
+      "dataset": 2,
+      "image_id": "orange_60",
+      "reviewer_image_id": "364384af420c7fc97ab51ef0",
+      "width": 1824,
+      "height": 1951
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_61.jpg",
+      "file_sha256": "a9b7dc3e3422d002adfb147dade8c20d815cb69ef98499b1914ca860e2ae142c",
+      "pixel_sha256": "658329645a986c3e1d637b2875ca5f752168ffd4ef2a1087e251109aa7d4c225",
+      "dataset": 2,
+      "image_id": "orange_61",
+      "reviewer_image_id": "050500f34ddfd0ffdbb927c7",
+      "width": 1300,
+      "height": 1300
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_62.jpg",
+      "file_sha256": "ac6310786db9a31640d1b4a0ac541a1de70078290ac9ec072a47fd71b9bcbc6c",
+      "pixel_sha256": "50d27112d6fc036fe5bab8a47134d4a3ef794d32f2dc944f28e47cda88a62b9a",
+      "dataset": 2,
+      "image_id": "orange_62",
+      "reviewer_image_id": "7e80b60f76845c55c36514f8",
+      "width": 682,
+      "height": 350
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_63.jpg",
+      "file_sha256": "cce1566e0ad43d5a1622c15fdc1dc43a925e08f9a47a018b5eaa988a90ac3b39",
+      "pixel_sha256": "5e0e94989cab300ad913089b98d956e13d894cf6a13a18c556265115d0b847cb",
+      "dataset": 2,
+      "image_id": "orange_63",
+      "reviewer_image_id": "c2ad5fb9cd31fe45b9a91361",
+      "width": 3160,
+      "height": 2072
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_64.jpg",
+      "file_sha256": "fa9e18fd000722dcfca18023928febea04049b6bd7f634d2eadcdc064a87ad4c",
+      "pixel_sha256": "72a19bb0b5837769afb58dd5b9505d5573256090de8bdff7810f14a4a3c5bb26",
+      "dataset": 2,
+      "image_id": "orange_64",
+      "reviewer_image_id": "db0e6a4b68201acae6695a17",
+      "width": 510,
+      "height": 510
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_67.jpg",
+      "file_sha256": "575346ce4dc5b5a21fcf6fe027736afe77b2fed4c65413a416a2e5396b1ee003",
+      "pixel_sha256": "c944a8bd9d0fce0c920a433cb1de74a5103bf8650b3f3bc6ee4302e8e3fcc9b8",
+      "dataset": 2,
+      "image_id": "orange_67",
+      "reviewer_image_id": "f21cb080eaf23e6cda20ddc1",
+      "width": 640,
+      "height": 336
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_68.jpg",
+      "file_sha256": "2de580bc6f7cea04fc6374f17fd7cc201d67c009fbc2482ad5797b7138b2d5e4",
+      "pixel_sha256": "88484c1df742f7d2586d531ab76c286bdda6662b43eb243e49ffda9fa5e74fdc",
+      "dataset": 2,
+      "image_id": "orange_68",
+      "reviewer_image_id": "0c5260c4888c99c25e367674",
+      "width": 602,
+      "height": 477
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_69.jpg",
+      "file_sha256": "f3e526bc925b61629f2f4eac8f250cc7fbdf04f5d2f3df6d6785c55e8ed6778a",
+      "pixel_sha256": "c82fa2f0b8f74f997eee32e8a9e35f51200ba33d2c34f296836cd22789e11d27",
+      "dataset": 2,
+      "image_id": "orange_69",
+      "reviewer_image_id": "a4e99c2ed9c8c63de6d2a094",
+      "width": 1024,
+      "height": 640
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_7.jpg",
+      "file_sha256": "9566ded4134cb9ced4f442b16b5f75d97dc136cbc4e1d0abd5950bb8f1c986ae",
+      "pixel_sha256": "44bf8a92978c54d41fbd3a46c6930bf59af94c98b3848dfd3b5da36e12fa57a1",
+      "dataset": 2,
+      "image_id": "orange_7",
+      "reviewer_image_id": "d52f4fed256737329a6f39d2",
+      "width": 1200,
+      "height": 626
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_70.jpg",
+      "file_sha256": "da73beb805cb521043d1552663cd33251472bcdad117d2ec063a4d50f69cb1e5",
+      "pixel_sha256": "d4261522b07725f28665d3e713462cd780be6524275fae6f8e0bcae2cb175ff4",
+      "dataset": 2,
+      "image_id": "orange_70",
+      "reviewer_image_id": "34f9e7ceba5bf110010d2f85",
+      "width": 791,
+      "height": 564
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_71.jpg",
+      "file_sha256": "879c226f6d935a56177a6f483674397d336639e6cb9b39d672d2fb8c49e816fc",
+      "pixel_sha256": "aaf0d1c8f8ea474ef54c14b046501e025ad147ab9fdd8bbe8a8104475eb2e425",
+      "dataset": 2,
+      "image_id": "orange_71",
+      "reviewer_image_id": "016cb3922f1e3b2309c092ed",
+      "width": 1400,
+      "height": 1249
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_72.jpg",
+      "file_sha256": "1d426253b706dd5fb0cae4bbf54dabd2527ade028d9054c51c8074c88230304c",
+      "pixel_sha256": "70448199c0e21db48d263575282da3770b4de7f5d5b41cd11e119ff33aedaff4",
+      "dataset": 2,
+      "image_id": "orange_72",
+      "reviewer_image_id": "124c84773c319f3534df2a52",
+      "width": 416,
+      "height": 416
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_73.jpg",
+      "file_sha256": "92008a087af521e587463e4810bd8e7e41c5570ea1c7d500ea130cc6fbb783f7",
+      "pixel_sha256": "85e703ccb1128b2f8193cfd0f049552738a21c8a427e61dc4b4da471bb0c325e",
+      "dataset": 2,
+      "image_id": "orange_73",
+      "reviewer_image_id": "d5cf91b0774a489eadb69454",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_74.jpg",
+      "file_sha256": "b69d8449125e3855d78160fbe35561e9c2e558947b91d3cd38084f910abd5ebe",
+      "pixel_sha256": "48e58c90a8db85f9f3a04454227f0c2c977708c5a1bfedd56a97ebd312827585",
+      "dataset": 2,
+      "image_id": "orange_74",
+      "reviewer_image_id": "50e559d6d8fe1c7ef49472ff",
+      "width": 500,
+      "height": 380
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_75.jpg",
+      "file_sha256": "6bc126db3de34731cf4c044fe4ca062a7191a11fb2956112bda7a178838f7d05",
+      "pixel_sha256": "b990ccb0a91eb0cad8c3aa35cb8ca18f6a88249ede2411ba2e9b7c3f78a24070",
+      "dataset": 2,
+      "image_id": "orange_75",
+      "reviewer_image_id": "2e31bc5a0a83fc90c2638ac0",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_76.jpg",
+      "file_sha256": "7570ef60fc00404143d2c3b94343a5ef348ffe2ba34f20c7934a60eb23427a10",
+      "pixel_sha256": "5023bb91b0969a390c60337d857e0faa900775d9b6c3f98111f2e8e017dd7759",
+      "dataset": 2,
+      "image_id": "orange_76",
+      "reviewer_image_id": "46e7aa7126f3bde414ef5e08",
+      "width": 1620,
+      "height": 1080
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_77.jpg",
+      "file_sha256": "3aef454b7c1a2426174f2c4f795ef5373ed1f42b4d784b7f2136505c9a04a586",
+      "pixel_sha256": "45f144b50c7f0c1fc151fa793ef40bd98ddb7b6394919e595423aa688b02a43a",
+      "dataset": 2,
+      "image_id": "orange_77",
+      "reviewer_image_id": "6dbc49038210dcaaf5764226",
+      "width": 732,
+      "height": 549
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_78.jpg",
+      "file_sha256": "9b71f2ab76780014dc8e9a40a2bd87d62cbc3c6140c26667a7ac3e9ded9f03d4",
+      "pixel_sha256": "e429812ac7f1999b8fd83b803327339553b9d8d1d9cbdbc2b403bed1faeb1095",
+      "dataset": 2,
+      "image_id": "orange_78",
+      "reviewer_image_id": "aba8dd4b20c765cbc26489ec",
+      "width": 615,
+      "height": 297
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_79.jpg",
+      "file_sha256": "57810a1d8dbbe804b01e5c33c99e40d1f10099e2ba49689d8fcbda989884e186",
+      "pixel_sha256": "83c218866706674f84e8db792ae5d8c6cbca097c4fe4b209b8a6d822b42fb4fa",
+      "dataset": 2,
+      "image_id": "orange_79",
+      "reviewer_image_id": "4d9dcc5b912dd26990d42073",
+      "width": 425,
+      "height": 425
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_8.jpg",
+      "file_sha256": "b71c6b0c89cb71b351e29e9e5d1b1f181568b8fa860f1f8c6ebddadf0aab1bce",
+      "pixel_sha256": "91ab090947ceeb455f6f1eb821e32f689af0f7870fd90f7165d8f3658ed5b57e",
+      "dataset": 2,
+      "image_id": "orange_8",
+      "reviewer_image_id": "cd450d7f351d7719e935d448",
+      "width": 600,
+      "height": 393
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_80.jpg",
+      "file_sha256": "fe022c33bf72d771a8cea3251a76f41890cdcc89af1b12ee9bae9f806a3a039b",
+      "pixel_sha256": "502dc8ea0a5a0f01015678fa5e2dbaefb1e557dcf4c282365baf76d4323ff75a",
+      "dataset": 2,
+      "image_id": "orange_80",
+      "reviewer_image_id": "0991b37f2004739c035b004f",
+      "width": 1500,
+      "height": 1125
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_81.jpg",
+      "file_sha256": "afe0bce9fa5d59778d720c790939dd8f0ba5a4839bc28d4d49f42bbad1ee0249",
+      "pixel_sha256": "323555eb4140fa6f8dcbaac84ec9167c8bd8ca8a411f67d95ca566dae2989c3a",
+      "dataset": 2,
+      "image_id": "orange_81",
+      "reviewer_image_id": "7911ccee76580c3aae413c35",
+      "width": 1300,
+      "height": 990
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_82.jpg",
+      "file_sha256": "0afa052b2c6e760fe6aa74dbf715be87c4871e318cf6e0ebcce83a11b195aa96",
+      "pixel_sha256": "45e982b29ee07df5140b70eb59337187b6ebbab22dea3e9f24cbd298b277aa05",
+      "dataset": 2,
+      "image_id": "orange_82",
+      "reviewer_image_id": "47f4280632a243ec63c79f80",
+      "width": 650,
+      "height": 651
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_83.jpg",
+      "file_sha256": "640b4680ba3b07dedfb28a0b6463f628bf370f19d0c825232168871255e85428",
+      "pixel_sha256": "ee52465b6852471481237f23347b30f5178ef62c269fac00abca94fce64b621a",
+      "dataset": 2,
+      "image_id": "orange_83",
+      "reviewer_image_id": "57f37c74731126be497fa656",
+      "width": 800,
+      "height": 800
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_84.jpg",
+      "file_sha256": "a08094289d703023ec5d2a4b5df64cff927594199e723b0922a1fcefb49db2f6",
+      "pixel_sha256": "58951d55aeaf02c621bf863cbfb2f7fc09fd23ba8e96315d9f5256919d3f7ca8",
+      "dataset": 2,
+      "image_id": "orange_84",
+      "reviewer_image_id": "ac1bccdbf8e69e65015b39d7",
+      "width": 460,
+      "height": 360
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_85.jpg",
+      "file_sha256": "122dc4f8b6923a107a60e36dbd34a6bd1080bab47c7a84edff5f9ed52c28ccc8",
+      "pixel_sha256": "388abfc099bb13e7b6b7ae5d449a40b0ae55f9cde27059d92a82daf2bac2833c",
+      "dataset": 2,
+      "image_id": "orange_85",
+      "reviewer_image_id": "8a34fe4b9c3065e9491aa6c3",
+      "width": 648,
+      "height": 864
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_86.jpg",
+      "file_sha256": "6edbe496447376626de53c8f649d1c775174eb05150d0977baac189cbebddb97",
+      "pixel_sha256": "177d3ff3a947cce533266608d3a58d4a1a09fc128796c3a17e7e585f18629b79",
+      "dataset": 2,
+      "image_id": "orange_86",
+      "reviewer_image_id": "5a24476ab6872462e7ce672a",
+      "width": 480,
+      "height": 360
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_87.jpg",
+      "file_sha256": "e2a0ea698c73601cd1f56b216821390d1348cc93ab391573a12942700407974b",
+      "pixel_sha256": "92c9260edc77d52983e77a6707ea6b0c982fa878bb2e899beb01c8ef9aa663e2",
+      "dataset": 2,
+      "image_id": "orange_87",
+      "reviewer_image_id": "28b0c6d035615cdbf80e74c0",
+      "width": 462,
+      "height": 450
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_89.jpg",
+      "file_sha256": "a0abc1d8bdf6aa1f598927835858da64f5e9631d9d0ccbe042397b75979e0395",
+      "pixel_sha256": "4b54a66ae3a8ff2502e6f68a7a22932ee5cd63191bb23510ff5819fcf23998a9",
+      "dataset": 2,
+      "image_id": "orange_89",
+      "reviewer_image_id": "abca1437374770d0e3a9919e",
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_9.jpg",
+      "file_sha256": "830e134971cd3f57b9cc1fd8ad2058496c364e4c9465eae71c96346c7d1ebd65",
+      "pixel_sha256": "431cc8d16a0179f669342bdbfb70ea6633ba6f688458a3aee0d1da1f2448d010",
+      "dataset": 2,
+      "image_id": "orange_9",
+      "reviewer_image_id": "fb0870f38d568f886243b2e3",
+      "width": 500,
+      "height": 427
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_90.jpg",
+      "file_sha256": "5202a9b5be1b92665715977d1a83af0c69ba8cc497870d430fe1b42a1a0b74d2",
+      "pixel_sha256": "0fc152f68eb4b85da8266e3ec29522966e0884449cbc3828085cc012855cba28",
+      "dataset": 2,
+      "image_id": "orange_90",
+      "reviewer_image_id": "e73e6052d99f3abefd2219f7",
+      "width": 355,
+      "height": 268
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_91.jpg",
+      "file_sha256": "f919016df624c9e82e41aaee73ea0d8debf3db5446832cc376ba83f73337eed0",
+      "pixel_sha256": "62259fd9a650bb6c39c2f998d9d19134b6f62cef81c94f9acc3ef8bd4a775ad2",
+      "dataset": 2,
+      "image_id": "orange_91",
+      "reviewer_image_id": "1c2f0adb86313661827ee089",
+      "width": 800,
+      "height": 676
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_92.jpg",
+      "file_sha256": "aefe9ae87be9146019c0897eed9fbb523d0bd299a0e9229886799ff45819f101",
+      "pixel_sha256": "e26cc8a8aee3de021cec329c14eef9f396bc747e22c040cde07371191a849b2d",
+      "dataset": 2,
+      "image_id": "orange_92",
+      "reviewer_image_id": "a03d5124b98415800f392ba7",
+      "width": 390,
+      "height": 254
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_93.jpg",
+      "file_sha256": "bc58ddef34d008b24105128d1ec0f84eb172fad177c5d2d72cd91f2c7cf71468",
+      "pixel_sha256": "9ab8024b4d8985e15fda4ec60d31efa5f2b95853ba8e9562255897f20e252854",
+      "dataset": 2,
+      "image_id": "orange_93",
+      "reviewer_image_id": "88c9d0fcbd06433fed37ae36",
+      "width": 282,
+      "height": 188
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_94.jpg",
+      "file_sha256": "2c2fb504e82e024f7e2e019c2bc5870ae74aed4d4788c5bc83b90eff22e9198e",
+      "pixel_sha256": "93f8549e1fc916859eabc894a106ac84d9172a924f9ef6f1c71b489dc6bb20c6",
+      "dataset": 2,
+      "image_id": "orange_94",
+      "reviewer_image_id": "a1bcf1f762da8200676b077a",
+      "width": 407,
+      "height": 352
+    },
+    {
+      "relative_filename": "2_Fruit_Images_for_Object_Detection/test/images/orange_95.jpg",
+      "file_sha256": "bcb036ece018e93052c8b1d7cdb2793adc0079904c80af0509c81b2ae370c7ff",
+      "pixel_sha256": "291ac545f96406876a3453eec623a173737852712447bea4c13772fa5cdae688",
+      "dataset": 2,
+      "image_id": "orange_95",
+      "reviewer_image_id": "8fdb085d98bfbb129dcb4d9c",
+      "width": 1360,
+      "height": 1380
+    }
+  ]
+}

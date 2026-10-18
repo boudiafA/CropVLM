@@ -1,0 +1,13 @@
+{
+  "README.txt": "76fe4d2a677245c718d8c77c2d012bcbe7fee3fea41c0034f4ca26555adbd034",
+  "audit_summary.json": "f9e1f9038a0783b1a071dc1d54a39eb8d30843b7947e92d2938971f2dc34b052",
+  "detection_calibration_membership.csv.gz": "836d1feabaae1868daffd75603f7bda7a23cc85723d3debbf1300162c39ed30b",
+  "detection_evaluation_membership.csv.gz": "1f33e6b4e33045ddbd25f681f510351ebb44ba2de8d5d85a994283cbb528e5b4",
+  "exact_duplicate_groups.csv.gz": "9f06d8042c18518d9aba020fab68f78ee98fae614d8989986d682ce318175513",
+  "exact_overlap_summary.csv": "ecb6e7b585cfdb41bfd5e9bb9cbac3d918660033f398b17367ade0ab3e23b3bb",
+  "experiment_split_membership.csv.gz": "e9a53650892c20c957ae7868c6a5ce6e26eab1543025e5399e9ed632c20bf771",
+  "image_identities.csv.gz": "c8d09f074d464ba8f5a1a1ad9d7848c1f6e63dc2d1a464991b94bbc23c8f1be7",
+  "near_duplicate_candidates.csv": "cf0d2b51c9388458b2d6bdc180896792db8790628d90dd65e6f35e5c41f62eea",
+  "original_folder_membership.csv.gz": "400cfcff23913d67ad35442b6c82e401865ab638ea297fdc6ad88cf96bceda13",
+  "training_exclusions.csv": "08a916b0ab37a1e0e5d6f8e4d93dadc4d808879f20695189e7a22414f13dada8"
+}

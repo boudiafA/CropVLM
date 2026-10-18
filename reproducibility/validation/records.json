@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "record_files": 11,
+  "identity_images": 52831,
+  "split_counts": {
+    "train": 36610,
+    "validation": 4067,
+    "test_available": 7399
+  },
+  "detection_counts": {
+    "1": 200,
+    "2": 300,
+    "3": 639,
+    "4": 345,
+    "5": 1227
+  },
+  "source_files_verified": 0,
+  "source_images_checked": false,
+  "historical_47688_5299_manifest_reconstructed": false
+}

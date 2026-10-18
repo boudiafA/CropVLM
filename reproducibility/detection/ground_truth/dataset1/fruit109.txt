@@ -1,0 +1,3 @@
+pineapple 76 111 226 209
+snake_fruit 212 224 241 244
+banana 276 138 322 194

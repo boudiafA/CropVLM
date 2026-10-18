@@ -1,0 +1,181 @@
+{
+  "seed": 20260926,
+  "total_epochs": 40,
+  "stage_epochs": 20,
+  "classes": [
+    "apple",
+    "avocado",
+    "banana",
+    "barley",
+    "bell_pepper",
+    "broccoli",
+    "cacao",
+    "canola",
+    "cauliflower",
+    "cherry",
+    "chilli",
+    "coconut",
+    "coffee",
+    "corn",
+    "cotton",
+    "cucumber",
+    "eggplant",
+    "kiwi",
+    "lemon",
+    "mango",
+    "olive",
+    "orange",
+    "pear",
+    "peas",
+    "pineapple",
+    "pomegranate",
+    "potato",
+    "pumpkin",
+    "rice",
+    "soyabean",
+    "strawberry",
+    "sugarcane",
+    "sunflower",
+    "tea",
+    "tomato",
+    "watermelon",
+    "wheat"
+  ],
+  "withheld_classes": [
+    "broccoli",
+    "tomato",
+    "olive",
+    "cacao",
+    "soyabean",
+    "pumpkin",
+    "watermelon",
+    "canola"
+  ],
+  "regimes": {
+    "disjoint": {
+      "classes": [
+        "apple",
+        "avocado",
+        "banana",
+        "barley",
+        "bell_pepper",
+        "cauliflower",
+        "cherry",
+        "chilli",
+        "coconut",
+        "coffee",
+        "corn",
+        "cotton",
+        "cucumber",
+        "eggplant",
+        "kiwi",
+        "lemon",
+        "mango",
+        "orange",
+        "pear",
+        "peas",
+        "pineapple",
+        "pomegranate",
+        "potato",
+        "rice",
+        "strawberry",
+        "sugarcane",
+        "sunflower",
+        "tea",
+        "wheat"
+      ],
+      "training_images": 28345,
+      "validation_images": 3151
+    },
+    "full37": {
+      "classes": [
+        "apple",
+        "avocado",
+        "banana",
+        "barley",
+        "bell_pepper",
+        "broccoli",
+        "cacao",
+        "canola",
+        "cauliflower",
+        "cherry",
+        "chilli",
+        "coconut",
+        "coffee",
+        "corn",
+        "cotton",
+        "cucumber",
+        "eggplant",
+        "kiwi",
+        "lemon",
+        "mango",
+        "olive",
+        "orange",
+        "pear",
+        "peas",
+        "pineapple",
+        "pomegranate",
+        "potato",
+        "pumpkin",
+        "rice",
+        "soyabean",
+        "strawberry",
+        "sugarcane",
+        "sunflower",
+        "tea",
+        "tomato",
+        "watermelon",
+        "wheat"
+      ],
+      "training_images": 36610,
+      "validation_images": 4067
+    }
+  },
+  "training": {
+    "batch_size": 128,
+    "micro_batch": 4,
+    "rank": 8,
+    "alpha": 16,
+    "lr": {
+      "full": 5e-07,
+      "lora": 1e-05
+    },
+    "warmup_updates": 50,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "checkpoint_every": 50,
+    "weights": {
+      "caption": 1.0,
+      "classification": 0.25,
+      "image_preservation": 1.0,
+      "text_preservation": 1.0,
+      "class_preservation": 1.0,
+      "relationships": 0.1
+    }
+  },
+  "endpoints": {
+    "staged": {
+      "full": [
+        20
+      ],
+      "lora": [
+        20
+      ]
+    },
+    "direct": {
+      "lora": [
+        1,
+        20,
+        40
+      ]
+    }
+  },
+  "source_sha256": {},
+  "native": {
+    "checkpoint_sha256": "19d5c4b9a50a301af4de8e51383abf4c8b0315196969efd646a3e51c1f929ffd",
+    "architecture": "ViT-SO400M-14-SigLIP",
+    "pretrained": "webli",
+    "context_length": 16,
+    "embedding_dim": 1152
+  }
+}

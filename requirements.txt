@@ -1,13 +1,5 @@
-torch
-torchvision
-ftfy
-regex
-tqdm
-Pillow
-numpy
+# Main revised CropVLM environment. Install a compatible Torch/Torchvision CUDA pair first.
+-r requirements-final.txt
+# Optional dependencies for the retained historical Gradio demo.
 pandas
 gradio
-open_clip_torch
-transformers
-huggingface_hub
-git+https://github.com/openai/CLIP.git

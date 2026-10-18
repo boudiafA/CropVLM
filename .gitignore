@@ -2,9 +2,19 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .DS_Store
+.cache/
+.venv/
+*.local.json
 
 models/*.pth
 models/*.pt
 models/*.ckpt
+models/**/*.pth
+models/**/*.pt
+models/**/*.ckpt
 outputs/*
 !outputs/.gitkeep
+# Final release runtime storage and private local paths
+/release_assets
+*.pending
+*.tmp

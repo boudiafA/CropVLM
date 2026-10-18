@@ -1,0 +1,107 @@
+{
+  "status": "passed",
+  "classification": {
+    "overall": {
+      "images": 7399,
+      "accuracy": 97.35099337748345,
+      "macro_accuracy": 97.35128344424827
+    },
+    "seen": {
+      "images": 7399,
+      "accuracy": 97.35099337748345,
+      "macro_accuracy": 97.35128344424827
+    },
+    "unseen": {
+      "images": 0,
+      "accuracy": null,
+      "macro_accuracy": null
+    }
+  },
+  "retrieval": {
+    "native": {
+      "overall": {
+        "R@1": 23.428841735369645,
+        "R@5": 49.053926206244086,
+        "R@10": 62.08271388025409
+      },
+      "seen": {
+        "R@1": 23.428841735369645,
+        "R@5": 49.053926206244086,
+        "R@10": 62.08271388025409
+      },
+      "unseen": {
+        "R@1": null,
+        "R@5": null,
+        "R@10": null
+      }
+    },
+    "chunk_pooled": {
+      "overall": {
+        "R@1": 31.139343154480336,
+        "R@5": 57.45370996080551,
+        "R@10": 69.90133801865116
+      },
+      "seen": {
+        "R@1": 31.139343154480336,
+        "R@5": 57.45370996080551,
+        "R@10": 69.90133801865116
+      },
+      "unseen": {
+        "R@1": null,
+        "R@5": null,
+        "R@10": null
+      }
+    }
+  },
+  "reference_summary": {
+    "chunk_pooled": {
+      "heldout": {
+        "classification_micro": 98.0,
+        "classification_macro": 98.0,
+        "mean_exact_R1": 30.96875,
+        "mean_exact_R5": 56.15625,
+        "mean_exact_R10": 68.3125
+      },
+      "seen": {
+        "classification_micro": 97.1719261941714,
+        "classification_macro": 97.17232715300642,
+        "mean_exact_R1": 31.18641145025004,
+        "mean_exact_R5": 57.81169167097775,
+        "mean_exact_R10": 70.33971374374892
+      },
+      "all": {
+        "classification_micro": 97.35099337748345,
+        "classification_macro": 97.35128344424827,
+        "mean_exact_R1": 31.139343154480336,
+        "mean_exact_R5": 57.45370996080551,
+        "mean_exact_R10": 69.90133801865116
+      }
+    },
+    "native_truncated": {
+      "heldout": {
+        "classification_micro": 98.0,
+        "classification_macro": 98.0,
+        "mean_exact_R1": 23.09375,
+        "mean_exact_R5": 48.5,
+        "mean_exact_R10": 61.34375
+      },
+      "seen": {
+        "classification_micro": 97.1719261941714,
+        "classification_macro": 97.17232715300642,
+        "mean_exact_R1": 23.521296775306087,
+        "mean_exact_R5": 49.206759786170025,
+        "mean_exact_R10": 62.28660113812727
+      },
+      "all": {
+        "classification_micro": 97.35099337748345,
+        "classification_macro": 97.35128344424827,
+        "mean_exact_R1": 23.428841735369645,
+        "mean_exact_R5": 49.053926206244086,
+        "mean_exact_R10": 62.08271388025409
+      }
+    }
+  },
+  "GPU_used": false,
+  "reference_max_abs_error": 0.0,
+  "classification_prompt": "clear_photo (recorded class features in original embedding payload)"
+}

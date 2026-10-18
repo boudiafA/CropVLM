@@ -1,0 +1,3 @@
+pineapple 177 41 295 220
+snake_fruit 179 176 202 203
+dragon_fruit 101 158 153 216

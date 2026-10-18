@@ -1,0 +1,157 @@
+{
+  "date": "2026-09-15T08:11:52.206195+00:00",
+  "inference_scope": "Fresh Dataset 1; archived prediction evaluation on all five datasets",
+  "fresh_dataset1": {
+    "images": 200,
+    "raw_detections": 60000,
+    "after_nms": 10516,
+    "exact_ordered_records_including_scores": 60000,
+    "exact_post_nms_text_files": 200,
+    "ap50_ap75": [
+      50.770899955328,
+      46.531972709696184
+    ],
+    "previous_fresh_ap50_ap75": [
+      50.770899955328,
+      46.531972709696184
+    ],
+    "archived_ap50_ap75": [
+      50.73247343994656,
+      46.02968481347826
+    ],
+    "paper_ap50_ap75": [
+      50.73,
+      46.03
+    ],
+    "all_per_class_ap_exactly_equal_to_previous_fresh_run": true,
+    "startup_seconds": 39.53924640995683,
+    "inference_seconds": 866.7520917076617,
+    "process_seconds": 906.4341355490033,
+    "mean_inference_seconds": 4.3337604585383085,
+    "previous_inference_seconds": 1036.9166655890294,
+    "peak_cuda_allocated_bytes": 7328600576,
+    "peak_cuda_reserved_bytes": 8967421952,
+    "previous_peak_cuda_allocated_bytes": 7863796224,
+    "previous_peak_cuda_reserved_bytes": 9628024832,
+    "known_crop_fallbacks": 3,
+    "timing_limit": "GPU shared with another process; clean per-image timer also includes image loading and R-CNN resize",
+    "prediction_json_sha256": "41796aa745b92da036d5e5d09057c83d354b6cadd77fb14d5cd1ad818fb3e8ca",
+    "reference_prediction_json_sha256": "41796aa745b92da036d5e5d09057c83d354b6cadd77fb14d5cd1ad818fb3e8ca",
+    "prediction_json_bytes_identical": true,
+    "wall_seconds": 910.03,
+    "previous_wall_seconds": 1095.62
+  },
+  "saved_prediction_evaluation": [
+    {
+      "dataset": "1_Fruit Detection",
+      "images": 200,
+      "ap50_ap75": [
+        50.73247343994656,
+        46.02968481347826
+      ],
+      "reference_ap50_ap75": [
+        50.73247343994656,
+        46.02968481347826
+      ],
+      "all_per_class_ap_exact": true,
+      "exact_text_matches": 200,
+      "text_mismatches": []
+    },
+    {
+      "dataset": "2_Fruit_Images_for_Object_Detection",
+      "images": 300,
+      "ap50_ap75": [
+        53.17733823447885,
+        23.303964476916462
+      ],
+      "reference_ap50_ap75": [
+        53.17733823447885,
+        23.303964476916462
+      ],
+      "all_per_class_ap_exact": true,
+      "exact_text_matches": 300,
+      "text_mismatches": []
+    },
+    {
+      "dataset": "3_Fruit Object Detection",
+      "images": 639,
+      "ap50_ap75": [
+        27.46567498379247,
+        19.92526843831737
+      ],
+      "reference_ap50_ap75": [
+        27.46567498379247,
+        19.92526843831737
+      ],
+      "all_per_class_ap_exact": true,
+      "exact_text_matches": 639,
+      "text_mismatches": []
+    },
+    {
+      "dataset": "4_Fruits Images Dataset Object Detection",
+      "images": 345,
+      "ap50_ap75": [
+        12.31544021377301,
+        7.268824297359287
+      ],
+      "reference_ap50_ap75": [
+        12.31544021377301,
+        7.268824297359287
+      ],
+      "all_per_class_ap_exact": true,
+      "exact_text_matches": 345,
+      "text_mismatches": []
+    },
+    {
+      "dataset": "5_My_Dataset",
+      "images": 1227,
+      "ap50_ap75": [
+        49.16557876178451,
+        38.438309677868105
+      ],
+      "reference_ap50_ap75": [
+        49.16557876178451,
+        38.438309677868105
+      ],
+      "all_per_class_ap_exact": true,
+      "exact_text_matches": 1227,
+      "text_mismatches": []
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "versions": {
+    "torch": "1.13.1",
+    "torchvision": "0.14.1",
+    "detectron2": "0.6",
+    "openai-clip": "1.0.1",
+    "groundingdino-py": "0.4.0",
+    "segment-anything": "1.0",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1"
+  },
+  "evaluation_numpy": "1.23.5",
+  "source_sha256": {
+    "cropvlm/detection/__init__.py": "61fde015def8da37ab667084b69f726518b2add69098b7c73bb2bacabdba2a27",
+    "cropvlm/detection/_vendor/cfm/cfg/GroundingDINO/GDINO.py": "172e80017f9395668a9cb5d1b8bd9d061c0e360471c6ed673c83b69bb14399f1",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/R101-FPN-New-Baseline.py": "4af8de791f8f38f88258e76c9b4a137dce9e7b24252bb3df781a1d5f6362a335",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/constants.py": "8901c8fcde0cf6197c078f5b0382ef44e1c206d7d09345d4b32bccaa364b69e5",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/custom_box_predictor.py": "e9319e7e5eaab19a4aa46ae99c3a58a22f799df0758c5a881e4b88f7da79e345",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/data.py": "c809ddac747a7964b5f25dfa2f8f1e330a7153673e6e933cbc8d4844e1a2c191",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/mask_rcnn_fpn.py": "f683d2847aac5f969de36bb9241530ff3994500111d4bf372dc14478e0ab4a58",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/optim.py": "339c1fbf3b1f0a2ce53e261795b3b7900ae3710dd36e5c9e1885f3ae75150523",
+    "cropvlm/detection/_vendor/cfm/cfg/MaskRCNN_R101-FPN-New-Baseline/train.py": "7a5f5928629efb6e1d20334211010b2bd619ad17a2185e52ea468ae46f3a2bc9",
+    "cropvlm/detection/_vendor/cfm/source_manifest.json": "933d59cee341aeb3383ccc58c2791ec0a71c3ef89265fff53ec7e0a29b915d98",
+    "cropvlm/detection/backends.py": "a58e3ba95903e688d0d13b99e86caf0fee4b0a5325588d59928841c6b2f31470",
+    "cropvlm/detection/classifier.py": "9132ee75601969e40de90742c9c6272dc677c55e8696577434efe52230f8a75e",
+    "cropvlm/detection/config.py": "27f919974390bcb068df7b6583da6a7a988ec6afda79b8477d946dfa8d82f08a",
+    "cropvlm/detection/evaluation.py": "6c5676f8644866f4313da709b56605b5f8b0ee09954422fa87ec6135ea7d7572",
+    "cropvlm/detection/pipeline.py": "171f441f4f11afb06c8233c71f064e9fd55d391f77fc9a12c517fbc1877ee297",
+    "cropvlm/detection/postprocess.py": "39c3ba5730422fe67ad7c635a0b6759cfbe60008f9b01701f8d07e993f1778b0",
+    "cropvlm/detection/prompts.py": "c5a946e223451bdd9284c722b483666746b9ce021500a20181f92eb5e280fa63",
+    "cropvlm/detection/templates.json": "be84e435f1ebdd74672ae753ee793675301defb289c15f3b89b10d9281737cfb"
+  },
+  "protocol_tests": {
+    "passed": 9,
+    "command": "python -m unittest discover -s tests -v"
+  }
+}

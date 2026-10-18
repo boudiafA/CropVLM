@@ -1,0 +1,14 @@
+{
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "detectron_commit": "1e3e13bbf607b54f62205c4c33922521822fb298",
+  "grounding_commit": "856dde20aee659246248e20734ef9ba5214f5e44",
+  "batch_sam": 16,
+  "semantic_precision": "FP32 stored weights, CUDA FP16 autocast, half readout with independently FP32-normalized cosines",
+  "training_precision": "BF16 autocast, gradient caching",
+  "open_clip": "2.23.0",
+  "timm": "0.9.12",
+  "detectron_repository": "https://github.com/facebookresearch/detectron2",
+  "grounding_repository": "https://github.com/IDEA-Research/GroundingDINO",
+  "install_notes": "Checkout the recorded commits, apply groundingdino_torch26.patch, then build both packages against the installed Torch/CUDA. Install segment-anything and the dependencies listed in requirements-detection.txt. A fresh environment installation has not been fully validated."
+}

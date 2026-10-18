@@ -1,0 +1,11 @@
+{
+  "repository": "timm/ViT-B-16-SigLIP",
+  "revision": "41f575766f40e752fdd1383e9565b7f02388c1c4",
+  "context_length": 16,
+  "clean": "canonicalize",
+  "files": {
+    "special_tokens_map.json": "3a60d3bb0808e7e629845031c2d720d33c2aceee1a6c535255de15d45b9f1ac7",
+    "tokenizer.json": "83051c8005acc696637fe0c62c711ecee4b59083b4cf07ff9ad5f637eb2a3d2a",
+    "tokenizer_config.json": "8571e0cf70f7ae095c5c544ab94b7967e94c79262202d61604da10cbe426cecb"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "native_snapshot_file_hashes_verified": true,
+  "token_shape": [
+    2,
+    16
+  ],
+  "GPU_used": false
+}

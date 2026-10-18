@@ -1,0 +1,34 @@
+{
+  "classes": [
+    "apple",
+    "banana",
+    "cucumber",
+    "kiwi",
+    "lemon",
+    "orange",
+    "pineapple",
+    "potato",
+    "pumpkin",
+    "tomato",
+    "snake_fruit",
+    "dragon_fruit",
+    "durian",
+    "watermelon",
+    "melon",
+    "grape",
+    "musk",
+    "jackfruit",
+    "mango",
+    "litchi",
+    "hogplum",
+    "papaya",
+    "guava"
+  ],
+  "checkpoints": {
+    "cropvlm": "../../models/CropVLM.pth",
+    "rcnn": "../../models/maskrcnn_v2/model_final.pth",
+    "gdino": "../../models/GDINO_weights.pth",
+    "sam": "../../models/SAM_weights.pth"
+  },
+  "sam_batch_size": 16
+}

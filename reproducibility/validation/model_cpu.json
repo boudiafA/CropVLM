@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checkpoint_sha256": "9d873abc702b710c26e27cc00b8af20b8b90ce360c226ca9b593f8b821f0d312",
+  "classification_smoke": [
+    {
+      "label": "apple",
+      "cosine": 0.04060240089893341
+    },
+    {
+      "label": "banana",
+      "cosine": 0.02066817507147789
+    },
+    {
+      "label": "dragon_fruit",
+      "cosine": 0.017515819519758224
+    }
+  ],
+  "adapter_targets": 56,
+  "trainable_parameters": 2027520,
+  "seconds": 38.81527378800092,
+  "GPU_used": false,
+  "dependency_resolution": "Existing recorded local OpenCLIP2.23.0/timm0.9.12 trees, not a fresh environment install."
+}

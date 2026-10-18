@@ -1,0 +1,38 @@
+{
+  "original_folder_counts": {
+    "testing_folder": 7399,
+    "training_folder": 41494
+  },
+  "experiment_counts": {
+    "train": 36610,
+    "validation": 4067,
+    "test_available": 7399
+  },
+  "training_exclusions": 817,
+  "caption_subset": 9153,
+  "detection_images": {
+    "1": 200,
+    "2": 300,
+    "3": 639,
+    "4": 345,
+    "5": 1227
+  },
+  "all_identity_rows": 52831,
+  "verified_image_files": 52831,
+  "source_file_sha256_mismatches": 0,
+  "near_duplicate_candidates": 484,
+  "near_duplicate_status": "Recorded algorithmic candidates; not confirmed duplicate judgments. Historical screen includes legacy D5 image version; final-D5 exact checks are recomputed separately.",
+  "source_manifest_sha256": {
+    "trainging_annotations.json": "b63cf90fd054c49aa7d7e035a7079ab1203c46a70be195a6b7ebc2c865cfecb0",
+    "testing_annotations.json": "9a30c99ba68b7d50e99a9c3d51635b1088a8798d69b39174ebc38d276bfc6b69",
+    "methodology_support/implementation_conventions.json": "aa95d5ec82d64df247a9b9c8ef91741005a3918a19ded788c4a21570251f0e10",
+    "methodology_support/calibration_heads.json": "20153c3e1441ff8343d0ac4d11cef2521c06ebd3caf048b031a9dcb489becc6f",
+    "methodology_support/prompt_inputs_by_experiment.json": "f55758adbb260b0aceea7599635acf796aac1c767f38cc09951397984432cbf7",
+    "recorded_image_audit": "f4b17ad15b7ed88e59a206a4ca2b0c7e04b681a8a4c988fd72b74a1cd51e8f8d",
+    "recorded_split_identities": "5bb74f6e3cf326ca265f0f0559ee32f3650b67b22230451fdb04dc62f0ae2198",
+    "final_D5_protocol": "290795b2e91c14d089525f34cc2178ceac5263cfde2c9bdcb460b60705cdb7c6"
+  },
+  "pixel_identity_convention": "EXIF transpose, RGB; SHA256 of UTF8 RGB:<width>:<height>: followed by RGB bytes. Cached pixel hashes retained only after current file SHA256 matches.",
+  "scope": "Observed original directories and recorded revised-experiment splits. Does not reconstruct a historical 47,688/5,299 split or infer historical checkpoint exposure.",
+  "manual_quality_review": "Author reports manual review of all 52,987 original-collection images; this is author-provided provenance, not a per-image adjudication log in this package."
+}

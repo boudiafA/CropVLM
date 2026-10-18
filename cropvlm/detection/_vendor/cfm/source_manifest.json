@@ -1,0 +1,13 @@
+{
+  "source": "Recovered cooperative-foundational-models_mode2; CFM upstream 66477f004e22788a96a118570bb22c2a96c15a48",
+  "sha256": {
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/train.py": "7a5f5928629efb6e1d20334211010b2bd619ad17a2185e52ea468ae46f3a2bc9",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/data.py": "c809ddac747a7964b5f25dfa2f8f1e330a7153673e6e933cbc8d4844e1a2c191",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/R101-FPN-New-Baseline.py": "4af8de791f8f38f88258e76c9b4a137dce9e7b24252bb3df781a1d5f6362a335",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/constants.py": "8901c8fcde0cf6197c078f5b0382ef44e1c206d7d09345d4b32bccaa364b69e5",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/custom_box_predictor.py": "e9319e7e5eaab19a4aa46ae99c3a58a22f799df0758c5a881e4b88f7da79e345",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/mask_rcnn_fpn.py": "f683d2847aac5f969de36bb9241530ff3994500111d4bf372dc14478e0ab4a58",
+    "cfg/MaskRCNN_R101-FPN-New-Baseline/optim.py": "339c1fbf3b1f0a2ce53e261795b3b7900ae3710dd36e5c9e1885f3ae75150523",
+    "cfg/GroundingDINO/GDINO.py": "172e80017f9395668a9cb5d1b8bd9d061c0e360471c6ed673c83b69bb14399f1"
+  }
+}

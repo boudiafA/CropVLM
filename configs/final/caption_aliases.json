@@ -1,0 +1,199 @@
+{
+  "apple": [
+    "apple",
+    "apples",
+    "malus"
+  ],
+  "avocado": [
+    "avocado",
+    "avocados",
+    "persea"
+  ],
+  "banana": [
+    "banana",
+    "bananas",
+    "musa"
+  ],
+  "barley": [
+    "barley",
+    "hordeum"
+  ],
+  "bell_pepper": [
+    "bell pepper",
+    "bell peppers",
+    "capsicum"
+  ],
+  "broccoli": [
+    "broccoli",
+    "brassica"
+  ],
+  "cacao": [
+    "cacao",
+    "cocoa",
+    "theobroma"
+  ],
+  "canola": [
+    "canola",
+    "rapeseed",
+    "rape seed",
+    "brassica"
+  ],
+  "cauliflower": [
+    "cauliflower",
+    "cauliflowers",
+    "brassica"
+  ],
+  "cherry": [
+    "cherry",
+    "cherries",
+    "prunus"
+  ],
+  "chilli": [
+    "chilli",
+    "chillies",
+    "chili",
+    "chilies",
+    "chile",
+    "chiles",
+    "capsicum"
+  ],
+  "coconut": [
+    "coconut",
+    "coconuts",
+    "cocos"
+  ],
+  "coffee": [
+    "coffee",
+    "coffea"
+  ],
+  "corn": [
+    "corn",
+    "maize",
+    "zea"
+  ],
+  "cotton": [
+    "cotton",
+    "gossypium"
+  ],
+  "cucumber": [
+    "cucumber",
+    "cucumbers",
+    "cucumis"
+  ],
+  "eggplant": [
+    "eggplant",
+    "eggplants",
+    "aubergine",
+    "aubergines",
+    "brinjal",
+    "solanum"
+  ],
+  "kiwi": [
+    "kiwi",
+    "kiwis",
+    "kiwifruit",
+    "kiwifruits",
+    "actinidia"
+  ],
+  "lemon": [
+    "lemon",
+    "lemons",
+    "citrus"
+  ],
+  "mango": [
+    "mango",
+    "mangoes",
+    "mangos",
+    "mangifera"
+  ],
+  "olive": [
+    "olive",
+    "olives",
+    "olea"
+  ],
+  "orange": [
+    "orange",
+    "oranges",
+    "citrus"
+  ],
+  "pear": [
+    "pear",
+    "pears",
+    "pyrus"
+  ],
+  "peas": [
+    "pea",
+    "peas",
+    "pisum"
+  ],
+  "pineapple": [
+    "pineapple",
+    "pineapples",
+    "ananas"
+  ],
+  "pomegranate": [
+    "pomegranate",
+    "pomegranates",
+    "punica"
+  ],
+  "potato": [
+    "potato",
+    "potatoes",
+    "solanum"
+  ],
+  "pumpkin": [
+    "pumpkin",
+    "pumpkins",
+    "cucurbita"
+  ],
+  "rice": [
+    "rice",
+    "oryza"
+  ],
+  "soyabean": [
+    "soyabean",
+    "soyabeans",
+    "soybean",
+    "soybeans",
+    "soya bean",
+    "soya beans",
+    "soy bean",
+    "soy beans",
+    "edamame",
+    "glycine"
+  ],
+  "strawberry": [
+    "strawberry",
+    "strawberries",
+    "fragaria"
+  ],
+  "sugarcane": [
+    "sugarcane",
+    "sugar cane",
+    "saccharum"
+  ],
+  "sunflower": [
+    "sunflower",
+    "sunflowers",
+    "helianthus"
+  ],
+  "tea": [
+    "tea",
+    "camellia"
+  ],
+  "tomato": [
+    "tomato",
+    "tomatoes",
+    "solanum",
+    "lycopersicon"
+  ],
+  "watermelon": [
+    "watermelon",
+    "watermelons",
+    "citrullus"
+  ],
+  "wheat": [
+    "wheat",
+    "triticum"
+  ]
+}

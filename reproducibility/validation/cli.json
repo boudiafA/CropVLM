@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "modules": [
+    "data",
+    "train",
+    "features",
+    "evaluate",
+    "baselines",
+    "detection",
+    "infer",
+    "calibration",
+    "ablations"
+  ],
+  "GPU_used": false
+}

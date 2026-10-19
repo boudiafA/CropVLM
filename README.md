@@ -1,8 +1,53 @@
-# CropVLM and HOS
+# CropVLM and HOS-Net: Open-Vocabulary Crop Recognition and Localization
 
-CropVLM provides agricultural image–text representations for crop classification and retrieval. HOS uses CropVLM region semantics with detector and segmentation evidence for crop localization.
+Crop recognition and localization across diverse agricultural scenes require models that can work with crop categories specified in text. **CropVLM** learns agricultural image–text representations for classification and retrieval. **HOS-Net** combines these representations with detector proposals and segmentation evidence to localize crops using a supplied vocabulary.
 
-This revision release includes the final **SigLIP SO400M/14 full fine-tuning20 + both-encoder LoRA20** implementation, matched evaluation scripts and reviewer reproducibility records. Earlier CLIP-based model2 code remains available under its existing interfaces and is documented separately.
+<p align="center">
+  <a href="https://arxiv.org/abs/2605.03259"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b.svg" alt="Paper on arXiv"></a>
+  <a href="https://huggingface.co/boudiafA/CropVLM"><img src="https://img.shields.io/badge/Model-Hugging%20Face-FFD21E" alt="CropVLM model repository on Hugging Face"></a>
+</p>
+
+This repository includes two-stage CropVLM training, classification and retrieval evaluation, HOS detection, and filename/hash records for reproducing the experiments. The diagrams below match the final manuscript. The arXiv paper and existing Hugging Face weights document the earlier CLIP-based release. The revised SigLIP-based checkpoint identities and asset availability are described [below](#models-and-fixed-text-conditions).
+
+## CropVLM overview
+
+CropVLM starts from a pretrained vision–language model and adapts both its image and text encoders with agricultural image–caption pairs. The final configuration uses **SigLIP SO400M/14**, with **20 epochs of full fine-tuning followed by 20 epochs of both-encoder LoRA**. Dense captions describe crop identity, appearance, maturity, count and spatial context. The training objectives combine image–text alignment and class-prompt supervision with representation-preservation terms.
+
+<p align="center">
+  <img src="docs/figures/cropvlm_framework.png" alt="CropVLM framework showing agricultural images, descriptive caption generation, two-stage encoder adaptation, and downstream tasks" width="700">
+</p>
+
+The resulting embeddings support three tasks:
+
+- **Classification:** compare an image with text descriptions of candidate crop classes using cosine similarity.
+- **Retrieval:** rank images from text queries or captions from image queries in the shared embedding space.
+- **Detection:** supply crop semantics to HOS-Net for combining region recognition with localization evidence.
+
+The class-disjoint evaluation excludes eight crop categories from both adaptation stages and evaluates against all 37 candidate names. Seen/unseen refers to agricultural adaptation exposure. See the [evaluation guide](docs/final_evaluation.md) for prompts, gallery construction and metrics.
+
+## Agricultural image–caption supervision
+
+The agricultural collection covers **37 crop categories**, spanning fruits, vegetables, other crops and cereals/grains. The examples below illustrate differences in appearance and acquisition context within these categories.
+
+![Examples from the 37-category agricultural collection](docs/figures/agri_semantics_coverage.png)
+
+Descriptive captions connect crop names with visible attributes and scene context. The colored phrases in these examples mark the semantic elements used for supervision.
+
+<p align="center">
+  <img src="docs/figures/semantic_annotation_examples.png" alt="Agricultural photographs paired with descriptive captions highlighting crop names, maturity, count, color and spatial context" width="800">
+</p>
+
+The [training guide](docs/final_training.md) explains caption preparation, the two adaptation stages and the matched caption-supervision ablations.
+
+## HOS-Net detection
+
+HOS-Net combines **Mask R-CNN and Grounding DINO proposals**, **SAM geometric refinement**, and **CropVLM semantics**. Both R-CNN proposal streams receive CropVLM matching while native detector evidence is retained. Refined proposals are grouped, and representative region crops receive an additional semantic readout. A learned validity-fusion head combines source evidence with region-semantic features, followed by class selection and non-maximum suppression.
+
+<p align="center">
+  <img src="docs/figures/hos_framework.png" alt="HOS-Net textual, visual and detection branches, with proposal generation, CropVLM matching, geometric refinement, grouping, learned confidence fusion and final class selection" width="900">
+</p>
+
+Detection is evaluated on five agricultural datasets. The [detection guide](docs/final_detection.md) provides public dataset links, exact evaluation rosters, checkpoint requirements, fresh-inference commands and a CPU replay route. Calibration-fold records specify how target-dataset labels are excluded from fitting.
 
 ## Reproduce the revised experiments
 

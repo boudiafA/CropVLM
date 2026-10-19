@@ -2,6 +2,8 @@
 
 This page preserves the earlier release description. Its scores and model interfaces are not the revised SigLIP-based model. Use the repository README and final reproduction guides.
 
+> **Historical release:** This page describes the earlier CLIP-based model and its reported results. The figures are synchronized with the final manuscript. For the revised implementation, see the [main README](../README.md).
+
 # CropVLM: A Domain-Adapted Vision-Language Model for Open-Set Crop Analysis
 
 CropVLM is a CLIP-based zero-shot image classifier adapted for crop and fruit recognition. It compares one image embedding against text embeddings for candidate class names, then returns the class with the highest cosine similarity.
@@ -11,7 +13,7 @@ CropVLM is a CLIP-based zero-shot image classifier adapted for crop and fruit re
   <a href="https://huggingface.co/boudiafA/CropVLM"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-Hugging%20Face-FFD21E" alt="Model"></a>
 </p>
 
-![CropVLM framework overview](docs/figures/cropvlm_framework.png)
+![CropVLM framework overview](figures/cropvlm_framework.png)
 
 This repository contains:
 
@@ -25,11 +27,11 @@ This repository contains:
 
 CropVLM is adapted with dense agricultural image-text supervision. The Agri-Semantics dataset spans 37 crop classes across fruits, vegetables, grains, and industrial crops, with examples covering visual diversity such as ripeness levels, varieties, and growth stages.
 
-![Agri-Semantics crop coverage](docs/figures/agri_semantics_coverage.png)
+![Agri-Semantics crop coverage](figures/agri_semantics_coverage.png)
 
 The generated captions encode crop identity together with phenotypic cues such as ripeness, count, color, and spatial position.
 
-![Agri-Semantics annotation examples](docs/figures/semantic_annotation_examples.png)
+![Agri-Semantics annotation examples](figures/semantic_annotation_examples.png)
 
 ## Zero-Shot Classification Comparison
 
@@ -210,7 +212,7 @@ python scripts/detect.py \
   --output outputs/detection_run
 ```
 
-See [detection setup, evaluation, and validation](docs/detection.md) for the
+See [detection setup, evaluation, and validation](detection.md) for the
 checkpoint details, ordered class lists, exact archived AP protocol, and measured
 reproduction results. Detection dependencies are separate from the classifier
 demo dependencies above.

@@ -1,0 +1,41 @@
+{
+  "description": "Final-manuscript figure exports. Native pixels and resolution retained. PNG editor metadata omitted for distribution.",
+  "figures": [
+    {
+      "file": "cropvlm_framework.png",
+      "manuscript_source": "DrawIO_figures/Fig3_2 copy.drawio.png",
+      "size": [
+        1624,
+        1976
+      ],
+      "pixel_sha256": "29c89466310b0289223582a214c787b030542c82bf15d4a02870d261ebe45c13"
+    },
+    {
+      "file": "agri_semantics_coverage.png",
+      "manuscript_source": "DrawIO_figures/Fig2.drawio.png",
+      "size": [
+        1086,
+        835
+      ],
+      "pixel_sha256": "cb709b8a2c294e7e24dd85003f0bfcdae60b50fe2a12ae377dd71d0528c3f2f3"
+    },
+    {
+      "file": "semantic_annotation_examples.png",
+      "manuscript_source": "image_caption_sampels.png",
+      "size": [
+        1704,
+        1824
+      ],
+      "pixel_sha256": "99f5961d305dc13f4fed90a391ce15f47753c744c30cba7a3f8021c6982c91af"
+    },
+    {
+      "file": "hos_framework.png",
+      "manuscript_source": "DrawIO_figures/Fig4_round1_2.drawio.png",
+      "size": [
+        1558,
+        1278
+      ],
+      "pixel_sha256": "1c5ee84612753f062f42ce0629774b70e8b235fb52f0d54c24cfdf149b5b16c0"
+    }
+  ]
+}
